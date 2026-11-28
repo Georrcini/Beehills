@@ -39,3 +39,20 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+/app/generated/prisma
+
+# Local database backups
+/backups/
+
+# Temporary database verification scripts
+/migration-check.sql
+
+# Local migration backups - do not commit
+/prisma/migrations/**/migration.sql.backup
+/prisma/migrations/**/migration.sql.pre-fix-backup
+/prisma/migrations/**/migration.sql.pre-bom-fix-backup
+
+# Prisma skill symlink directories
+/.claude/
+/.windsurf/
