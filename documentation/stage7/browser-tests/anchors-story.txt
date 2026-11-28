@@ -1,0 +1,36 @@
+breadcrumb | Home
+eyebrow | Our story
+title line 1 | Our home, our heritage,
+title accent | our source of inspiration.
+hero photo | @[data-anchor=story-hero] > div | 40,408,1400,1028
+wg eyebrow | The Western Ghats
+wg statement | One of the world
+wg paragraph 1 | The Western Ghats are celebrated
+wg paragraph 2 | From this extraordinary region
+tagline eyebrow | OUR TAGLINE
+tagline title | Own Your Atmosphere
+tagline accent | with eco-friendly products
+tagline band | @section[aria-labelledby=tagline-title] > div | 40,1568,1400,2015
+values title | What we
+value 1 title | Rooted in the Western
+value 1 body | Our beeswax comes only
+value 2 body | We source straight from local
+value card 1 | @section[aria-labelledby=values-title] li | 40,2273,365,2497
+founder eyebrow | A note from our founder
+founder quote | Founder’s note
+founder name | [Founder name]
+founder role | Founder, Beehills
+portrait | @section[aria-labelledby=founder-title] > div | 40,2617,600,3297
+hands title | The hands behind
+hands accent | every candle | 2
+hands note | Real people, named
+hands card 1 photo | @section[aria-labelledby=hands-title] li > div | 40,3569,480,4109
+hands card 1 title | Local beekeepers
+hands card 1 body | Who care for the hives
+growing panel | @section[aria-labelledby=growing-title] > div | 40,4311,1400,4802
+growing title | Growing
+growing intro | Our launch pillars
+growing badge | Coming soon
+growing tile title | 3 × 3 pillars
+growing notify | Notify me when they launch
+footer newsletter | Join the hive

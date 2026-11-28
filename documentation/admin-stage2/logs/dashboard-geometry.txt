@@ -1,0 +1,7 @@
+HEADER                       y 28.0-94.0 x 280.0-1408.0
+dashboard-priorities         y 116.0-287.0 x 280.0-1408.0
+Key figures (sample data)    y 307.0-463.0 x 280.0-1408.0
+dashboard-pipeline           y 483.0-764.0 x 280.0-1408.0
+dashboard-dispatch           y 784.0-1248.0 x 280.0-1408.0
+dashboard-revenue            y 1268.0-1669.0 x 280.0-992.3
+dashboard-best-sellers       y 1268.0-1669.0 x 1012.3-1408.0

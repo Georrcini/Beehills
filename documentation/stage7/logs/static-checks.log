@@ -1,0 +1,2 @@
+npx tsc --noEmit → exit 0
+npx eslint app components lib → exit 0 (0 errors, 0 warnings)

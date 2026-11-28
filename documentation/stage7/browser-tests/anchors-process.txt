@@ -1,0 +1,37 @@
+breadcrumb | Home
+eyebrow | Our process
+title line 1 | From the Western Ghats
+title accent | to your home
+description | Every Beehills candle is made
+stat 4 value | 100%
+stat 1 label | region
+stat 2 body | Raw beeswax, cold-pressed coconut oil,
+step 01 number | Step 01
+step 01 title | Sourced directly from local
+step 01 body | Beehills sources raw beeswax directly
+step 01 tag | Raw beeswax | 2
+step 02 number | Step 02
+step 02 title | Melted and filtered through
+step 02 tag | Filtered several times
+step 03 number | Step 03
+step 04 number | Step 04
+step 05 number | Step 05
+step 06 number | Step 06
+step 06 tag | Ships nationwide
+ingredients title | Three
+ingredients note | That is the whole recipe.
+ingredient 1 name | Raw beeswax | 3
+ingredient 1 body | From local beekeepers in the Western Ghats, melted and
+leave-out title | What we leave out
+leave-out accent | matters as much.
+leave-out card 1 | No fragrance | 1
+leave-out card 1 body | Only the natural character of beeswax.
+closing title | See it, then
+closing primary | Shop candles
+closing secondary | Read our story
+footer newsletter | Join the hive
+hero photo | @[data-anchor=process-hero] > div | 40,409,1400,1027
+stat card 1 | @ul[aria-label="Beehills in numbers"] > li | 40,1099,365,1298
+step 01 photo | @ol[aria-label="How a Beehills candle is made"] > li > div | 40,1415,680,1895
+ingredient card 1 | @section[aria-labelledby=ingredients-title] ul > li | 40,5009,480,5462
+leave-out panel | @section[aria-labelledby=leave-out-title] > div | 40,5582,1400,6109

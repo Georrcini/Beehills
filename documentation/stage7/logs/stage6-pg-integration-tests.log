@@ -1,0 +1,14 @@
+[cart-merge — real PostgreSQL]
+  PASS  policy on real data: combine, cap at 10, cap at stock, keep over-stock user line, move unavailable
+  PASS  header count = cart heading after merge (same read): available units only — 10 + 3 = 13
+  PASS  five concurrent merge requests for one guest cart: exactly one merges (row lock), no double counting
+  PASS  concurrent user-cart creation: two browsers' guest carts merge into a user with no cart at the same time
+  PASS  simultaneous add-to-cart on the account while the merge holds the line: both units kept (2 + 3 = 5)
+        (outcome: add committed first; merge retried; user line 3)
+  PASS  guest add-to-cart racing the merge (deadlock 40P01 → P2034): bounded retry, nothing lost or doubled
+  PASS  failure late in the transaction rolls everything back: guest cart, lines and user cart unchanged
+  PASS  expired guest cart → ABANDONED, not merged; suspended user → nothing changes
+  PASS  logout → new guest cart → login as another user: carts never cross accounts
+  PASS  stock is never reserved or deducted by merging
+
+10 passed, 0 failed

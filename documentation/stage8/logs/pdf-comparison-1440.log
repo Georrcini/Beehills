@@ -1,0 +1,31 @@
+title                              y   310 pdf   309 Δy    1   x  136 Δx   0
+intro                              y   368 pdf   369 Δy   -1   x  136 Δx   0
+first name label                   y   428 pdf   409 Δy   19   x  136 Δx   0
+last name label                    y   428 pdf   409 Δy   19   x  397 Δx  -1
+email label                        y   530 pdf   511 Δy   19   x  136 Δx   0
+email placeholder box              box [136,549,644,603]          pdf [136,530,644,584]          Δ 0,19,0,19
+first name box                     box [136,447,383,501]          pdf [136,428,382,482]          Δ 0,19,1,19
+last name box                      box [397,447,644,501]          pdf [398,428,644,482]          Δ -1,19,0,19
+mobile label                       y   632 pdf   613 Δy   19   x  136 Δx   0
+mobile box                         box [136,651,644,705]          pdf [136,632,644,686]          Δ 0,19,0,19
+password label                     y   734 pdf   715 Δy   19   x  136 Δx   0
+password box                       box [136,753,644,807]          pdf [136,734,644,788]          Δ 0,19,0,19
+marketing (+102)                   y   939 pdf   818 Δy  121   x  164 Δx   0
+submit box (+102)                  box [136,973,644,1030]         pdf [136,851,644,908]          Δ 0,122,0,122
+legal (+102)                       y  1059 pdf   937 Δy  122   x  136 Δx   0
+sign in line (+102)                y  1100 pdf   978 Δy  122   x  278 Δx  -1
+form card                          box [40,130,740,1190]          pdf [40,130,740,1069]          Δ 0,0,0,121
+panel                              box [764,130,1400,1190]        pdf [764,130,1400,1069]        Δ 0,0,0,121
+panel eyebrow                      y   201 pdf   201 Δy    0   x  828 Δx   0
+panel title                        y   264 pdf   264 Δy    0   x  828 Δx   0
+benefit 1                          y   344 pdf   344 Δy    0   x  876 Δx   0
+benefit 1 text                     y   367 pdf   367 Δy    0   x  876 Δx   0
+benefit 2                          y   423 pdf   423 Δy    0   x  876 Δx   0
+benefit 3                          y   502 pdf   502 Δy    0   x  876 Δx   0
+benefit 4                          y   581 pdf   581 Δy    0   x  876 Δx   0
+benefit 4 text                     y   604 pdf   604 Δy    0   x  876 Δx   0
+benefit 1 icon                     box [828,335,862,369]          pdf [828,335,862,369]          Δ 0,0,0,0
+photo                              box [828,651,1336,951]         pdf [828,651,1336,951]         Δ 0,0,0,0
+footer newsletter (+102)           y  1391 pdf  1269 Δy  122   x  104 Δx   0
+placeholder tag                    box [842,665,970,691]          pdf [842,665,1021,695]         Δ 0,0,-51,-4
+page height 2332 · largest |Δ| 122

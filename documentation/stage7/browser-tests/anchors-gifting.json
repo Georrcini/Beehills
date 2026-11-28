@@ -1,0 +1,455 @@
+[
+ {
+  "label": "breadcrumb",
+  "text": "Home",
+  "nth": 1,
+  "pdf": {
+   "x": 40.0,
+   "top": 131.0,
+   "bottom": 144.0,
+   "cy": 137.5
+  }
+ },
+ {
+  "label": "eyebrow",
+  "text": "Gifting",
+  "nth": 2,
+  "pdf": {
+   "x": 40.0,
+   "top": 268.0,
+   "bottom": 281.0,
+   "cy": 274.5
+  }
+ },
+ {
+  "label": "title line 1",
+  "text": "Gifts that carry",
+  "nth": 1,
+  "pdf": {
+   "x": 40.0,
+   "top": 295.0,
+   "bottom": 373.0,
+   "cy": 334.0
+  }
+ },
+ {
+  "label": "title accent",
+  "text": "the hills.",
+  "nth": 1,
+  "pdf": {
+   "x": 40.0,
+   "top": 370.0,
+   "bottom": 454.0,
+   "cy": 412.0
+  }
+ },
+ {
+  "label": "hero text",
+  "text": "Handcrafted beeswax candles from the Western Ghats,",
+  "nth": 1,
+  "pdf": {
+   "x": 40.0,
+   "top": 491.0,
+   "bottom": 507.0,
+   "cy": 499.0
+  }
+ },
+ {
+  "label": "hero primary",
+  "text": "Shop gift sets",
+  "nth": 1,
+  "pdf": {
+   "x": 64.0,
+   "top": 603.0,
+   "bottom": 617.0,
+   "cy": 610.0
+  }
+ },
+ {
+  "label": "hero secondary",
+  "text": "Corporate & bulk orders",
+  "nth": 1,
+  "pdf": {
+   "x": 240.0,
+   "top": 604.0,
+   "bottom": 618.0,
+   "cy": 611.0
+  }
+ },
+ {
+  "label": "hero photo",
+  "selector": "main [data-slot=image-placeholder]",
+  "box": [
+   720.0,
+   172.0,
+   1400.0,
+   732.0
+  ]
+ },
+ {
+  "label": "sets title",
+  "text": "Gift",
+  "nth": 4,
+  "pdf": {
+   "x": 40.0,
+   "top": 851.0,
+   "bottom": 908.0,
+   "cy": 879.5
+  }
+ },
+ {
+  "label": "set card 1",
+  "selector": "#gift-sets li",
+  "box": [
+   40.0,
+   962.0,
+   480.0,
+   1576.0
+  ]
+ },
+ {
+  "label": "set badge 1",
+  "text": "Most gifted",
+  "nth": 1,
+  "pdf": {
+   "x": 68.0,
+   "top": 984.5,
+   "bottom": 996.0,
+   "cy": 990.2
+  }
+ },
+ {
+  "label": "set name 1",
+  "text": "The Duo",
+  "nth": 1,
+  "pdf": {
+   "x": 68.0,
+   "top": 1388.0,
+   "bottom": 1416.0,
+   "cy": 1402.0
+  }
+ },
+ {
+  "label": "set price 1",
+  "text": "[₹ PRICE]",
+  "nth": 1,
+  "pdf": {
+   "x": 378.0,
+   "top": 1400.0,
+   "bottom": 1416.0,
+   "cy": 1408.0
+  }
+ },
+ {
+  "label": "set body 1",
+  "text": "Two pillars: 2 × 3 and 2 × 6 in, in one forest-green gift",
+  "nth": 1,
+  "pdf": {
+   "x": 68.0,
+   "top": 1437.5,
+   "bottom": 1452.0,
+   "cy": 1444.8
+  }
+ },
+ {
+  "label": "set add 1",
+  "text": "Add to cart",
+  "nth": 1,
+  "pdf": {
+   "x": 158.0,
+   "top": 1515.0,
+   "bottom": 1529.0,
+   "cy": 1522.0
+  }
+ },
+ {
+  "label": "occasions title",
+  "text": "For every",
+  "nth": 1,
+  "pdf": {
+   "x": 40.0,
+   "top": 1695.0,
+   "bottom": 1743.0,
+   "cy": 1719.0
+  }
+ },
+ {
+  "label": "occasion number 1",
+  "text": "01",
+  "nth": 1,
+  "pdf": {
+   "x": 69.0,
+   "top": 1819.0,
+   "bottom": 1849.0,
+   "cy": 1834.0
+  }
+ },
+ {
+  "label": "occasion title 1",
+  "text": "Weddings & return gifts",
+  "nth": 1,
+  "pdf": {
+   "x": 69.0,
+   "top": 1871.0,
+   "bottom": 1893.0,
+   "cy": 1882.0
+  }
+ },
+ {
+  "label": "occasion body 1",
+  "text": "Handcrafted favours your guests will",
+  "nth": 1,
+  "pdf": {
+   "x": 69.0,
+   "top": 1914.0,
+   "bottom": 1928.0,
+   "cy": 1921.0
+  }
+ },
+ {
+  "label": "occasion card 1",
+  "selector": "section[aria-labelledby=occasions-title] li",
+  "box": [
+   40.0,
+   1790.0,
+   368.0,
+   1980.0
+  ]
+ },
+ {
+  "label": "packed panel",
+  "selector": "section[aria-labelledby=packed-title] > div",
+  "box": [
+   40.0,
+   2100.0,
+   1400.0,
+   2664.0
+  ]
+ },
+ {
+  "label": "packed title",
+  "text": "Packed by hand,",
+  "nth": 1,
+  "pdf": {
+   "x": 112.0,
+   "top": 2173.0,
+   "bottom": 2227.0,
+   "cy": 2200.0
+  }
+ },
+ {
+  "label": "packed accent",
+  "text": "with your words.",
+  "nth": 1,
+  "pdf": {
+   "x": 112.0,
+   "top": 2230.0,
+   "bottom": 2289.0,
+   "cy": 2259.5
+  }
+ },
+ {
+  "label": "packed step 1",
+  "text": "Choose your set",
+  "nth": 1,
+  "pdf": {
+   "x": 161.0,
+   "top": 2329.0,
+   "bottom": 2345.0,
+   "cy": 2337.0
+  }
+ },
+ {
+  "label": "packed step 1 body",
+  "text": "Pick a gift set or any pillar size.",
+  "nth": 1,
+  "pdf": {
+   "x": 161.0,
+   "top": 2353.0,
+   "bottom": 2367.0,
+   "cy": 2360.0
+  }
+ },
+ {
+  "label": "packed step 4",
+  "text": "Delivered across India",
+  "nth": 1,
+  "pdf": {
+   "x": 163.0,
+   "top": 2542.0,
+   "bottom": 2558.0,
+   "cy": 2550.0
+  }
+ },
+ {
+  "label": "note eyebrow",
+  "text": "A NOTE FOR YOU",
+  "nth": 1,
+  "pdf": {
+   "x": 756.0,
+   "top": 2303.5,
+   "bottom": 2315.0,
+   "cy": 2309.2
+  }
+ },
+ {
+  "label": "note message",
+  "text": "Your message, written by hand",
+  "nth": 1,
+  "pdf": {
+   "x": 756.0,
+   "top": 2339.0,
+   "bottom": 2371.0,
+   "cy": 2355.0
+  }
+ },
+ {
+  "label": "note from",
+  "text": "— [From]",
+  "nth": 1,
+  "pdf": {
+   "x": 756.0,
+   "top": 2444.0,
+   "bottom": 2457.0,
+   "cy": 2450.5
+  }
+ },
+ {
+  "label": "note card",
+  "selector": "section[aria-labelledby=packed-title] figure",
+  "box": [
+   720.0,
+   2267.0,
+   1328.0,
+   2497.0
+  ]
+ },
+ {
+  "label": "corporate eyebrow",
+  "text": "Corporate & bulk",
+  "nth": 2,
+  "pdf": {
+   "x": 40.0,
+   "top": 2785.0,
+   "bottom": 2798.0,
+   "cy": 2791.5
+  }
+ },
+ {
+  "label": "corporate title",
+  "text": "Gifting for teams,",
+  "nth": 1,
+  "pdf": {
+   "x": 40.0,
+   "top": 2816.0,
+   "bottom": 2868.0,
+   "cy": 2842.0
+  }
+ },
+ {
+  "label": "corporate accent",
+  "text": "weddings and events",
+  "nth": 1,
+  "pdf": {
+   "x": 40.0,
+   "top": 2873.0,
+   "bottom": 2930.0,
+   "cy": 2901.5
+  }
+ },
+ {
+  "label": "corporate text",
+  "text": "Tell us the occasion, quantity and date.",
+  "nth": 1,
+  "pdf": {
+   "x": 40.0,
+   "top": 2964.5,
+   "bottom": 2980.0,
+   "cy": 2972.2
+  }
+ },
+ {
+  "label": "corporate photo",
+  "selector": "#corporate [data-slot=image-placeholder]",
+  "box": [
+   40.0,
+   3032.0,
+   640.0,
+   3472.0
+  ]
+ },
+ {
+  "label": "corporate form card",
+  "selector": "#corporate > div:nth-child(2)",
+  "box": [
+   712.0,
+   2878.0,
+   1400.0,
+   3472.0
+  ]
+ },
+ {
+  "label": "label your name",
+  "text": "Your name",
+  "nth": 1,
+  "pdf": {
+   "x": 756.0,
+   "top": 2922.5,
+   "bottom": 2936.0,
+   "cy": 2929.2
+  }
+ },
+ {
+  "label": "label quantity",
+  "text": "Quantity",
+  "nth": 1,
+  "pdf": {
+   "x": 756.0,
+   "top": 3114.5,
+   "bottom": 3128.0,
+   "cy": 3121.2
+  }
+ },
+ {
+  "label": "label message",
+  "text": "Message",
+  "nth": 1,
+  "pdf": {
+   "x": 756.0,
+   "top": 3210.5,
+   "bottom": 3224.0,
+   "cy": 3217.2
+  }
+ },
+ {
+  "label": "enquiry message",
+  "selector": "#enquiry-message",
+  "box": [
+   755.0,
+   3235.0,
+   1357.0,
+   3357.0
+  ]
+ },
+ {
+  "label": "enquiry submit",
+  "selector": "[role=form] > span > button",
+  "box": [
+   756.0,
+   3374.0,
+   1356.0,
+   3428.0
+  ]
+ },
+ {
+  "label": "footer newsletter",
+  "text": "Join the hive",
+  "nth": 1,
+  "pdf": {
+   "x": 104.0,
+   "top": 3665.0,
+   "bottom": 3678.0,
+   "cy": 3671.5
+  }
+ }
+]

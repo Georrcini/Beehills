@@ -1,0 +1,214 @@
+# 12 Help, FAQ & care.pdf — y, x, font size, text (page 1 of 1)
+   10   531  12.5  Launch offer: free shipping across India above [₹ AMOUNT]  ✦
+   62    40  14.0  Shop
+   62   104  14.0  Our Process
+   62   217  14.0  Story
+   62   283  14.0  Gifting
+   62  1320  13.5  Cart
+   63  1366  12.0  0
+  131    40  13.0  Home  /  Help
+  162    40  84.0  How can we help?
+  331    63  15.0  Search ingredients, sizes, shipping…
+  331   596  14.0  Search
+  408    60  13.5  FAQ
+  408   137  13.5  Burn & care
+  408   263  13.5  Sizes
+  408   350  13.5  Shipping & returns
+  408   522  13.5  Policies
+  519    40  13.0  FAQ
+  540  1388  22.0  −
+  544   760  16.0  What are your candles made of?
+  546    40  40.0  Everything you might
+  582   760  14.5  Three ingredients: raw beeswax from the Western Ghats, natural cold-pressed coconut oil and a
+  595    40  40.0  want to know before
+  604   760  14.5  100% natural cotton wick.
+  644    40  40.0  your first burn.
+  665  1387  22.0  +
+  669   760  16.0  Where does the beeswax come from?
+  736  1387  22.0  +
+  740   760  16.0  Do the candles have any fragrance?
+  807  1387  22.0  +
+  811   760  16.0  How are the candles made?
+  878  1387  22.0  +
+  882   760  16.0  Why does my candle look slightly different from the photos?
+  949  1387  22.0  +
+  953   760  16.0  What sizes are available?
+ 1020  1387  22.0  +
+ 1024   760  16.0  How long does a candle burn?
+ 1091  1387  22.0  +
+ 1095   760  16.0  Do you ship across India?
+ 1308   112  52.0  Burn & care
+ 1365   995  14.0  Burn times to be confirmed from Beehills’ own tests.
+ 1444   137  30.0  01
+ 1444   548  30.0  02
+ 1444   958  30.0  03
+ 1496   137  21.0  Trim the wick
+ 1496   548  21.0  Let the first burn reach the edge
+ 1496   958  21.0  Use a heat-safe base
+ 1539   137  14.0  Trim the cotton wick to about [5 mm] before every
+ 1539   548  14.0  Burn until the melted pool reaches the edges, so it
+ 1539   958  14.0  Place the candle on a heat-resistant plate or holder.
+ 1561   137  14.0  burn.
+ 1561   548  14.0  burns evenly after.
+ 1667   137  30.0  04
+ 1667   548  30.0  05
+ 1667   958  30.0  06
+ 1719   137  21.0  Keep away from drafts
+ 1719   548  21.0  Never leave it unattended
+ 1719   958  21.0  Store cool and dry
+ 1762   137  14.0  A still spot keeps the flame steady and the wax even.
+ 1762   548  14.0  Keep away from children, pets and anything that can
+ 1762   958  14.0  Out of direct sunlight. A soft white bloom is natural to
+ 1784   548  14.0  catch fire.
+ 1784   958  14.0  beeswax and wipes away with a soft cloth.
+ 1996    40  44.0  Sizes (diameter × height)
+ 2106    64  12.0  SIZE
+ 2106   326  12.0  DIAMETER
+ 2106   589  12.0  HEIGHT
+ 2106   851  12.0  APPROX. BURN TIME
+ 2106  1114  12.0  STATUS
+ 2154    64  15.0  2 × 3
+ 2154   326  15.0  2 in
+ 2154   589  15.0  3 in
+ 2154   851  15.0  [X] hrs
+ 2154  1126  12.5  Available
+ 2208    64  15.0  2 × 4
+ 2208   326  15.0  2 in
+ 2208   589  15.0  4 in
+ 2208   851  15.0  [X] hrs
+ 2208  1126  12.5  Available
+ 2262    64  15.0  2 × 6
+ 2262   326  15.0  2 in
+ 2262   589  15.0  6 in
+ 2262   851  15.0  [X] hrs
+ 2262  1126  12.5  Available
+ 2316    64  15.0  2.5 × 3
+ 2316   326  15.0  2.5 in
+ 2316   589  15.0  3 in
+ 2316   851  15.0  [X] hrs
+ 2316  1126  12.5  Available
+ 2370    64  15.0  2.5 × 6
+ 2370   326  15.0  2.5 in
+ 2370   589  15.0  6 in
+ 2370   851  15.0  [X] hrs
+ 2370  1126  12.5  Available
+ 2424    64  15.0  3 × 3
+ 2424   326  15.0  3 in
+ 2424   589  15.0  3 in
+ 2424   851  15.0  —
+ 2424  1126  12.5  Coming soon
+ 2478    64  15.0  3 × 6
+ 2478   326  15.0  3 in
+ 2478   589  15.0  6 in
+ 2478   851  15.0  —
+ 2478  1126  12.5  Coming soon
+ 2532    64  15.0  Jar candle
+ 2532   326  15.0  —
+ 2532   589  15.0  —
+ 2532   851  15.0  —
+ 2532  1126  12.5  Coming soon
+ 2586    64  15.0  Multi-wick
+ 2586   326  15.0  —
+ 2586   589  15.0  —
+ 2586   851  15.0  —
+ 2586  1126  12.5  Coming soon
+ 2760    72  28.0  Shipping
+ 2760   762  28.0  Returns & refunds
+ 2812    72  15.0  •  We ship across India.
+ 2812   762  15.0  •  [Return window and conditions — to confirm with Beehills]
+ 2847    72  15.0  •  Dispatch within [X] working days; delivery in [X–Y] days.
+ 2847   762  15.0  •  Damaged in transit? Send a photo within [X] days and we’ll replace it.
+ 2882    72  15.0  •  Free shipping above [₹ AMOUNT]; otherwise [₹ CHARGE].
+ 2882   762  15.0  •  Refunds go back to the original payment method in [X] days.
+ 2917    72  15.0  •  Every candle is packed by hand in our forest-green tube.
+ 3092    65  20.0  Privacy policy
+ 3092   409  20.0  Terms of service
+ 3092   753  20.0  Shipping policy
+ 3092  1097  20.0  Refund policy
+ 3094   324  18.0  →
+ 3094   668  18.0  →
+ 3094  1012  18.0  →
+ 3094  1356  18.0  →
+ 3230    88  36.0  Still have a question?
+ 3245  1233  14.0  Contact us  →
+ 3516   104  13.0  Join the hive
+ 3540   104  46.0  First word of every new
+ 3566  1243  12.5  H
+ 3566  1252  12.5  A
+ 3567  1225  12.5  ·
+ 3567  1261  12.5  N
+ 3570  1269  12.5  D
+ 3575  1204  12.5  X
+ 3575  1277  12.5  C
+ 3581  1196  12.5  A
+ 3581  1285  12.5  R
+ 3586  1188  12.5  W
+ 3588  1292  12.5  A
+ 3595   104  51.0  batch.
+ 3596  1183  12.5  S
+ 3597  1298  12.5  F
+ 3605  1179  12.5  E
+ 3605  1302  12.5  T
+ 3615  1176  12.5  E
+ 3615  1306  12.5  E
+ 3625  1174  12.5  B
+ 3625  1308  12.5  D
+ 3642  1174  12.5  W
+ 3646  1308  12.5  ·
+ 3653  1176  12.5  A
+ 3659  1301  12.5  W
+ 3661  1179  12.5  R
+ 3669  1298  12.5  E
+ 3675  1188  12.5  ·
+ 3676  1292  12.5  S
+ 3683  1285  12.5  T
+ 3689  1204  12.5  S
+ 3689  1278  12.5  E
+ 3694  1214  12.5  T
+ 3694  1270  12.5  R
+ 3696   520  14.5  Subscribe  →
+ 3697   127  15.0  Enter your email
+ 3697  1223  12.5  A
+ 3697  1261  12.5  N
+ 3700  1233  12.5  H
+ 3701  1243  12.5  G
+ 3748   104  12.5  Harvest notes and early access. No noise, unsubscribe anytime.
+ 3854   358  12.0  SHOP
+ 3854   613  12.0  BEEHILLS
+ 3854   867  12.0  HELP
+ 3854  1122  12.0  CONTACT
+ 3884   358  14.5  All candles
+ 3884   613  14.5  Our story
+ 3884   867  14.5  Shipping & delivery
+ 3884  1122  14.5  WhatsApp [+91 NUMBER]
+ 3916   358  14.5  2-inch pillars
+ 3916   613  14.5  Our process
+ 3916   867  14.5  Returns & refunds
+ 3916  1122  14.5  [hello@beehills.in]
+ 3926   104  14.0  Beeswax candles from the
+ 3948   104  14.0  Western Ghats. Own your
+ 3948   358  14.5  2.5-inch pillars
+ 3948   613  14.5  The Western Ghats
+ 3948   867  14.5  Track your order
+ 3948  1122  14.5  [Business address], [City]
+ 3970   104  14.0  atmosphere.
+ 3980   358  14.5  Gift sets
+ 3980   613  14.5  Corporate gifting
+ 3980   867  14.5  Burn & care guide
+ 3980  1122  14.5  Mon–Sat, 10am–6pm
+ 4012   358  14.5  Coming soon
+ 4012   613  14.5  My account
+ 4012   867  14.5  FAQ
+ 4120    96 254.0  BeeHills.
+ 4130   104  12.5  © 2026 Beehills. All rights reserved.
+ 4130   530  12.0  UPI
+ 4130   577  12.0  RuPay
+ 4130   641  12.0  VISA
+ 4130   696  12.0  Mastercard
+ 4130   793  12.0  COD
+ 4130  1044  12.5  Privacy
+ 4130  1102  12.5  Terms
+ 4130  1154  12.5  Shipping policy
+ 4130  1257  12.5  Refund policy
+ 4415    40  12.5  Designed by Jerfin Design
+ 4415  1322  12.5  Back to top ↑

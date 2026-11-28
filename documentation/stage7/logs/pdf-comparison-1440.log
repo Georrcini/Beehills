@@ -1,0 +1,203 @@
+=== /process vs PDF (process) at 1440
+breadcrumb                         y   138 pdf   138 Δy    1   x   40 Δx   0
+eyebrow                            y   188 pdf   189 Δy    0   x   40 Δx   0
+title line 1                       y   234 pdf   234 Δy    0   x   40 Δx   0
+title accent                       y   318 pdf   318 Δy    0   x   40 Δx   0
+description                        y   315 pdf   315 Δy    0   x 1022 Δx   0
+stat 4 value                       y  1162 pdf  1162 Δy    0   x 1103 Δx   0
+stat 1 label                       y  1231 pdf  1232 Δy    0   x   68 Δx   0
+stat 2 body                        y  1258 pdf  1258 Δy    0   x  413 Δx   0
+step 01 number                     y  1534 pdf  1534 Δy    0   x  760 Δx   0
+step 01 title                      y  1595 pdf  1595 Δy    0   x  760 Δx   0
+step 01 body                       y  1703 pdf  1703 Δy    0   x  760 Δx   0
+step 01 tag                        y  1776 pdf  1776 Δy    0   x  776 Δx   1
+step 02 number                     y  2110 pdf  2110 Δy    0   x   40 Δx   0
+step 02 title                      y  2171 pdf  2171 Δy    0   x   40 Δx   0
+step 02 tag                        y  2352 pdf  2352 Δy    0   x   56 Δx   1
+step 03 number                     y  2686 pdf  2686 Δy    0   x  760 Δx   0
+step 04 number                     y  3262 pdf  3262 Δy    0   x   40 Δx   0
+step 05 number                     y  3838 pdf  3838 Δy    0   x  760 Δx   0
+step 06 number                     y  4414 pdf  4414 Δy    0   x   40 Δx   0
+step 06 tag                        y  4656 pdf  4656 Δy    0   x   56 Δx   1
+ingredients title                  y  4924 pdf  4923 Δy    2   x   40 Δx   0
+ingredients note                   y  4958 pdf  4956 Δy    2   x 1227 Δx   1
+ingredient 1 name                  y  5359 pdf  5359 Δy    0   x   68 Δx   0
+ingredient 1 body                  y  5400 pdf  5400 Δy    0   x   68 Δx   0
+leave-out title                    y  5692 pdf  5692 Δy    0   x  112 Δx   0
+leave-out accent                   y  5760 pdf  5759 Δy    1   x  112 Δx   0
+leave-out card 1                   y  5937 pdf  5936 Δy    1   x  142 Δx   1
+leave-out card 1 body              y  5982 pdf  5981 Δy    1   x  142 Δx   1
+closing title                      y  6284 pdf  6283 Δy    1   x  477 Δx   1
+closing primary                    y  6381 pdf  6380 Δy    1   x  584 Δx   0
+closing secondary                  y  6383 pdf  6381 Δy    2   x  757 Δx   0
+footer newsletter                  y  6607 pdf  6607 Δy    1   x  104 Δx   0
+hero photo                         box [40,409,1400,1027]         pdf [40,409,1400,1027]         Δ 0,0,0,0
+stat card 1                        box [40,1099,365,1298]         pdf [40,1099,365,1298]         Δ 0,0,0,0
+step 01 photo                      box [40,1415,680,1895]         pdf [40,1415,680,1895]         Δ 0,0,0,0
+ingredient card 1                  box [40,5009,480,5462]         pdf [40,5009,480,5462]         Δ 0,0,0,0
+leave-out panel                    box [40,5582,1400,6109]        pdf [40,5582,1400,6109]        Δ 0,0,0,0
+page height 7547 · largest |Δ| 2
+
+=== /story vs PDF (story) at 1440
+breadcrumb                         y   138 pdf   138 Δy    1   x   40 Δx   0
+eyebrow                            y   172 pdf   172 Δy    1   x   40 Δx   0
+title line 1                       y   220 pdf   219 Δy    1   x   40 Δx   0
+title accent                       y   308 pdf   307 Δy    1   x   40 Δx   0
+hero photo                         box [40,408,1400,1028]         pdf [40,408,1400,1028]         Δ 0,0,0,0
+wg eyebrow                         y  1154 pdf  1156 Δy   -1   x   40 Δx   0
+wg statement                       y  1205 pdf  1205 Δy    0   x   40 Δx   0
+wg paragraph 1                     y  1197 pdf  1196 Δy    1   x  768 Δx   0
+wg paragraph 2                     y  1298 pdf  1297 Δy    1   x  768 Δx   0
+tagline eyebrow                    y  1709 pdf  1709 Δy    1   x  674 Δx   1
+tagline title                      y  1766 pdf  1766 Δy    1   x  226 Δx   1
+tagline accent                     y  1858 pdf  1858 Δy    1   x  391 Δx   1
+tagline band                       box [40,1568,1400,2015]        pdf [40,1568,1400,2015]        Δ 0,0,0,0
+values title                       y  2186 pdf  2187 Δy    0   x   40 Δx   0
+value 1 title                      y  2372 pdf  2372 Δy    0   x   68 Δx   0
+value 1 body                       y  2437 pdf  2438 Δy   -1   x   68 Δx   0
+value 2 body                       y  2411 pdf  2412 Δy   -1   x  413 Δx   0
+value card 1                       box [40,2273,365,2496]         pdf [40,2273,365,2497]         Δ 0,0,0,-1
+founder eyebrow                    y  2804 pdf  2806 Δy   -1   x  680 Δx   0
+founder quote                      y  2855 pdf  2855 Δy    0   x  712 Δx  32
+founder name                       y  3051 pdf  3051 Δy    0   x  680 Δx   0
+founder role                       y  3105 pdf  3105 Δy    0   x  680 Δx   0
+portrait                           box [40,2616,600,3296]         pdf [40,2617,600,3297]         Δ 0,-1,0,-1
+hands title                        y  3436 pdf  3437 Δy   -1   x   40 Δx   0
+hands accent                       y  3496 pdf  3497 Δy    0   x   40 Δx   0
+hands note                         y  3523 pdf  3524 Δy   -1   x 1124 Δx   1
+hands card 1 photo                 box [40,3568,480,4108]         pdf [40,3569,480,4109]         Δ 0,-1,0,-1
+hands card 1 title                 y  4135 pdf  4136 Δy   -1   x   40 Δx   0
+hands card 1 body                  y  4179 pdf  4180 Δy   -1   x   40 Δx   0
+growing panel                      box [40,4310,1400,4801]        pdf [40,4311,1400,4802]        Δ 0,-1,0,-1
+growing title                      y  4408 pdf  4410 Δy   -1   x  114 Δx   1
+growing intro                      y  4488 pdf  4489 Δy   -1   x  114 Δx   1
+growing badge                      y  4567 pdf  4568 Δy   -1   x  154 Δx   2
+growing tile title                 y  4608 pdf  4609 Δy   -1   x  138 Δx   1
+growing notify                     y  4703 pdf  4704 Δy   -1   x  139 Δx   2
+footer newsletter                  y  5000 pdf  5002 Δy   -1   x  104 Δx   0
+page height 5941 · largest |Δ| 32
+
+=== /help vs PDF (help) at 1440
+breadcrumb                         y   138 pdf   138 Δy    1   x   40 Δx   0
+title                              y   208 pdf   208 Δy    0   x   40 Δx   0
+tab burn                           y   415 pdf   415 Δy    0   x  139 Δx   2
+faq eyebrow                        y   524 pdf   526 Δy   -1   x   40 Δx   0
+faq title                          y   565 pdf   566 Δy   -1   x   40 Δx   0
+faq q1                             y   551 pdf   552 Δy   -1   x  760 Δx   0
+faq a1                             y   588 pdf   589 Δy   -1   x  760 Δx   0
+faq q2                             y   677 pdf   677 Δy    0   x  760 Δx   0
+faq q8                             y  1103 pdf  1103 Δy    0   x  760 Δx   0
+burn title                         y  1337 pdf  1337 Δy    1   x  112 Δx   0
+burn 01                            y  1458 pdf  1459 Δy   -1   x  138 Δx   1
+burn card 1 title                  y  1507 pdf  1507 Δy    1   x  138 Δx   1
+burn card 1 body                   y  1547 pdf  1546 Δy    1   x  138 Δx   1
+burn card 4 title                  y  1730 pdf  1730 Δy    1   x  138 Δx   1
+burn card 4 body                   y  1770 pdf  1769 Δy    1   x  138 Δx   1
+sizes title                        y  2021 pdf  2020 Δy    1   x   40 Δx   0
+sizes row 1                        y  2162 pdf  2161 Δy    1   x   64 Δx   0
+sizes row 9                        y  2595 pdf  2593 Δy    2   x   64 Δx   0
+shipping title                     y  2775 pdf  2774 Δy    1   x   72 Δx   0
+shipping p4                        y  2924 pdf  2925 Δy    0   x   92 Δx  20
+returns title                      y  2775 pdf  2774 Δy    1   x  762 Δx   0
+policy 1                           y  3106 pdf  3102 Δy    4   x   65 Δx   0
+cta title                          y  3250 pdf  3248 Δy    2   x   88 Δx   0
+cta button                         y  3255 pdf  3252 Δy    3   x 1232 Δx  -1
+footer newsletter                  y  3524 pdf  3523 Δy    2   x  104 Δx   0
+sizes card                         box [40,2084,1400,2631]        pdf [40,2083,1400,2630]        Δ 0,1,0,1
+burn panel                         box [40,1237,1400,1902]        pdf [40,1237,1400,1901]        Δ 0,0,0,1
+burn card 1                        box [112,1420,507,1607]        pdf [112,1419,507,1606]        Δ 0,1,0,1
+search input                       box [40,311,562,369]           pdf [39,311,561,369]           Δ 1,0,1,0
+shipping card                      box [40,2727,710,2971]         pdf [40,2726,710,2970]         Δ 0,1,0,1
+policy card 1                      box [40,3066,368,3146]         pdf [39,3065,369,3145]         Δ 1,1,-1,1
+cta band                           box [40,3186,1400,3325]        pdf [40,3184,1400,3323]        Δ 0,2,0,2
+page height 4464 · largest |Δ| 20
+
+=== /contact vs PDF (contact) at 1440
+breadcrumb                         y   138 pdf   138 Δy    1   x   40 Δx   0
+eyebrow                            y   172 pdf   172 Δy    1   x   40 Δx   0
+title line 1                       y   218 pdf   217 Δy    1   x  266 Δx 226
+title accent                       y   302 pdf   301 Δy    1   x   40 Δx   0
+description                        y   322 pdf   322 Δy    0   x 1000 Δx   0
+card eyebrow 1                     y   444 pdf   444 Δy    0   x   70 Δx   1
+card value 1                       y   478 pdf   478 Δy    0   x   70 Δx   1
+card body 1                        y   519 pdf   519 Δy    0   x   70 Δx   1
+card value 2                       y   478 pdf   478 Δy    0   x  414 Δx   1
+whatsapp card                      box [40,408,368,561]           pdf [40,408,368,559]           Δ 0,0,0,2
+form title                         y   698 pdf   698 Δy    0   x   96 Δx   0
+label name                         y   752 pdf   752 Δy    0   x   96 Δx   0
+label phone                        y   848 pdf   848 Δy    0   x   96 Δx   0
+label order                        y   944 pdf   944 Δy    0   x   96 Δx   0
+label message                      y  1040 pdf  1040 Δy    0   x   96 Δx   0
+name input                         box [96,771,471,825]           pdf [95,770,471,824]           Δ 1,1,0,1
+order input                        box [96,963,860,1017]          pdf [95,962,861,1016]          Δ 1,1,-1,1
+message input                      box [96,1059,860,1201]         pdf [95,1058,861,1200]         Δ 1,1,-1,1
+form card                          box [40,623,916,1327]          pdf [40,623,916,1327]          Δ 0,0,0,0
+submit                             box [96,1219,368,1273]         pdf [96,1217,287,1271]         Δ 0,2,81,2
+workshop card                      box [940,623,1400,1327]        pdf [940,623,1400,1327]        Δ 0,0,0,0
+workshop eyebrow                   y  1062 pdf  1062 Δy    0   x  972 Δx   0
+workshop title                     y  1099 pdf  1099 Δy    0   x  972 Δx   0
+workshop address                   y  1184 pdf  1184 Δy    0   x  972 Δx   0
+workshop hours                     y  1246 pdf  1246 Δy    0   x  972 Δx   0
+cta title                          y  1518 pdf  1517 Δy    1   x   96 Δx   0
+cta text                           y  1567 pdf  1568 Δy    0   x   96 Δx   0
+cta button                         y  1537 pdf  1536 Δy    2   x 1194 Δx  -1
+cta band                           box [40,1447,1400,1627]        pdf [40,1447,1400,1627]        Δ 0,0,0,0
+footer newsletter                  y  1826 pdf  1827 Δy    0   x  104 Δx   0
+page height 2766 · largest |Δ| 226
+
+=== /gifting vs PDF (gifting) at 1440
+breadcrumb                         y   138 pdf   138 Δy    1   x   40 Δx   0
+eyebrow                            y   274 pdf   275 Δy    0   x   40 Δx   0
+title line 1                       y   334 pdf   334 Δy    0   x   40 Δx   0
+title accent                       y   412 pdf   412 Δy    0   x   40 Δx   0
+hero text                          y   499 pdf   499 Δy    0   x   40 Δx   0
+hero primary                       y   610 pdf   610 Δy    0   x   65 Δx   1
+hero secondary                     y   612 pdf   611 Δy    1   x  241 Δx   1
+hero photo                         box [720,173,1400,733]         pdf [720,172,1400,732]         Δ 0,1,0,1
+sets title                         y   879 pdf   880 Δy    0   x   40 Δx   0
+set card 1                         box [40,962,480,1576]          pdf [40,962,480,1576]          Δ 0,0,0,0
+set badge 1                        y   990 pdf   990 Δy    0   x   68 Δx   0
+set name 1                         y  1402 pdf  1402 Δy    0   x   68 Δx   0
+set price 1                        y  1406 pdf  1408 Δy   -2   x  380 Δx   2
+set body 1                         y  1445 pdf  1445 Δy    0   x   68 Δx   0
+set add 1                          y  1522 pdf  1522 Δy    0   x  109 Δx -49
+occasions title                    y  1719 pdf  1719 Δy    0   x   40 Δx   0
+occasion number 1                  y  1834 pdf  1834 Δy    0   x   70 Δx   1
+occasion title 1                   y  1882 pdf  1882 Δy    0   x   70 Δx   1
+occasion body 1                    y  1920 pdf  1921 Δy   -1   x   70 Δx   1
+occasion card 1                    box [40,1790,368,1980]         pdf [40,1790,368,1980]         Δ 0,0,0,0
+packed panel                       box [40,2100,1400,2663]        pdf [40,2100,1400,2664]        Δ 0,0,0,-1
+packed title                       y  2200 pdf  2200 Δy    0   x  112 Δx   0
+packed accent                      y  2258 pdf  2260 Δy   -1   x  112 Δx   0
+packed step 1                      y  2337 pdf  2337 Δy    0   x  161 Δx   0
+packed step 1 body                 y  2360 pdf  2360 Δy    0   x  161 Δx   0
+packed step 4                      y  2550 pdf  2550 Δy    0   x  161 Δx  -2
+note eyebrow                       y  2309 pdf  2309 Δy    0   x  756 Δx   0
+note message                       y  2355 pdf  2355 Δy    0   x  777 Δx  21
+note from                          y  2450 pdf  2451 Δy    0   x  756 Δx   0
+note card                          box [720,2267,1328,2497]       pdf [720,2267,1328,2497]       Δ 0,0,0,0
+corporate eyebrow                  y  2790 pdf  2792 Δy   -1   x   40 Δx   0
+corporate title                    y  2840 pdf  2842 Δy   -2   x   40 Δx   0
+corporate accent                   y  2899 pdf  2902 Δy   -2   x   40 Δx   0
+corporate text                     y  2971 pdf  2972 Δy   -1   x   40 Δx   0
+corporate photo                    box [40,3032,640,3472]         pdf [40,3032,640,3472]         Δ 0,0,0,0
+corporate form card                box [712,2878,1400,3472]       pdf [712,2878,1400,3472]       Δ 0,0,0,0
+label your name                    y  2929 pdf  2929 Δy    0   x  756 Δx   0
+label quantity                     y  3121 pdf  3121 Δy    0   x  756 Δx   0
+label message                      y  3217 pdf  3217 Δy    0   x  756 Δx   0
+enquiry message                    box [756,3236,1356,3358]       pdf [755,3235,1357,3357]       Δ 1,1,-1,1
+enquiry submit                     box [756,3376,1356,3430]       pdf [756,3374,1356,3428]       Δ 0,2,0,2
+footer newsletter                  y  3671 pdf  3672 Δy    0   x  104 Δx   0
+page height 4611 · largest |Δ| 49
+
+=== /this-page-does-not-exist vs PDF (404) at 1440
+title                              y   437 pdf   437 Δy    0   x  426 Δx  -1
+text line 1                        y   507 pdf   507 Δy    0   x  501 Δx   0
+button home                        y   588 pdf   588 Δy    0   x  527 Δx  -1
+button shop                        y   588 pdf   588 Δy    0   x  680 Δx   1
+button help                        y   590 pdf   589 Δy    1   x  854 Δx   2
+panel                              box [40,130,1400,890]          pdf [40,130,1400,890]          Δ 0,0,0,0
+hills                              box [40,674,1400,890]          pdf [40,674,1400,890]          Δ 0,0,0,0
+footer newsletter                  y  1091 pdf  1090 Δy    2   x  104 Δx   0
+page height 2031 · largest |Δ| 2
+

@@ -1,0 +1,39 @@
+E1  two transactions lock the same guest cart with SELECT … FOR UPDATE; the first deletes it
+  +  639ms A FOR UPDATE rows: 1
+  +  964ms B requests lock (waits for A)
+  + 2170ms A deleted guest cart, committing
+  + 2185ms B FOR UPDATE rows: 0
+E2  conditional UPDATE … WHERE status='ACTIVE' as a claim (no explicit lock)
+  + 2608ms A claim count: 1
+  + 4118ms A committing
+  + 4135ms B claim count: 0
+E2b plain read (no lock) while A holds the claim: B still sees the old row until A commits
+  + 4862ms B plain findFirst ACTIVE: true
+  + 5770ms A committing
+E3  two transactions create the user's ACTIVE cart at the same time
+  + 6194ms A created, holding
+  + 6489ms B creating (waits on the partial unique index)
+  + 7701ms A committing
+  + 7730ms B failed: P2002 {"driverAdapterError":{"name":"DriverAdapterError","cause":{"originalCode":"23505","originalMessage":"duplicate key value violates unique constraint \"carts_one_active_cart_per_user\"","kind":"UniqueConstraintViolation","constraint":{"fields":["\"userId\""]},"table":"carts"}},"modelName":"Cart"} Unique constraint failed on the fields: (`"userId"`)
+E4  two increments of the same user line (ON CONFLICT DO UPDATE) at the same time
+  + 8145ms A line -> 3
+  + 9346ms A committing
+  + 9363ms B line -> 7 (after waiting for A)
+  + 9396ms final line: 7
+E5  guest add-to-cart of a NEW line while a merge holds FOR UPDATE on the guest cart and then deletes it
+  + 9771ms merge FOR UPDATE rows: 1
+  +10067ms guest add inserts a new line (FK check needs KEY SHARE on the cart row)
+  +11300ms merge deleted guest cart, committing
+  +11331ms guest add failed: P2003 {"modelName":"CartItem","driverAdapterError":{"name":"DriverAdapterError","cause":{"originalCode":"23503","originalMessage":"insert or update on table \"cart_items\" violates foreign key constraint \"cart_items_cartId_fkey\"","kind":"ForeignKeyConstraintViolation","constraint":{"index":"cart_items_cartId_fkey"}}}} Foreign key constraint violated on the constraint: `cart_items_cartId_fkey`
+E6  guest add INCREMENTS an existing line (holds the line lock, then touches the cart) while a merge locks the cart and then deletes it
+  +11742ms guest add holds line lock
+  +12059ms merge FOR UPDATE rows: 1
+  +12548ms guest add touches cart row
+  +13081ms guest add done
+  +13082ms merge failed: P2034 {"modelName":"Cart","driverAdapterError":{"name":"DriverAdapterError","cause":{"originalCode":"40P01","originalMessage":"deadlock detected","kind":"TransactionWriteConflict"}}} Transaction failed due to a write conflict or a deadlock. Please retry your transaction
+E7  merge locks the guest cart and its lines FIRST (cart row, then lines) — guest increment arrives after
+  +13499ms merge FOR UPDATE rows: 1
+  +13501ms merge lines locked: 1
+  +13796ms guest add increments existing line
+  +14734ms merge deleted, committing
+  +14749ms guest add updated rows: 0

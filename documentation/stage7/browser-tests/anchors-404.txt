@@ -1,0 +1,8 @@
+title | This path got lost
+text line 1 | The page you’re looking for
+button home | Back to home
+button shop | Shop candles
+button help | Get help
+panel | @section[aria-labelledby=not-found-title] > div | 40,130,1400,890
+hills | @section[aria-labelledby=not-found-title] img | 40,674,1400,890
+footer newsletter | Join the hive

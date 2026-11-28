@@ -25,6 +25,7 @@ enum ProductReviewStatus {
   REJECTED
 }
 
+
 model User {
   id              String     @id @default(cuid())
   name            String?
@@ -163,6 +164,7 @@ model PasswordResetToken {
   @@index([expiresAt])
   @@map("password_reset_tokens")
 }
+
 
 model ProductReview {
   id          String  @id @default(cuid())

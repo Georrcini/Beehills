@@ -1,0 +1,15 @@
+  Dashboard          y=170.0 h=40.0
+  Reports            y=212.0 h=40.0
+H Sales              y=274.0 h=16.0
+  Orders12           y=298.0 h=40.0
+  Returns & refunds3 y=340.0 h=40.0
+  Customers612       y=382.0 h=40.0
+H Catalogue          y=444.0 h=16.0
+  Products2 out      y=468.0 h=40.0
+  Gifting & bookings y=510.0 h=40.0
+H Engage             y=572.0 h=16.0
+  Inbox5             y=596.0 h=40.0
+  Marketing          y=638.0 h=40.0
+H Workspace          y=700.0 h=16.0
+  Website content    y=724.0 h=40.0
+  Settings           y=766.0 h=40.0

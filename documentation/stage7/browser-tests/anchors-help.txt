@@ -1,0 +1,32 @@
+breadcrumb | Home
+title | How can we
+tab burn | Burn & care
+faq eyebrow | FAQ | 2
+faq title | Everything you might
+faq q1 | What are your candles made of?
+faq a1 | Three ingredients: raw beeswax
+faq q2 | Where does the beeswax come from?
+faq q8 | Do you ship across India?
+burn title | Burn & | 2
+burn 01 | 01
+burn card 1 title | Trim the wick
+burn card 1 body | Trim the cotton wick to about
+burn card 4 title | Keep away from drafts
+burn card 4 body | A still spot keeps the flame
+sizes title | Sizes | 2
+sizes row 1 | 2 × 3
+sizes row 9 | Multi-wick
+shipping title | Shipping | 2
+shipping p4 | Every candle is packed by hand
+returns title | Returns & refunds
+policy 1 | Privacy policy
+cta title | Still have a question?
+cta button | Contact us
+footer newsletter | Join the hive
+sizes card | @#sizes > div | 40,2083,1400,2630
+burn panel | @#burn-care > div | 40,1237,1400,1901
+burn card 1 | @#burn-care li | 112,1419,507,1606
+search input | @#help-search | 39,311,561,369
+shipping card | @#shipping > div | 40,2726,710,2970
+policy card 1 | @#policies li | 39,3065,369,3145
+cta band | @section[aria-label="Still have a question?"] > div | 40,3184,1400,3323

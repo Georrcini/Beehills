@@ -1,0 +1,324 @@
+[
+ {
+  "label": "breadcrumb",
+  "text": "Home",
+  "nth": 1,
+  "pdf": {
+   "x": 40.0,
+   "top": 131.0,
+   "bottom": 144.0,
+   "cy": 137.5
+  }
+ },
+ {
+  "label": "eyebrow",
+  "text": "Contact",
+  "nth": 2,
+  "pdf": {
+   "x": 40.0,
+   "top": 165.0,
+   "bottom": 178.0,
+   "cy": 171.5
+  }
+ },
+ {
+  "label": "title line 1",
+  "text": "love to",
+  "nth": 1,
+  "pdf": {
+   "x": 40.0,
+   "top": 177.0,
+   "bottom": 257.0,
+   "cy": 217.0
+  }
+ },
+ {
+  "label": "title accent",
+  "text": "hear from you.",
+  "nth": 1,
+  "pdf": {
+   "x": 40.0,
+   "top": 257.0,
+   "bottom": 345.0,
+   "cy": 301.0
+  }
+ },
+ {
+  "label": "description",
+  "text": "Questions about a candle, an order",
+  "nth": 1,
+  "pdf": {
+   "x": 1000.0,
+   "top": 314.5,
+   "bottom": 330.0,
+   "cy": 322.2
+  }
+ },
+ {
+  "label": "card eyebrow 1",
+  "text": "WHATSAPP",
+  "nth": 1,
+  "pdf": {
+   "x": 69.0,
+   "top": 438.0,
+   "bottom": 450.0,
+   "cy": 444.0
+  }
+ },
+ {
+  "label": "card value 1",
+  "text": "[+91 NUMBER]",
+  "nth": 1,
+  "pdf": {
+   "x": 69.0,
+   "top": 466.0,
+   "bottom": 490.0,
+   "cy": 478.0
+  }
+ },
+ {
+  "label": "card body 1",
+  "text": "Fastest for orders",
+  "nth": 1,
+  "pdf": {
+   "x": 69.0,
+   "top": 512.0,
+   "bottom": 526.0,
+   "cy": 519.0
+  }
+ },
+ {
+  "label": "card value 2",
+  "text": "[hello@beehills.in]",
+  "nth": 1,
+  "pdf": {
+   "x": 413.0,
+   "top": 466.0,
+   "bottom": 490.0,
+   "cy": 478.0
+  }
+ },
+ {
+  "label": "whatsapp card",
+  "selector": "ul[aria-label=\"Ways to reach us\"] li > *",
+  "box": [
+   40.0,
+   408.0,
+   368.0,
+   559.0
+  ]
+ },
+ {
+  "label": "form title",
+  "text": "Send us a message",
+  "nth": 1,
+  "pdf": {
+   "x": 96.0,
+   "top": 681.0,
+   "bottom": 715.0,
+   "cy": 698.0
+  }
+ },
+ {
+  "label": "label name",
+  "text": "Name",
+  "nth": 1,
+  "pdf": {
+   "x": 96.0,
+   "top": 745.5,
+   "bottom": 759.0,
+   "cy": 752.2
+  }
+ },
+ {
+  "label": "label phone",
+  "text": "Phone (optional)",
+  "nth": 1,
+  "pdf": {
+   "x": 96.0,
+   "top": 841.5,
+   "bottom": 855.0,
+   "cy": 848.2
+  }
+ },
+ {
+  "label": "label order",
+  "text": "Order number (if any)",
+  "nth": 1,
+  "pdf": {
+   "x": 96.0,
+   "top": 937.5,
+   "bottom": 951.0,
+   "cy": 944.2
+  }
+ },
+ {
+  "label": "label message",
+  "text": "Message",
+  "nth": 1,
+  "pdf": {
+   "x": 96.0,
+   "top": 1033.5,
+   "bottom": 1047.0,
+   "cy": 1040.2
+  }
+ },
+ {
+  "label": "name input",
+  "selector": "#contact-name",
+  "box": [
+   95.0,
+   770.0,
+   471.0,
+   824.0
+  ]
+ },
+ {
+  "label": "order input",
+  "selector": "#contact-order",
+  "box": [
+   95.0,
+   962.0,
+   861.0,
+   1016.0
+  ]
+ },
+ {
+  "label": "message input",
+  "selector": "#contact-message",
+  "box": [
+   95.0,
+   1058.0,
+   861.0,
+   1200.0
+  ]
+ },
+ {
+  "label": "form card",
+  "selector": "section[aria-labelledby=message-title]",
+  "box": [
+   40.0,
+   623.0,
+   916.0,
+   1327.0
+  ]
+ },
+ {
+  "label": "submit",
+  "selector": "[role=form] > span > button",
+  "box": [
+   96.0,
+   1217.0,
+   287.0,
+   1271.0
+  ]
+ },
+ {
+  "label": "workshop card",
+  "selector": "section[aria-labelledby=workshop-title]",
+  "box": [
+   940.0,
+   623.0,
+   1400.0,
+   1327.0
+  ]
+ },
+ {
+  "label": "workshop eyebrow",
+  "text": "OUR WORKSHOP",
+  "nth": 1,
+  "pdf": {
+   "x": 972.0,
+   "top": 1056.0,
+   "bottom": 1068.0,
+   "cy": 1062.0
+  }
+ },
+ {
+  "label": "workshop title",
+  "text": "Handcrafted in the Western",
+  "nth": 1,
+  "pdf": {
+   "x": 972.0,
+   "top": 1086.0,
+   "bottom": 1112.0,
+   "cy": 1099.0
+  }
+ },
+ {
+  "label": "workshop address",
+  "text": "[Business address]",
+  "nth": 1,
+  "pdf": {
+   "x": 972.0,
+   "top": 1176.5,
+   "bottom": 1191.0,
+   "cy": 1183.8
+  }
+ },
+ {
+  "label": "workshop hours",
+  "text": "[Opening hours]",
+  "nth": 1,
+  "pdf": {
+   "x": 972.0,
+   "top": 1238.5,
+   "bottom": 1253.0,
+   "cy": 1245.8
+  }
+ },
+ {
+  "label": "cta title",
+  "text": "Looking for a quick answer?",
+  "nth": 1,
+  "pdf": {
+   "x": 96.0,
+   "top": 1497.0,
+   "bottom": 1537.0,
+   "cy": 1517.0
+  }
+ },
+ {
+  "label": "cta text",
+  "text": "Ingredients, sizes, burn care",
+  "nth": 1,
+  "pdf": {
+   "x": 96.0,
+   "top": 1560.0,
+   "bottom": 1575.0,
+   "cy": 1567.5
+  }
+ },
+ {
+  "label": "cta button",
+  "text": "Visit help",
+  "nth": 1,
+  "pdf": {
+   "x": 1195.0,
+   "top": 1528.5,
+   "bottom": 1542.5,
+   "cy": 1535.5
+  }
+ },
+ {
+  "label": "cta band",
+  "selector": "section[aria-label=\"Looking for a quick answer?\"] > div",
+  "box": [
+   40.0,
+   1447.0,
+   1400.0,
+   1627.0
+  ]
+ },
+ {
+  "label": "footer newsletter",
+  "text": "Join the hive",
+  "nth": 1,
+  "pdf": {
+   "x": 104.0,
+   "top": 1820.0,
+   "bottom": 1833.0,
+   "cy": 1826.5
+  }
+ }
+]

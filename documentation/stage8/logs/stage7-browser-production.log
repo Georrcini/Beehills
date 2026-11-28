@@ -1,0 +1,108 @@
+[routes]
+  PASS  /process → 200
+  PASS  /story → 200
+  PASS  /help → 200
+  PASS  /contact → 200
+  PASS  /gifting → 200
+  PASS  /this-page-does-not-exist → 404
+  PASS  /shop → 200
+[/process]
+  PASS  process: h1 starts "From the Western Ghats"
+  PASS  process: header highlights "Our Process" (Our Process)
+  PASS  process: one header and one Footer B
+  PASS  process: no broken images
+  PASS  process: every image has an alt attribute
+  PASS  process: 3 labelled photo placeholders (3/3)
+  PASS  six steps
+  PASS  closing CTAs → /shop and /story
+  PASS  clicking 'Read our story' opens /story
+[/story]
+  PASS  story: h1 starts "Our home, our heritage,"
+  PASS  story: header highlights "Story" (Story)
+  PASS  story: one header and one Footer B
+  PASS  story: no broken images
+  PASS  story: every image has an alt attribute
+  PASS  story: 3 labelled photo placeholders (3/3)
+  PASS  footer target #western-ghats exists
+  PASS  mismatched hero caption not rendered (D7)
+  PASS  founder placeholder visible (D9)
+  PASS  'Notify me when they launch' disabled with visible 'Coming soon'
+  PASS  clicking 'Notify me' does nothing (no request, no navigation)
+[/help]
+  PASS  help: h1 starts "How can we help?"
+  PASS  help: header highlights "nothing" ()
+  PASS  help: one header and one Footer B
+  PASS  help: no broken images
+  PASS  help: every image has an alt attribute
+  PASS  help: 0 labelled photo placeholders (0/0)
+  PASS  FAQ tab active by default (D4)
+  PASS  tab 'Sizes' → #sizes, highlighted, section in view (top 24px)
+  PASS  tab 'Burn & care' → #burn-care, highlighted, section in view (top 24px)
+  PASS  tab 'Shipping & returns' → #shipping, highlighted, section in view (top 24px)
+  PASS  tab 'Policies' → #policies, highlighted, section in view (top 24px)
+  PASS  tab 'FAQ' → #faq, highlighted, section in view (top 24px)
+  PASS  browser Back → #policies, tab follows (#policies, Policies)
+  PASS  direct link /help#shipping highlights its tab and scrolls to it
+  PASS  8 FAQ questions, the first open
+  PASS  mouse: opening Q2 shows the PDF-sourced answer
+  PASS  keyboard: Enter opens Q7 → '[To be confirmed by BeeHills.]' (D2)
+  PASS  keyboard: Space closes it again
+  PASS  design note 'Burn times to be confirmed…' hidden (D6)
+  PASS  search field and button disabled, 'Coming soon' visible
+  PASS  policy cards disabled with 'Coming soon' (no links)
+  PASS  keyboard: Tab never reaches the search controls or policy cards
+  PASS  'Contact us' → /contact (D10)
+  PASS  footer targets #faq, #burn-care, #shipping exist
+  PASS  no requests sent from /help (0)
+[/contact]
+  PASS  contact: h1 starts "We’d love to"
+  PASS  contact: header highlights "nothing" ()
+  PASS  contact: one header and one Footer B
+  PASS  contact: no broken images
+  PASS  contact: every image has an alt attribute
+  PASS  contact: 0 labelled photo placeholders (0/0)
+  PASS  no <form> element: the designed form cannot submit (D5)
+  PASS  every field, the topic select and Send are disabled
+  PASS  Send message shows 'Coming soon'
+  PASS  mouse + typing: nothing entered, nothing sent
+  PASS  keyboard: Tab never reaches the form controls
+  PASS  Enter sends nothing
+  PASS  'Map embed goes here' hidden (D6)
+  PASS  business placeholders visible (D9)
+  PASS  workshop shows '[Opening hours]', no unconfirmed hours (correction)
+  PASS  contextual links: Bulk & corporate → /gifting#corporate, Visit help & FAQ → /help
+[/gifting]
+  PASS  gifting: h1 starts "Gifts that carry"
+  PASS  gifting: header highlights "Gifting" (Gifting)
+  PASS  gifting: one header and one Footer B
+  PASS  gifting: no broken images
+  PASS  gifting: every image has an alt attribute
+  PASS  gifting: 5 labelled photo placeholders (5/5)
+  PASS  3 × Add to cart and 3 × Add a note, all disabled (D8)
+  PASS  Add to cart and Add a note both show a visible 'Coming soon' (+ aria-label + tooltip)
+  PASS  Add a note keeps its designed 121×50 size; the tag fits inside it
+  PASS  clicking gift-set buttons adds nothing (no request, cart badge stays 0)
+  PASS  five photo placeholders (D3)
+  PASS  design note on set contents hidden (D6)
+  PASS  [₹ PRICE] on all three sets
+  PASS  'Shop gift sets' → #gift-sets
+  PASS  'Corporate & bulk orders' → #corporate
+  PASS  corporate enquiry: all controls disabled, 'Send enquiry' shows 'Coming soon'
+  PASS  keyboard: Tab never reaches gift-set buttons or the enquiry form
+  PASS  no requests sent from /gifting (0)
+  PASS  footer 'Corporate gifting' → /gifting#corporate
+[404]
+  PASS  404: h1 starts "404 — This path got lost"
+  PASS  404: header highlights "nothing" ()
+  PASS  404: one header and one Footer B
+  PASS  404: no broken images
+  PASS  404: every image has an alt attribute
+  PASS  404: 0 labelled photo placeholders (0/0)
+  PASS  buttons → /, /shop, /help
+  PASS  noindex
+  PASS  unknown product → custom 404 with one header and one footer
+  PASS  404 'Get help' → /help
+  PASS  production: dev-only product preview stays 404
+
+98 passed, 0 failed
+console errors/warnings: none

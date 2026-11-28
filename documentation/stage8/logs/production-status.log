@@ -1,0 +1,13 @@
+/ 200
+/shop 200
+/cart 200
+/login 200
+/register 200
+/process 200
+/story 200
+/help 200
+/contact 200
+/gifting 200
+/api/verify-email 303
+/this-page-does-not-exist 404
+/dev/cart-preview 404

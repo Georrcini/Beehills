@@ -1,0 +1,175 @@
+# 04 Our Process.pdf — y, x, font size, text (page 1 of 1)
+   10   531  12.5  Launch offer: free shipping across India above [₹ AMOUNT]  ✦
+   62    40  14.0  Shop
+   62   104  14.0  Our Process
+   62   217  14.0  Story
+   62   283  14.0  Gifting
+   62  1320  13.5  Cart
+   63  1366  12.0  0
+  131    40  13.0  Home  /  Our Process
+  182    40  13.0  Our process
+  194    40  80.0  From the Western Ghats
+  274    40  88.0  to your home
+  308  1022  15.5  Every Beehills candle is made the same unhurried way:
+  332  1022  15.5  raw beeswax, filtered by hand, poured by hand and
+  356  1022  15.5  finished by hand.
+  982    66  11.5  Photo: beekeeper lifting a honeycomb frame, misty hills behind
+ 1130    68  64.0  1
+ 1130   413  64.0  3
+ 1130   758  64.0  0
+ 1130  1103  64.0  100%
+ 1224    68  15.0  region
+ 1224   413  15.0  ingredients
+ 1224   758  15.0  fragrance or additives
+ 1224  1103  15.0  handcrafted
+ 1251    68  14.0  Sourced only from the Western Ghats
+ 1251   413  14.0  Raw beeswax, cold-pressed coconut oil,
+ 1251   758  14.0  Just the natural character of beeswax
+ 1251  1103  14.0  No machine is used to polish a candle
+ 1272   413  14.0  cotton wick
+ 1518   760  32.0  Step 01
+ 1573   760  44.0  Sourced directly from local
+ 1621   760  44.0  beekeepers
+ 1695   760  16.0  Beehills sources raw beeswax directly from local beekeepers in the
+ 1721   760  16.0  Western Ghats — and only from the Western Ghats.
+ 1770   775  12.0  Raw beeswax
+ 1858    66  11.5  Photo: beekeeper with a honeycomb frame
+ 2094    40  32.0  Step 02
+ 2149    40  44.0  Melted and filtered through
+ 2197    40  44.0  cotton
+ 2271    40  16.0  The natural beeswax is melted and filtered several times using cotton
+ 2297    40  16.0  cloth to remove impurities, keeping its natural colour and character.
+ 2346    55  12.0  Filtered several times
+ 2434   786  11.5  Photo: raw beeswax melting, cotton filter cloth
+ 2670   760  32.0  Step 03
+ 2725   760  44.0  Blended with cold-pressed
+ 2773   760  44.0  coconut oil
+ 2847   760  16.0  We add natural coconut oil, extracted by the cold-press method. It is
+ 2873   760  16.0  the only thing we add to the wax.
+ 2922   775  12.0  Cold-pressed
+ 3010    66  11.5  Photo: cold-pressed coconut oil
+ 3246    40  32.0  Step 04
+ 3301    40  44.0  Poured by hand around a
+ 3349    40  44.0  cotton wick
+ 3423    40  16.0  Each candle is poured by hand around a 100% natural cotton wick, one
+ 3449    40  16.0  small batch at a time.
+ 3498    55  12.0  100% cotton wick
+ 3586   786  11.5  Photo: hands pouring wax into a mould
+ 3822   760  32.0  Step 05
+ 3877   760  44.0  Hot-dipped for a natural
+ 3925   760  44.0  shine
+ 3999   760  16.0  Using the hot method, each fully formed candle is dipped into molten
+ 4025   760  16.0  wax to create a shiny finish. No machine is used to polish it.
+ 4074   775  12.0  Hand finished
+ 4162    66  11.5  Photo: candle dipped into molten wax
+ 4398    40  32.0  Step 06
+ 4453    40  44.0  Packed by hand, sent across
+ 4501    40  44.0  India
+ 4575    40  16.0  Finished candles are packed by hand in our forest-green tubes and
+ 4601    40  16.0  sent to homes across India.
+ 4650    55  12.0  Ships nationwide
+ 4738   786  11.5  Photo: finished candles and green tubes on a shelf
+ 4894    40  52.0  Three honest ingredients
+ 4948  1226  15.5  That is the whole recipe.
+ 5292    66  11.5  Photo: raw honeycomb
+ 5292   526  11.5  Photo: coconut oil in a glass bottle
+ 5292   986  11.5  Photo: cotton wick spool
+ 5346    68  26.0  Raw beeswax
+ 5346   528  26.0  Coconut oil
+ 5346   988  26.0  Cotton wick
+ 5392    68  14.5  From local beekeepers in the Western Ghats, melted and
+ 5392   528  14.5  Natural coconut oil, extracted by the cold-press method.
+ 5392   988  14.5  A 100% natural cotton wick for a clean, steady flame.
+ 5414    68  14.5  filtered several times through cotton cloth.
+ 5660   112  64.0  What we leave out
+ 5724   112  70.0  matters as much.
+ 5922   141  28.0  No fragrance
+ 5922   554  28.0  No additives
+ 5922   968  28.0  No machine polishing
+ 5974   141  14.5  Only the natural character of beeswax.
+ 5974   554  14.5  Nothing beyond our three ingredients.
+ 5974   968  14.5  Every candle is finished by hand.
+ 6252   476  56.0  See it, then light it.
+ 6373   584  14.0  Shop candles  →
+ 6374   757  14.0  Read our story
+ 6600   104  13.0  Join the hive
+ 6624   104  46.0  First word of every new
+ 6650  1243  12.5  H
+ 6650  1252  12.5  A
+ 6651  1225  12.5  ·
+ 6651  1261  12.5  N
+ 6654  1269  12.5  D
+ 6659  1204  12.5  X
+ 6659  1277  12.5  C
+ 6665  1196  12.5  A
+ 6665  1285  12.5  R
+ 6670  1188  12.5  W
+ 6672  1292  12.5  A
+ 6679   104  51.0  batch.
+ 6680  1183  12.5  S
+ 6681  1298  12.5  F
+ 6689  1179  12.5  E
+ 6689  1302  12.5  T
+ 6699  1176  12.5  E
+ 6699  1306  12.5  E
+ 6709  1174  12.5  B
+ 6709  1308  12.5  D
+ 6726  1174  12.5  W
+ 6730  1308  12.5  ·
+ 6737  1176  12.5  A
+ 6743  1301  12.5  W
+ 6745  1179  12.5  R
+ 6753  1298  12.5  E
+ 6759  1188  12.5  ·
+ 6760  1292  12.5  S
+ 6767  1285  12.5  T
+ 6773  1204  12.5  S
+ 6773  1278  12.5  E
+ 6778  1214  12.5  T
+ 6778  1270  12.5  R
+ 6780   520  14.5  Subscribe  →
+ 6781   127  15.0  Enter your email
+ 6781  1223  12.5  A
+ 6781  1261  12.5  N
+ 6784  1233  12.5  H
+ 6785  1243  12.5  G
+ 6832   104  12.5  Harvest notes and early access. No noise, unsubscribe anytime.
+ 6938   358  12.0  SHOP
+ 6938   613  12.0  BEEHILLS
+ 6938   867  12.0  HELP
+ 6938  1122  12.0  CONTACT
+ 6968   358  14.5  All candles
+ 6968   613  14.5  Our story
+ 6968   867  14.5  Shipping & delivery
+ 6968  1122  14.5  WhatsApp [+91 NUMBER]
+ 7000   358  14.5  2-inch pillars
+ 7000   613  14.5  Our process
+ 7000   867  14.5  Returns & refunds
+ 7000  1122  14.5  [hello@beehills.in]
+ 7010   104  14.0  Beeswax candles from the
+ 7032   104  14.0  Western Ghats. Own your
+ 7032   358  14.5  2.5-inch pillars
+ 7032   613  14.5  The Western Ghats
+ 7032   867  14.5  Track your order
+ 7032  1122  14.5  [Business address], [City]
+ 7054   104  14.0  atmosphere.
+ 7064   358  14.5  Gift sets
+ 7064   613  14.5  Corporate gifting
+ 7064   867  14.5  Burn & care guide
+ 7064  1122  14.5  Mon–Sat, 10am–6pm
+ 7096   358  14.5  Coming soon
+ 7096   613  14.5  My account
+ 7096   867  14.5  FAQ
+ 7204    96 254.0  BeeHills.
+ 7214   104  12.5  © 2026 Beehills. All rights reserved.
+ 7214   530  12.0  UPI
+ 7214   577  12.0  RuPay
+ 7214   641  12.0  VISA
+ 7214   696  12.0  Mastercard
+ 7214   793  12.0  COD
+ 7214  1044  12.5  Privacy
+ 7214  1102  12.5  Terms
+ 7214  1154  12.5  Shipping policy
+ 7214  1257  12.5  Refund policy
+ 7499    40  12.5  Designed by Jerfin Design
+ 7499  1322  12.5  Back to top ↑

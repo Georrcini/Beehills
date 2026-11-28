@@ -1,0 +1,153 @@
+# 05 Our Story.pdf — y, x, font size, text (page 1 of 1)
+   10   531  12.5  Launch offer: free shipping across India above [₹ AMOUNT]  ✦
+   62    40  14.0  Shop
+   62   104  14.0  Our Process
+   62   217  14.0  Story
+   62   283  14.0  Gifting
+   62  1320  13.5  Cart
+   63  1366  12.0  0
+  131    40  13.0  Home  /  Our Story
+  165    40  13.0  Our story
+  177    40  84.0  Our home, our heritage,
+  261    40  92.0  our source of inspiration.
+  992    66  11.5  Photo: Western Ghats ridges with flowering plants in the foreground
+ 1149    40  13.0  The Western Ghats
+ 1185    40  40.0  One of the world’s most
+ 1188   768  16.5  The Western Ghats are celebrated for their ancient geological history, rich
+ 1214   768  16.5  biodiversity and diverse flowering plants. They are our home, our heritage and our
+ 1235    40  40.0  remarkable mountain
+ 1242   768  16.5  source of inspiration.
+ 1285    40  40.0  landscapes — ancient,
+ 1288   768  16.5  From this extraordinary region, Beehills sources beeswax directly from local
+ 1316   768  16.5  beekeepers. Each candle is handcrafted, preserving the natural character of
+ 1336    40  40.0  biodiverse and full of flowering
+ 1342   768  16.5  beeswax without added fragrance or unnecessary additives.
+ 1391    40  44.0  plants.
+ 1702   673  12.0  OUR TAGLINE
+ 1720   225  90.0  Own Your Atmosphere
+ 1842   391  30.0  with eco-friendly products, handcrafted in the Western Ghats.
+ 2158    40  52.0  What we stand for
+ 2361    68  22.0  Rooted in the Western
+ 2361   413  22.0  Direct from beekeepers
+ 2361   758  22.0  Fully handcrafted
+ 2361  1103  22.0  Nothing added
+ 2387    68  22.0  Ghats
+ 2404   413  14.5  We source straight from local
+ 2404   758  14.5  Filtered, poured and finished by hand.
+ 2404  1103  14.5  No fragrance, no additives, no machine
+ 2424   413  14.5  beekeepers.
+ 2424  1103  14.5  polishing.
+ 2430    68  14.5  Our beeswax comes only from this
+ 2450    68  14.5  region.
+ 2799   680  13.0  A note from our founder
+ 2838   680  34.0  “[Founder’s note — why Beehills began,
+ 2882   680  34.0  what the Western Ghats mean to them,
+ 2926   680  34.0  and the promise behind every candle. In
+ 2970   680  34.0  their own words.]”
+ 3036   680  30.0  [Founder name]
+ 3098   680  14.0  Founder, Beehills
+ 3260    66  11.5  Photo: founder portrait in the hills
+ 3411    40  52.0  The hands behind
+ 3468    40  57.0  every candle
+ 3516  1123  15.5  Real people, named with their consent.
+ 4072    66  11.5  Photo: beekeeper beside the hives
+ 4072   526  11.5  Photo: candle maker in the workshop
+ 4072   986  11.5  Photo: raw beeswax handed over
+ 4124    40  24.0  Local beekeepers
+ 4124   500  24.0  Our makers
+ 4124   960  24.0  From hive to workshop
+ 4172    40  14.5  Who care for the hives across the Western Ghats.
+ 4172   500  14.5  Who filter, pour and finish every candle by hand.
+ 4172   960  14.5  Raw beeswax, bought directly from the people who gather it.
+ 4383   113  48.0  Growing from the hive
+ 4482   113  15.5  Our launch pillars are only the beginning. Coming next, made the same way:
+ 4562   152  12.0  Coming soon
+ 4562   460  12.0  Coming soon
+ 4562   767  12.0  Coming soon
+ 4562  1074  12.0  Coming soon
+ 4597   137  24.0  3 × 3 pillars
+ 4597   444  24.0  3 × 6 pillars
+ 4597   752  24.0  Jar candles
+ 4597  1060  24.0  Multi-wick candles
+ 4697   137  14.0  Notify me when they launch
+ 4995   104  13.0  Join the hive
+ 5019   104  46.0  First word of every new
+ 5044  1243  12.5  H
+ 5045  1252  12.5  A
+ 5046  1225  12.5  ·
+ 5046  1261  12.5  N
+ 5049  1269  12.5  D
+ 5054  1204  12.5  X
+ 5054  1277  12.5  C
+ 5060  1196  12.5  A
+ 5060  1285  12.5  R
+ 5065  1188  12.5  W
+ 5067  1292  12.5  A
+ 5074   104  51.0  batch.
+ 5075  1183  12.5  S
+ 5076  1298  12.5  F
+ 5084  1179  12.5  E
+ 5084  1302  12.5  T
+ 5094  1176  12.5  E
+ 5094  1306  12.5  E
+ 5104  1174  12.5  B
+ 5104  1308  12.5  D
+ 5121  1174  12.5  W
+ 5125  1308  12.5  ·
+ 5132  1176  12.5  A
+ 5138  1301  12.5  W
+ 5140  1179  12.5  R
+ 5148  1298  12.5  E
+ 5154  1188  12.5  ·
+ 5155  1292  12.5  S
+ 5162  1285  12.5  T
+ 5168  1204  12.5  S
+ 5168  1278  12.5  E
+ 5173  1214  12.5  T
+ 5173  1270  12.5  R
+ 5176   127  15.0  Enter your email
+ 5176   520  14.5  Subscribe  →
+ 5176  1223  12.5  A
+ 5176  1261  12.5  N
+ 5179  1233  12.5  H
+ 5180  1243  12.5  G
+ 5226   104  12.5  Harvest notes and early access. No noise, unsubscribe anytime.
+ 5333   358  12.0  SHOP
+ 5333   613  12.0  BEEHILLS
+ 5333   867  12.0  HELP
+ 5333  1122  12.0  CONTACT
+ 5362   358  14.5  All candles
+ 5362   613  14.5  Our story
+ 5362   867  14.5  Shipping & delivery
+ 5362  1122  14.5  WhatsApp [+91 NUMBER]
+ 5394   358  14.5  2-inch pillars
+ 5394   613  14.5  Our process
+ 5394   867  14.5  Returns & refunds
+ 5394  1122  14.5  [hello@beehills.in]
+ 5405   104  14.0  Beeswax candles from the
+ 5426   358  14.5  2.5-inch pillars
+ 5426   613  14.5  The Western Ghats
+ 5426   867  14.5  Track your order
+ 5426  1122  14.5  [Business address], [City]
+ 5427   104  14.0  Western Ghats. Own your
+ 5449   104  14.0  atmosphere.
+ 5458   358  14.5  Gift sets
+ 5458   613  14.5  Corporate gifting
+ 5458   867  14.5  Burn & care guide
+ 5458  1122  14.5  Mon–Sat, 10am–6pm
+ 5490   358  14.5  Coming soon
+ 5490   613  14.5  My account
+ 5490   867  14.5  FAQ
+ 5599    96 254.0  BeeHills.
+ 5609   104  12.5  © 2026 Beehills. All rights reserved.
+ 5609   530  12.0  UPI
+ 5609   577  12.0  RuPay
+ 5609   641  12.0  VISA
+ 5609   696  12.0  Mastercard
+ 5609   793  12.0  COD
+ 5609  1044  12.5  Privacy
+ 5609  1102  12.5  Terms
+ 5609  1154  12.5  Shipping policy
+ 5609  1257  12.5  Refund policy
+ 5894    40  12.5  Designed by Jerfin Design
+ 5894  1322  12.5  Back to top ↑

@@ -1,0 +1,392 @@
+[
+ {
+  "label": "breadcrumb",
+  "text": "Home",
+  "nth": 1,
+  "pdf": {
+   "x": 40.0,
+   "top": 131.0,
+   "bottom": 144.0,
+   "cy": 137.5
+  }
+ },
+ {
+  "label": "eyebrow",
+  "text": "Our story",
+  "nth": 1,
+  "pdf": {
+   "x": 40.0,
+   "top": 165.0,
+   "bottom": 178.0,
+   "cy": 171.5
+  }
+ },
+ {
+  "label": "title line 1",
+  "text": "Our home, our heritage,",
+  "nth": 1,
+  "pdf": {
+   "x": 40.0,
+   "top": 177.0,
+   "bottom": 261.0,
+   "cy": 219.0
+  }
+ },
+ {
+  "label": "title accent",
+  "text": "our source of inspiration.",
+  "nth": 1,
+  "pdf": {
+   "x": 40.0,
+   "top": 261.0,
+   "bottom": 353.0,
+   "cy": 307.0
+  }
+ },
+ {
+  "label": "hero photo",
+  "selector": "[data-anchor=story-hero] > div",
+  "box": [
+   40.0,
+   408.0,
+   1400.0,
+   1028.0
+  ]
+ },
+ {
+  "label": "wg eyebrow",
+  "text": "The Western Ghats",
+  "nth": 1,
+  "pdf": {
+   "x": 40.0,
+   "top": 1149.0,
+   "bottom": 1162.0,
+   "cy": 1155.5
+  }
+ },
+ {
+  "label": "wg statement",
+  "text": "One of the world",
+  "nth": 1,
+  "pdf": {
+   "x": 40.0,
+   "top": 1185.0,
+   "bottom": 1225.0,
+   "cy": 1205.0
+  }
+ },
+ {
+  "label": "wg paragraph 1",
+  "text": "The Western Ghats are celebrated",
+  "nth": 1,
+  "pdf": {
+   "x": 768.0,
+   "top": 1187.5,
+   "bottom": 1204.0,
+   "cy": 1195.8
+  }
+ },
+ {
+  "label": "wg paragraph 2",
+  "text": "From this extraordinary region",
+  "nth": 1,
+  "pdf": {
+   "x": 768.0,
+   "top": 1288.5,
+   "bottom": 1305.0,
+   "cy": 1296.8
+  }
+ },
+ {
+  "label": "tagline eyebrow",
+  "text": "OUR TAGLINE",
+  "nth": 1,
+  "pdf": {
+   "x": 673.0,
+   "top": 1702.5,
+   "bottom": 1714.5,
+   "cy": 1708.5
+  }
+ },
+ {
+  "label": "tagline title",
+  "text": "Own Your Atmosphere",
+  "nth": 1,
+  "pdf": {
+   "x": 225.0,
+   "top": 1720.5,
+   "bottom": 1810.5,
+   "cy": 1765.5
+  }
+ },
+ {
+  "label": "tagline accent",
+  "text": "with eco-friendly products",
+  "nth": 1,
+  "pdf": {
+   "x": 390.5,
+   "top": 1842.5,
+   "bottom": 1872.5,
+   "cy": 1857.5
+  }
+ },
+ {
+  "label": "tagline band",
+  "selector": "section[aria-labelledby=tagline-title] > div",
+  "box": [
+   40.0,
+   1568.0,
+   1400.0,
+   2015.0
+  ]
+ },
+ {
+  "label": "values title",
+  "text": "What we",
+  "nth": 1,
+  "pdf": {
+   "x": 40.0,
+   "top": 2158.0,
+   "bottom": 2215.0,
+   "cy": 2186.5
+  }
+ },
+ {
+  "label": "value 1 title",
+  "text": "Rooted in the Western",
+  "nth": 1,
+  "pdf": {
+   "x": 68.0,
+   "top": 2361.0,
+   "bottom": 2383.0,
+   "cy": 2372.0
+  }
+ },
+ {
+  "label": "value 1 body",
+  "text": "Our beeswax comes only",
+  "nth": 1,
+  "pdf": {
+   "x": 68.0,
+   "top": 2430.5,
+   "bottom": 2445.0,
+   "cy": 2437.8
+  }
+ },
+ {
+  "label": "value 2 body",
+  "text": "We source straight from local",
+  "nth": 1,
+  "pdf": {
+   "x": 413.0,
+   "top": 2404.5,
+   "bottom": 2419.0,
+   "cy": 2411.8
+  }
+ },
+ {
+  "label": "value card 1",
+  "selector": "section[aria-labelledby=values-title] li",
+  "box": [
+   40.0,
+   2273.0,
+   365.0,
+   2497.0
+  ]
+ },
+ {
+  "label": "founder eyebrow",
+  "text": "A note from our founder",
+  "nth": 1,
+  "pdf": {
+   "x": 680.0,
+   "top": 2799.0,
+   "bottom": 2812.0,
+   "cy": 2805.5
+  }
+ },
+ {
+  "label": "founder quote",
+  "text": "Founder’s note",
+  "nth": 1,
+  "pdf": {
+   "x": 680.0,
+   "top": 2838.0,
+   "bottom": 2872.0,
+   "cy": 2855.0
+  }
+ },
+ {
+  "label": "founder name",
+  "text": "[Founder name]",
+  "nth": 1,
+  "pdf": {
+   "x": 680.0,
+   "top": 3036.0,
+   "bottom": 3066.0,
+   "cy": 3051.0
+  }
+ },
+ {
+  "label": "founder role",
+  "text": "Founder, Beehills",
+  "nth": 1,
+  "pdf": {
+   "x": 680.0,
+   "top": 3098.0,
+   "bottom": 3112.0,
+   "cy": 3105.0
+  }
+ },
+ {
+  "label": "portrait",
+  "selector": "section[aria-labelledby=founder-title] > div",
+  "box": [
+   40.0,
+   2617.0,
+   600.0,
+   3297.0
+  ]
+ },
+ {
+  "label": "hands title",
+  "text": "The hands behind",
+  "nth": 1,
+  "pdf": {
+   "x": 40.0,
+   "top": 3411.0,
+   "bottom": 3463.0,
+   "cy": 3437.0
+  }
+ },
+ {
+  "label": "hands accent",
+  "text": "every candle",
+  "nth": 2,
+  "pdf": {
+   "x": 40.0,
+   "top": 3468.0,
+   "bottom": 3525.0,
+   "cy": 3496.5
+  }
+ },
+ {
+  "label": "hands note",
+  "text": "Real people, named",
+  "nth": 1,
+  "pdf": {
+   "x": 1123.0,
+   "top": 3516.5,
+   "bottom": 3532.0,
+   "cy": 3524.2
+  }
+ },
+ {
+  "label": "hands card 1 photo",
+  "selector": "section[aria-labelledby=hands-title] li > div",
+  "box": [
+   40.0,
+   3569.0,
+   480.0,
+   4109.0
+  ]
+ },
+ {
+  "label": "hands card 1 title",
+  "text": "Local beekeepers",
+  "nth": 1,
+  "pdf": {
+   "x": 40.0,
+   "top": 4124.0,
+   "bottom": 4148.0,
+   "cy": 4136.0
+  }
+ },
+ {
+  "label": "hands card 1 body",
+  "text": "Who care for the hives",
+  "nth": 1,
+  "pdf": {
+   "x": 40.0,
+   "top": 4172.5,
+   "bottom": 4187.0,
+   "cy": 4179.8
+  }
+ },
+ {
+  "label": "growing panel",
+  "selector": "section[aria-labelledby=growing-title] > div",
+  "box": [
+   40.0,
+   4311.0,
+   1400.0,
+   4802.0
+  ]
+ },
+ {
+  "label": "growing title",
+  "text": "Growing",
+  "nth": 1,
+  "pdf": {
+   "x": 113.0,
+   "top": 4383.0,
+   "bottom": 4436.0,
+   "cy": 4409.5
+  }
+ },
+ {
+  "label": "growing intro",
+  "text": "Our launch pillars",
+  "nth": 1,
+  "pdf": {
+   "x": 113.0,
+   "top": 4481.5,
+   "bottom": 4497.0,
+   "cy": 4489.2
+  }
+ },
+ {
+  "label": "growing badge",
+  "text": "Coming soon",
+  "nth": 1,
+  "pdf": {
+   "x": 152.0,
+   "top": 4562.0,
+   "bottom": 4574.0,
+   "cy": 4568.0
+  }
+ },
+ {
+  "label": "growing tile title",
+  "text": "3 × 3 pillars",
+  "nth": 1,
+  "pdf": {
+   "x": 137.0,
+   "top": 4597.0,
+   "bottom": 4621.0,
+   "cy": 4609.0
+  }
+ },
+ {
+  "label": "growing notify",
+  "text": "Notify me when they launch",
+  "nth": 1,
+  "pdf": {
+   "x": 137.0,
+   "top": 4697.0,
+   "bottom": 4711.0,
+   "cy": 4704.0
+  }
+ },
+ {
+  "label": "footer newsletter",
+  "text": "Join the hive",
+  "nth": 1,
+  "pdf": {
+   "x": 104.0,
+   "top": 4995.0,
+   "bottom": 5008.0,
+   "cy": 5001.5
+  }
+ }
+]

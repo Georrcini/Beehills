@@ -56,3 +56,5 @@ next-env.d.ts
 # Prisma skill symlink directories
 /.claude/
 /.windsurf/
+
+design/reference/

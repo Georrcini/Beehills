@@ -1,0 +1,150 @@
+A. /admin/products
+  PASS  GET /admin/products → 200
+  PASS  title "Products · BeeHills Admin"
+  PASS  noindex (admin layout)
+  PASS  breadcrumb, Sample data tag, h1
+  PASS  cards: All 12 products * | Available 6 on sale | Out of stock 2 showing “Notify me” | Coming soon 4 taking waitlist
+  PASS  12 product rows in PDF order
+  PASS  shows "₹399"
+  PASS  shows "₹449"
+  PASS  shows "₹549"
+  PASS  shows "₹499"
+  PASS  shows "₹690"
+  PASS  shows "₹1,150"
+  PASS  shows "₹1,490"
+  PASS  shows "₹2,890"
+  PASS  shows "[₹]"
+  PASS  shows "Pillar · launch size"
+  PASS  shows "2 × 3 + 2 × 6 in · green tube"
+  PASS  shows "2 × 3, 2 × 4, 2 × 6 in · note"
+  PASS  shows "All five launch sizes, boxed"
+  PASS  shows "Waitlist: 52"
+  PASS  shows "Waitlist: 37"
+  PASS  shows "Waitlist: 88"
+  PASS  shows "Waitlist: 41"
+  PASS  shows "What “Out of stock” does"
+  PASS  shows "The Shop and product page show “Out of stock”."
+  PASS  shows "Add to cart is replaced by “Notify me”."
+  PASS  shows "[Gift-set behaviour — to be confirmed]"
+  PASS  shows "Switch back to Available and everyone waiting gets an email."
+  PASS  shows "[Store update wording — to be confirmed]"
+  PASS  shows "Recent changes"
+  PASS  shows "Today, 9:40 am"
+  PASS  shows "Yesterday"
+  PASS  shows "18 Nov"
+  PASS  shows "12 Nov"
+  PASS  shows "Waiting for restock"
+  PASS  shows "14 people"
+  PASS  shows "9 people"
+  PASS  shows "See waitlists ›"
+  PASS  "In stock" never shown (approved label: Available)
+  PASS  unconfirmed claims replaced by placeholders
+  PASS  recent changes (with Available label)
+  PASS  waiting for restock: 2.5 × 6 in pillar 14 people Pending | 2 × 4 in pillar 9 people Pending
+  PASS  no Sent/Failed sample rows, no success wording
+  PASS  preview note hidden until something changes
+B. filters
+  PASS  Out of stock filter → 2 rows
+  PASS  matching summary card is selected too
+  PASS  Coming soon → 4 rows
+  PASS  Available → 6 rows
+  PASS  clicking the Out of stock card filters and syncs the segmented control
+  PASS  All → 12
+C. local availability changes
+  PASS  counts follow: All 12 products * | Available 7 on sale | Out of stock 1 showing “Notify me” | Coming soon 4 taking waitlist
+  PASS  2 × 4 in → Available: requests 'Ready to notify — sending not connected'
+  PASS  preview-only note shown after a change
+  PASS  no fake save / email success
+  PASS  2 × 3 in → Coming soon: Coming soon 5
+  PASS  back to the sample state → Pending again, note hidden
+  PASS  keyboard: Arrow key moves the choice, focus ring visible
+  PASS  filters and availability changes sent no data requests (0)
+D. add / edit navigation
+  PASS  only Pillar candle 2.5 × 6 in links to an edit page
+  PASS  11 other edit buttons disabled
+  PASS  edit → /admin/products/pillar-candle-2-5x6
+  PASS  breadcrumb → /admin/products
+  PASS  + Add product → /admin/products/new
+E. /admin/products/pillar-candle-2-5x6
+  PASS  title "Edit Pillar candle 2.5 × 6 in · BeeHills Admin"
+  PASS  breadcrumb, Sample data, h1
+  PASS  Product name = "Pillar candle 2.5 × 6 in"
+  PASS  Short line (shown under the name) = "Raw Western Ghats beeswax, hand-poured and hot-dipped."
+  PASS  Category = "Pillar candles"
+  PASS  Collections = "Launch sizes, Best sellers"
+  PASS  Tags = "tall, 2.5 inch, gifting"
+  PASS  Price (₹, incl. GST) = "690"
+  PASS  Compare-at price (₹) = ""
+  PASS  Cost per item (₹) = "210"
+  PASS  GST rate = "12%"
+  PASS  HSN code = "[HSN]"
+  PASS  SKU = "BH-P-25×6"
+  PASS  Max per order = "10"
+  PASS  Diameter (in) = "2.5"
+  PASS  Height (in) = "6"
+  PASS  Approx. burn time (hrs) = "[X]"
+  PASS  Shipping weight (g) = "420"
+  PASS  Ships in box = "Small — 1 tube"
+  PASS  URL = "beehills.in/products/pillar-candle-2-5×6"
+  PASS  Page title = "Beeswax Pillar Candle 2.5 × 6 in — Beehills"
+  PASS  Meta description = "Handmade raw beeswax pillar candle from the Western Ghats. No fragrance, no additives."
+  PASS  Care note = "Trim the wick to about [5 mm] before every burn. Let the first burn reach the edges."
+  PASS  Description sample text
+  PASS  Status = Active — on sale
+  PASS  status flags as in the PDF
+  PASS  ingredient boxes ticked
+  PASS  availability Out of stock
+  PASS  waiting note: 14 people
+  PASS  shows "Margin: ₹[x] ([x]%), worked out from price and cost."
+  PASS  shows "Units sold"
+  PASS  shows "14"
+  PASS  shows "₹9,660"
+  PASS  shows "Page views"
+  PASS  shows "1,240"
+  PASS  shows "Drag to reorder · first image is the cover"
+  PASS  shows "No stock counts — just tell the store whether customers can buy it right now."
+  PASS  "In stock" never shown
+  PASS  disabled: Preview on store
+  PASS  disabled: Duplicate
+  PASS  disabled: Save changes
+  PASS  disabled: Archive product
+  PASS  disabled: Upload images
+  PASS  disabled: Email the waitlist when it’s back in stock
+  PASS  email-waitlist box ticked and disabled (automatic)
+  PASS  switch to Available → 'Ready to notify — sending not connected'
+  PASS  switch to Coming soon → placeholder note
+  PASS  typing edits the field locally (title unchanged, nothing saved)
+  PASS  selecting image 2 shows its alt text
+  PASS  Mark as New toggles locally
+  PASS  no save / success wording after edits
+  PASS  form interactions sent no data requests
+F. /admin/products/new
+  PASS  title + [New product] heading
+  PASS  all text fields empty
+  PASS  selects start on Select…
+  PASS  no availability chosen
+  PASS  edit-only parts hidden (Performance, Archive, Preview, Duplicate, waiting note)
+  PASS  Save disabled
+G. unknown product IDs
+  PASS  no-such-candle: admin "Product not found" + noindex, no storefront (HTTP 200)
+  PASS  pillar-candle-2x3: admin "Product not found" + noindex, no storefront (HTTP 200)
+H. sidebar
+  PASS  /admin/products: active = Products
+  PASS  /admin/products/new: active = Products
+  PASS  /admin/products/pillar-candle-2-5x6: active = Products
+  PASS  /admin/orders: active = Orders
+  PASS  /admin/orders/BH-1083: active = Orders
+  PASS  /admin: active = Dashboard
+  PASS  8 disabled items: Reports, Returns & refunds, Customers, Gifting & bookings, Inbox, Marketing, Website content, Settings
+I. dashboard + orders unchanged
+  PASS  dashboard: 15 disabled controls, no links
+  PASS  orders: 7 sample rows
+  PASS  order detail renders
+J. public website
+  PASS  /: storefront shell, no admin
+  PASS  /shop: storefront shell, no admin
+  PASS  /login: storefront shell, no admin
+K. console
+  PASS  no console errors (0)
+
+137 passed, 0 failed

@@ -1,0 +1,86 @@
+A. Malformed or missing parameters (no request)
+  PASS  missing token: invalid-link state
+  PASS  missing token: no API request sent
+  PASS  missing email: invalid-link state
+  PASS  missing email: no API request sent
+  PASS  short token: invalid-link state
+  PASS  short token: no API request sent
+  PASS  non-hex token: invalid-link state
+  PASS  non-hex token: no API request sent
+  PASS  bad email: invalid-link state
+  PASS  bad email: no API request sent
+  PASS  invalid state uses role=alert
+  PASS  invalid state links to /register
+  PASS  invalid state does not claim verification
+B. Loading, then valid link (GET only, no automatic POST)
+  PASS  loading state while GET is in progress
+  PASS  loading message text
+  PASS  loading uses role=status
+  PASS  no Verify Email button while loading
+  PASS  valid state after GET 200 { valid: true }
+  PASS  heading: Verify your email
+  PASS  primary button: Verify Email
+  PASS  exactly one GET
+  PASS  no POST sent without a click
+  PASS  GET carries the token and email as query parameters
+  PASS  GET uses referrerPolicy no-referrer and cache no-store
+  PASS  page sets <meta name=referrer content=no-referrer>
+  PASS  no <form> on the page (nothing can submit by GET)
+  PASS  token and email not in any rendered text
+  PASS  token not in any element attribute
+  INFO  token present in the HTML source (Next.js inline route data, not text or attributes): true
+  PASS  token not in localStorage or sessionStorage
+C. Navigation away and back (no duplicate GET)
+  PASS  header has a client-side link to /shop
+  PASS  client-side navigation to /shop (same document)
+  PASS  still the valid state after back navigation
+  PASS  still exactly one GET after navigating away and back
+D. Explicit Verify Email (POST once, button disabled while pending)
+  PASS  button disabled while POST is pending
+  PASS  button shows Verifying… while pending
+  PASS  verified state after POST EMAIL_VERIFIED
+  PASS  exactly one POST despite repeated clicks
+  PASS  POST JSON body is exactly { token, email }
+  PASS  POST uses referrerPolicy no-referrer
+  PASS  heading: Email verified!
+  PASS  success icon shown
+  PASS  success message uses role=status
+  PASS  Sign In link to /login
+  PASS  focus moves to the new heading after verifying
+E. Already verified (from GET and from POST)
+  PASS  GET 409 ALREADY_VERIFIED → already-verified state
+  PASS  already-verified explanation
+  PASS  already-verified: Sign In link to /login
+  PASS  no POST
+  PASS  POST 409 ALREADY_VERIFIED → already-verified state
+F. Invalid or expired token
+  PASS  GET 404 → invalid-link state
+  PASS  GET 404: explains expired or already used
+  PASS  GET 400 → invalid-link state
+  PASS  GET 400: explains expired or already used
+  PASS  POST 404 INVALID_OR_EXPIRED_TOKEN → invalid-link state
+  PASS  POST 404 INVALID_OR_EXPIRED_TOKEN: explains expired or already used
+G. Service errors and Retry (repeats GET only)
+  PASS  GET 500 VERIFICATION_FAILED → service-error state
+  PASS  error uses role=alert
+  PASS  Retry button shown
+  PASS  Retry repeats GET and shows the valid state
+  PASS  Retry sent one more GET and no POST
+  PASS  network failure on GET → service-error state
+  PASS  POST 500 VERIFICATION_FAILED → service-error state
+  PASS  Retry after a failed POST repeats GET, not POST
+  PASS  after Retry: 2 GETs, still 1 POST
+  PASS  GET 200 without valid:true is not treated as valid
+H. Keyboard
+  PASS  Verify Email button reachable by keyboard
+  PASS  visible focus ring on the focused button
+  PASS  Enter on Verify Email sends the POST
+I. Privacy checks over the whole run
+  PASS  no console output contains the token or email
+  PASS  no CROSS-ORIGIN request carried the token in a Referer header
+  INFO  same-origin requests sent with the token in Referer (before the meta tag applies): 196; paths: /_next/static/media/*, /_next/static/chunks/*
+  PASS  API calls never carry the token in a Referer header
+  PASS  server-rendered HTML outside <script> contains neither the token nor the email
+  INFO  token occurrences inside Next.js <script> route data in the server HTML: 3
+
+72 passed, 0 failed

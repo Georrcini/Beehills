@@ -1,0 +1,26 @@
+Orders list:
+HEADER                   y 28.0-92.0 x 280.0-1408.0
+Order status             y 116.0-158.0 x 280.0-1408.0
+Filters                  y 178.0-297.0 x 280.0-1408.0
+Orders (sample data)     y 317.0-924.0 x 280.0-1408.0
+P                        y 953.9-977.1 x 280.0-444.3
+row y 334.0-364.5 h 30.5
+row y 364.5-432.5 h 68.0
+row y 432.5-500.5 h 68.0
+row y 500.5-586.5 h 86.0
+row y 586.5-672.5 h 86.0
+row y 672.5-758.5 h 86.0
+row y 758.5-826.5 h 68.0
+row y 826.5-915.5 h 89.0
+
+Order detail:
+HEADER                   y 28.0-118.5 x 280.0-1408.0
+Order progress           y 143.5-309.0 x 280.0-1408.0
+order-items              y 329.0-722.0 x 280.0-1088.0
+gift-note-title          y 742.0-923.0 x 280.0-1088.0
+order-shipment           y 943.0-1527.0 x 280.0-1088.0
+order-activity           y 1547.0-1930.0 x 280.0-1088.0
+order-customer           y 329.0-510.5 x 1108.0-1408.0
+order-ship-to            y 530.5-782.0 x 1108.0-1408.0
+order-payment            y 802.0-989.0 x 1108.0-1408.0
+order-cancellation       y 1009.0-1164.0 x 1108.0-1408.0

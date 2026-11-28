@@ -1,0 +1,88 @@
+[
+ {
+  "label": "title",
+  "text": "This path got lost",
+  "nth": 1,
+  "pdf": {
+   "x": 426.9,
+   "top": 413.0,
+   "bottom": 461.0,
+   "cy": 437.0
+  }
+ },
+ {
+  "label": "text line 1",
+  "text": "The page you’re looking for",
+  "nth": 1,
+  "pdf": {
+   "x": 500.6,
+   "top": 499.0,
+   "bottom": 515.0,
+   "cy": 507.0
+  }
+ },
+ {
+  "label": "button home",
+  "text": "Back to home",
+  "nth": 1,
+  "pdf": {
+   "x": 528.5,
+   "top": 581.0,
+   "bottom": 595.0,
+   "cy": 588.0
+  }
+ },
+ {
+  "label": "button shop",
+  "text": "Shop candles",
+  "nth": 1,
+  "pdf": {
+   "x": 679.5,
+   "top": 581.0,
+   "bottom": 595.0,
+   "cy": 588.0
+  }
+ },
+ {
+  "label": "button help",
+  "text": "Get help",
+  "nth": 1,
+  "pdf": {
+   "x": 852.5,
+   "top": 582.0,
+   "bottom": 596.0,
+   "cy": 589.0
+  }
+ },
+ {
+  "label": "panel",
+  "selector": "section[aria-labelledby=not-found-title] > div",
+  "box": [
+   40.0,
+   130.0,
+   1400.0,
+   890.0
+  ]
+ },
+ {
+  "label": "hills",
+  "selector": "section[aria-labelledby=not-found-title] img",
+  "box": [
+   40.0,
+   674.0,
+   1400.0,
+   890.0
+  ]
+ },
+ {
+  "label": "footer newsletter",
+  "text": "Join the hive",
+  "nth": 1,
+  "pdf": {
+   "x": 104.0,
+   "top": 1083.0,
+   "bottom": 1096.0,
+   "cy": 1089.5
+  }
+ }
+]

@@ -1,0 +1,86 @@
+[cart-core] config: maxLineQuantity=10, guestCartDays=30, cookie=bh_cart
+  PASS  guest: first add creates one ACTIVE guest cart with a 30-day expiry
+  PASS  same variant again: increments the single existing line (no duplicate line)
+  PASS  line limit 10: 5 in cart + 6 more is rejected, nothing changes (rolled back)
+  PASS  insufficient stock: available 3 caps the line at 3
+  PASS  available 0 (onHand 4 − reserved 4) → out_of_stock, no cart created
+  PASS  missing InventoryBalance record → out_of_stock (not treated as made-to-order)
+  PASS  inactive variant / archived product / unknown id → unavailable
+  PASS  stock is never reserved or deducted by adding to cart
+  PASS  signed-in user: cart owned by userId with no expiry; separate from guest cart
+  PASS  expired guest cart is marked ABANDONED and a fresh cart is started
+  PASS  guest expiry rolls forward on every successful add
+  PASS  race: a concurrent request creates the cart first → P2002 → retried, one ACTIVE cart
+  PASS  schema: rejects 0, negatives, decimals, >10, missing variant; accepts 1 and 10
+
+13 passed, 0 failed
+[cart-merge — simulated]
+  PASS  guest cart with no lines: deleted, cookie cleared, no user cart created, no notice
+  PASS  guest lines, user has no cart: user cart created, lines moved, guest cart deleted
+  PASS  user already has an ACTIVE cart: guest lines join it, the user's other lines are untouched
+  PASS  same variant in both carts: quantities combine (2 + 3 = 5, stock 12)
+  PASS  combined above 10: capped at 10, counted as adjusted → notice
+  PASS  combined above available stock (3): capped at 3, adjusted → notice
+  PASS  user's existing quantity already above stock (5 > 3): preserved, guest units not added, notice
+  PASS  missing stock record, inactive size, archived product, available 0: moved as-is, flagged unavailable
+  PASS  unavailable variant already in the user's cart: the user's line is kept as it was
+  PASS  expired guest cart: nothing merged, marked ABANDONED (not deleted), cookie cleared
+  PASS  malformed guest cookie: cleared without touching the database
+  PASS  no guest cookie, or a cookie with no matching cart: nothing changes
+  PASS  no verified session: nothing happens, guest cookie kept
+  PASS  unknown/deleted or suspended user: no change at all, cookie kept
+  PASS  repeated merge request: the second finds nothing, quantities not doubled
+  PASS  concurrent merges of the same guest cart (row lock): one merges, the other finds nothing
+  PASS  concurrent user-cart creation (P2002 on one ACTIVE cart per user): retried once, reuses the winner's cart
+  PASS  retries are bounded: a write conflict (P2034) once → succeeds on retry; always → stops after 3, rolled back
+  PASS  a raw FOR UPDATE hitting a deadlock (P2010 + TransactionWriteConflict) is retried; other P2010 errors are not
+  PASS  other errors are not retried; the failed transaction rolls back completely and the cookie is kept
+  PASS  logout, then a new guest cart, then login as another user: only the browser's new guest lines move
+  PASS  no stock is reserved or deducted; results expose no token, hash or id
+
+22 passed, 0 failed
+[cart-mutations]
+  PASS  update: sets the line to the requested quantity (within 10 and stock)
+  PASS  update: above the 10-per-line maximum is rejected, nothing changes
+  PASS  update: above available stock (onHand − reserved = 3) is rejected; 3 is accepted
+  PASS  update: a line stored above current stock can be lowered to the available amount
+  PASS  update: available 0 → out_of_stock; missing InventoryBalance → unavailable
+  PASS  update: inactive size or archived product → unavailable, quantity unchanged
+  PASS  ownership: another guest or a signed-in user cannot update or remove this guest's line
+  PASS  ownership: a line id from another customer's cart is not found in my own cart
+  PASS  signed-in user: updates and removes lines in their own cart (no expiry set)
+  PASS  expired guest cart: update and remove report not_found and change nothing
+  PASS  guest expiry rolls forward 30 days on a successful update or remove
+  PASS  remove: deletes only that line; works for unavailable and out-of-stock lines
+  PASS  no cart at all: update and remove report not_found and create nothing
+  PASS  stock is never reserved or deducted by updates or removals
+  PASS  schemas: update rejects 0, negatives, decimals, >10, strings, missing/blank id; remove needs an id
+
+15 passed, 0 failed
+[cart-read]
+  PASS  guest: header count = page heading count = available units only (2 + 4)
+  PASS  signed-in user: reads only their own cart by user id
+  PASS  another guest or no cookie/session: count 0, no other cart is read
+  PASS  expired guest cart and non-ACTIVE cart read as empty (0)
+  PASS  archived product lines are excluded; subtotal covers counted units only
+
+5 passed, 0 failed
+[cart-view]
+  PASS  available lines count their full quantity in the item count and subtotal
+  PASS  stepper cap is min(10, available): 12 available → 10, 3 available → 3
+  PASS  quantity above stock → limited, counts only the available units
+  PASS  missing InventoryBalance, inactive size, or archived product → unavailable, 0 units, no link if archived
+  PASS  available 0 (onHand − reserved) → out of stock, 0 units
+  PASS  mixed cart: header count = total available units, unavailable lines excluded
+  PASS  empty cart → no lines, count 0, subtotal 0
+  PASS  titles: product name + selected size; candles in inches, never doubled; others as stored
+
+8 passed, 0 failed
+[login-redirect]
+  PASS  same-site paths are kept (with query and hash)
+  PASS  other origins, protocol-relative, backslash and scheme tricks fall back to /
+  PASS  no loop back to /login or into /api; non-strings and empty values fall back
+
+3 passed, 0 failed
+
+6 test files, 0 with failures

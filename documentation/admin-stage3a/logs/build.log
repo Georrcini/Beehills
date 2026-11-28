@@ -1,0 +1,55 @@
+
+> main@0.1.0 build
+> next build
+
+▲ Next.js 16.4.5 (Turbopack)
+- Environments: .env
+✓ Running next.config.ts took 157ms
+- Cache Components enabled
+- Partial Prefetching enabled
+- Experiments (use with caution):
+  ✓ agentFeedback
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 7.7s
+  Running TypeScript ...
+  Finished TypeScript in 13.7s ...
+  Collecting page data using 11 workers ...
+  Generating static pages using 11 workers (0/24) ...
+  Generating static pages using 11 workers (6/24) 
+  Generating static pages using 11 workers (12/24) 
+  Generating static pages using 11 workers (18/24) 
+✓ Generating static pages using 11 workers (24/24) in 7.6s
+  Finalizing page optimization ...
+
+Route (app)                    Revalidate  Expire
+┌ ◐ /                                  1h      1d
+├ ◐ /_not-found
+├ ◐ /admin
+├ ◐ /admin/orders
+├   /admin/orders/[orderId]
+│ ├ ◐ /admin/orders/[orderId]
+│ └ ◐ /admin/orders/BH-1083
+├ ƒ /api/auth/[...nextauth]
+├ ƒ /api/register
+├ ƒ /api/resend-verification
+├ ƒ /api/verify-email
+├ ◐ /cart
+├ ◐ /contact
+├ ◐ /dev/cart-preview
+├ ◐ /dev/product-preview
+├ ◐ /gifting
+├ ◐ /help
+├ ◐ /login
+├ ◐ /process
+├ ◐ /register
+├ ◐ /shop
+├   /shop/[slug]
+│ └ ◐ /shop/[slug]
+├ ◐ /story
+└ ◐ /verify-email
+
+
+◐  (Partial Prerender)  prerendered as static HTML with dynamic server-streamed content
+ƒ  (Dynamic)            server-rendered on demand
+

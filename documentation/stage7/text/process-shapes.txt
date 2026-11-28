@@ -1,0 +1,258 @@
+# 04 Our Process.pdf — shapes: x0 y0 x1 y1 (w x h) fill stroke width
+   0.0     0.0 1440.0  7547.2  (1440 x 7547) fill=#f4ecdd stroke=None w=None
+   0.0     0.0 1440.0   106.0  (1440 x  106) fill=#f4ecdd stroke=None w=None
+   0.0     0.0 1440.0    35.0  (1440 x   35) fill=#0e4d08 stroke=None w=None
+ 531.0    10.1  907.5    25.3  ( 377 x   15) fill=#f4ecdd stroke=None w=None
+  40.0    65.3   75.2    79.5  (  35 x   14) fill=#142012 stroke=None w=None
+ 104.0    65.3  188.4    78.2  (  84 x   13) fill=#0e4d08 stroke=None w=None
+ 217.0    65.3  254.5    79.5  (  38 x   14) fill=#142012 stroke=None w=None
+ 283.0    65.2  329.4    79.7  (  46 x   15) fill=#142012 stroke=None w=None
+ 700.0    50.8  739.9    90.1  (  40 x   39) fill=#0e4d08 stroke=None w=None
+1236.5    63.0 1249.8    76.3  (  13 x   13) fill=#142012 stroke=None w=None
+1273.9    63.0 1282.1    71.3  (   8 x    8) fill=#142012 stroke=None w=None
+1270.4    72.2 1285.6    78.9  (  15 x    7) fill=#142012 stroke=None w=None
+1302.0    49.0 1400.0    92.0  (  98 x   43) fill=#0e4d08 stroke=None w=None
+1320.0    65.7 1350.1    76.2  (  30 x   11) fill=#f4ecdd stroke=None w=None
+1359.0    60.0 1382.0    81.0  (  23 x   21) fill=#ffc43d stroke=None w=None
+1366.0    65.8 1373.3    75.2  (   7 x    9) fill=#0e4d08 stroke=None w=None
+  40.0   134.4  162.9   144.2  ( 123 x   10) fill=#4b5546 stroke=None w=None
+  40.0   185.4  114.3   198.1  (  74 x   13) fill=#4b5546 stroke=None w=None
+  40.0   210.0 1020.0   380.9  ( 980 x  171) fill=#0e4d08 stroke=None w=None
+1022.0   311.6 1405.8   374.7  ( 384 x   63) fill=#4b5546 stroke=None w=None
+  54.0   974.0  421.0  1004.0  ( 367 x   30) fill=#f4ecdd stroke=None w=None
+  66.0   984.5  407.9   995.9  ( 342 x   11) fill=#142012 stroke=None w=None
+  40.0  1099.0  365.0  1298.0  ( 325 x  199) fill=#fbf7ef stroke=None w=None
+  68.0  1158.0   92.1  1194.0  (  24 x   36) fill=#0e4d08 stroke=None w=None
+  68.0  1228.0  114.1  1242.8  (  46 x   15) fill=#142012 stroke=None w=None
+  68.0  1254.7  308.6  1268.4  ( 241 x   14) fill=#4b5546 stroke=None w=None
+ 385.0  1099.0  710.0  1319.0  ( 325 x  220) fill=#fbf7ef stroke=None w=None
+ 413.0  1159.1  444.9  1206.4  (  32 x   47) fill=#0e4d08 stroke=None w=None
+ 413.0  1228.0  496.4  1242.8  (  83 x   15) fill=#142012 stroke=None w=None
+ 413.0  1254.7  668.9  1286.2  ( 256 x   32) fill=#4b5546 stroke=None w=None
+ 730.0  1099.0 1055.0  1298.0  ( 325 x  199) fill=#fbf7ef stroke=None w=None
+ 758.0  1158.8  794.9  1195.2  (  37 x   36) fill=#0e4d08 stroke=None w=None
+ 758.0  1228.0  916.4  1242.8  ( 158 x   15) fill=#142012 stroke=None w=None
+ 758.0  1254.7 1000.7  1265.2  ( 243 x   10) fill=#4b5546 stroke=None w=None
+1075.0  1099.0 1400.0  1298.0  ( 325 x  199) fill=#fbf7ef stroke=None w=None
+1103.0  1147.0 1257.5  1195.2  ( 154 x   48) fill=#0e4d08 stroke=None w=None
+1103.0  1228.0 1191.6  1239.2  (  89 x   11) fill=#142012 stroke=None w=None
+1103.0  1254.7 1341.8  1268.4  ( 239 x   14) fill=#4b5546 stroke=None w=None
+  54.0  1851.0  312.0  1881.0  ( 258 x   30) fill=#f4ecdd stroke=None w=None
+  66.0  1861.5  299.3  1872.8  ( 233 x   11) fill=#142012 stroke=None w=None
+ 760.0  1526.5  836.3  1556.6  (  76 x   30) fill=#0e4d08 stroke=None w=None
+ 760.0  1581.8 1356.2  1673.8  ( 596 x   92) fill=#0e4d08 stroke=None w=None
+ 760.0  1699.2 1247.1  1740.8  ( 487 x   42) fill=#4b5546 stroke=None w=None
+ 760.0  1762.0  868.0  1792.0  ( 108 x   30) fill=#fbf7ef stroke=None w=None
+ 775.0  1773.4  852.4  1782.2  (  77 x    9) fill=#0e4d08 stroke=None w=None
+ 759.0  1761.0  869.0  1793.0  ( 110 x   32) fill=#cdbf9f stroke=None w=None
+  40.0  2102.6  121.5  2132.6  (  81 x   30) fill=#0e4d08 stroke=None w=None
+  40.0  2157.8  638.8  2241.6  ( 599 x   84) fill=#0e4d08 stroke=None w=None
+  40.0  2275.2  545.7  2317.1  ( 506 x   42) fill=#4b5546 stroke=None w=None
+  40.0  2338.0  195.0  2368.0  ( 155 x   30) fill=#fbf7ef stroke=None w=None
+  55.0  2349.2  178.7  2358.2  ( 124 x    9) fill=#0e4d08 stroke=None w=None
+  39.0  2337.0  196.0  2369.0  ( 157 x   32) fill=#cdbf9f stroke=None w=None
+ 774.0  2427.0 1053.0  2457.0  ( 279 x   30) fill=#f4ecdd stroke=None w=None
+ 786.0  2437.5 1040.2  2448.9  ( 254 x   11) fill=#142012 stroke=None w=None
+  54.0  3003.0  254.0  3033.0  ( 200 x   30) fill=#f4ecdd stroke=None w=None
+  66.0  3013.5  240.1  3024.8  ( 174 x   11) fill=#142012 stroke=None w=None
+ 760.0  2678.6  840.1  2708.6  (  80 x   30) fill=#0e4d08 stroke=None w=None
+ 760.0  2733.8 1334.7  2817.6  ( 575 x   84) fill=#0e4d08 stroke=None w=None
+ 760.0  2851.2 1259.1  2893.1  ( 499 x   42) fill=#4b5546 stroke=None w=None
+ 760.0  2914.0  869.0  2944.0  ( 109 x   30) fill=#fbf7ef stroke=None w=None
+ 775.0  2925.2  853.1  2936.9  (  78 x   12) fill=#0e4d08 stroke=None w=None
+ 759.0  2913.0  870.0  2945.0  ( 111 x   32) fill=#cdbf9f stroke=None w=None
+  40.0  3254.6  121.0  3284.6  (  81 x   30) fill=#0e4d08 stroke=None w=None
+  40.0  3309.8  586.9  3393.6  ( 547 x   84) fill=#0e4d08 stroke=None w=None
+  40.0  3427.2  551.9  3465.2  ( 512 x   38) fill=#4b5546 stroke=None w=None
+  40.0  3490.0  172.0  3520.0  ( 132 x   30) fill=#fbf7ef stroke=None w=None
+  55.0  3501.2  157.0  3510.2  ( 102 x    9) fill=#0e4d08 stroke=None w=None
+  39.0  3489.0  173.0  3521.0  ( 134 x   32) fill=#cdbf9f stroke=None w=None
+ 774.0  3579.0 1009.0  3609.0  ( 235 x   30) fill=#f4ecdd stroke=None w=None
+ 786.0  3589.5  996.1  3600.9  ( 210 x   11) fill=#142012 stroke=None w=None
+  54.0  4155.0  283.0  4185.0  ( 229 x   30) fill=#f4ecdd stroke=None w=None
+  66.0  4165.5  270.6  4176.8  ( 205 x   11) fill=#142012 stroke=None w=None
+ 760.0  3830.2  842.7  3860.6  (  83 x   30) fill=#0e4d08 stroke=None w=None
+ 760.0  3885.8 1303.3  3969.6  ( 543 x   84) fill=#0e4d08 stroke=None w=None
+ 760.0  4003.2 1262.8  4044.8  ( 503 x   42) fill=#4b5546 stroke=None w=None
+ 760.0  4066.0  871.0  4096.0  ( 111 x   30) fill=#fbf7ef stroke=None w=None
+ 775.0  4077.2  854.5  4086.2  (  80 x    9) fill=#0e4d08 stroke=None w=None
+ 759.0  4065.0  872.0  4097.0  ( 113 x   32) fill=#cdbf9f stroke=None w=None
+  40.0  4406.6  122.8  4436.6  (  83 x   30) fill=#0e4d08 stroke=None w=None
+  40.0  4461.8  644.8  4545.6  ( 605 x   84) fill=#0e4d08 stroke=None w=None
+  40.0  4579.2  526.7  4617.2  ( 487 x   38) fill=#4b5546 stroke=None w=None
+  40.0  4642.0  171.0  4672.0  ( 131 x   30) fill=#fbf7ef stroke=None w=None
+  55.0  4653.2  155.0  4664.9  ( 100 x   12) fill=#0e4d08 stroke=None w=None
+  39.0  4641.0  172.0  4673.0  ( 133 x   32) fill=#cdbf9f stroke=None w=None
+ 774.0  4731.0 1074.0  4761.0  ( 300 x   30) fill=#f4ecdd stroke=None w=None
+ 786.0  4741.5 1061.2  4752.9  ( 275 x   11) fill=#142012 stroke=None w=None
+  40.0  4908.6  645.4  4962.2  ( 605 x   54) fill=#0e4d08 stroke=None w=None
+1226.0  4952.6 1397.9  4967.7  ( 172 x   15) fill=#4b5546 stroke=None w=None
+  40.0  5009.0  480.0  5462.0  ( 440 x  453) fill=#fbf7ef stroke=None w=None
+  40.0  5009.0  480.0  5329.0  ( 440 x  320) fill=#d9cdb4 stroke=None w=None
+  54.0  5285.0  204.0  5315.0  ( 150 x   30) fill=#f4ecdd stroke=None w=None
+  66.0  5295.7  190.9  5306.8  ( 125 x   11) fill=#142012 stroke=None w=None
+  68.0  5351.2  244.8  5372.4  ( 177 x   21) fill=#0e4d08 stroke=None w=None
+  68.0  5396.3  441.5  5432.7  ( 373 x   36) fill=#4b5546 stroke=None w=None
+ 500.0  5009.0  940.0  5440.0  ( 440 x  431) fill=#fbf7ef stroke=None w=None
+ 500.0  5009.0  940.0  5329.0  ( 440 x  320) fill=#d9cdb4 stroke=None w=None
+ 514.0  5285.0  726.0  5315.0  ( 212 x   30) fill=#f4ecdd stroke=None w=None
+ 526.0  5295.5  713.4  5306.9  ( 187 x   11) fill=#142012 stroke=None w=None
+ 528.0  5351.2  672.4  5372.3  ( 144 x   21) fill=#0e4d08 stroke=None w=None
+ 528.0  5396.3  902.7  5410.5  ( 375 x   14) fill=#4b5546 stroke=None w=None
+ 960.0  5009.0 1400.0  5440.0  ( 440 x  431) fill=#fbf7ef stroke=None w=None
+ 960.0  5009.0 1400.0  5329.0  ( 440 x  320) fill=#d9cdb4 stroke=None w=None
+ 974.0  5285.0 1133.0  5315.0  ( 159 x   30) fill=#f4ecdd stroke=None w=None
+ 986.0  5295.5 1120.0  5306.8  ( 134 x   11) fill=#142012 stroke=None w=None
+ 988.0  5351.2 1144.0  5372.3  ( 156 x   21) fill=#0e4d08 stroke=None w=None
+ 988.0  5396.3 1333.8  5410.5  ( 346 x   14) fill=#4b5546 stroke=None w=None
+  40.0  5582.0 1400.0  6109.0  (1360 x  527) fill=#0e4d08 stroke=None w=None
+ 112.0  5672.8  694.5  5724.8  ( 583 x   52) fill=#f4ecdd stroke=None w=None
+ 112.0  5742.0  537.3  5794.6  ( 425 x   53) fill=#ffc43d stroke=None w=None
+ 112.0  5853.0  501.3  6021.0  ( 389 x  168) fill=#0e4d08 stroke=None w=None
+ 146.6  5887.6  161.4  5902.4  (  15 x   15) fill=#ffc43d stroke=None w=None
+ 141.0  5927.6  326.4  5956.0  ( 185 x   28) fill=#f4ecdd stroke=None w=None
+ 141.0  5977.3  396.4  5991.5  ( 255 x   14) fill=#d8dccb stroke=None w=None
+ 111.0  5852.0  502.3  6022.0  ( 391 x  170) fill=#f4ecdd stroke=None w=None
+ 525.3  5853.0  914.7  6021.0  ( 389 x  168) fill=#0e4d08 stroke=None w=None
+ 560.0  5887.6  574.7  5902.4  (  15 x   15) fill=#ffc43d stroke=None w=None
+ 554.3  5927.6  726.6  5950.4  ( 172 x   23) fill=#f4ecdd stroke=None w=None
+ 554.3  5977.5  807.2  5991.7  ( 253 x   14) fill=#d8dccb stroke=None w=None
+ 524.3  5852.0  915.7  6022.0  ( 391 x  170) fill=#f4ecdd stroke=None w=None
+ 938.7  5853.0 1328.0  6021.0  ( 389 x  168) fill=#0e4d08 stroke=None w=None
+ 973.3  5887.6  988.0  5902.4  (  15 x   15) fill=#ffc43d stroke=None w=None
+ 967.7  5927.6 1271.2  5956.0  ( 304 x   28) fill=#f4ecdd stroke=None w=None
+ 967.7  5977.3 1181.0  5991.5  ( 213 x   14) fill=#d8dccb stroke=None w=None
+ 937.7  5852.0 1329.0  6022.0  ( 391 x  170) fill=#f4ecdd stroke=None w=None
+ 476.5  6267.9  957.0  6327.4  ( 480 x   59) fill=#0e4d08 stroke=None w=None
+ 560.0  6358.0  720.0  6405.0  ( 160 x   47) fill=#ffc43d stroke=None w=None
+ 584.0  6376.7  693.1  6390.4  ( 109 x   14) fill=#0e4d08 stroke=None w=None
+ 757.0  6377.9  854.9  6391.4  (  98 x   13) fill=#142012 stroke=None w=None
+ 731.0  6357.0  881.0  6408.0  ( 150 x   51) fill=#142012 stroke=None w=None
+   0.0  6527.0 1440.0  7547.2  (1440 x 1020) fill=#f4ecdd stroke=None w=None
+  40.0  6527.0 1400.0  7480.2  (1360 x  953) fill=#0e4d08 stroke=None w=None
+ 104.0  6603.1  186.7  6613.2  (  83 x   10) fill=#ffc43d stroke=None w=None
+ 104.0  6638.2  538.5  6685.0  ( 435 x   47) fill=#f4ecdd stroke=None w=None
+ 105.6  6648.7  624.8  6730.5  ( 519 x   82) fill=#ffc43d stroke=None w=None
+ 104.0  6763.0  484.0  6817.0  ( 380 x   54) fill=#f4ecdd stroke=None w=None
+ 127.0  6785.0  236.6  6799.6  ( 110 x   15) fill=#c9d0ba stroke=None w=None
+ 103.0  6762.0  485.0  6818.0  ( 382 x   56) fill=#f4ecdd stroke=None w=None
+ 492.0  6763.0  645.0  6817.0  ( 153 x   54) fill=#ffc43d stroke=None w=None
+ 520.0  6783.9  614.4  6795.3  (  94 x   11) fill=#0e4d08 stroke=None w=None
+ 104.0  6834.8  467.6  6847.0  ( 364 x   12) fill=#c9d0ba stroke=None w=None
+1160.0  6635.5 1336.0  6811.5  ( 176 x  176) fill=#ffc43d stroke=None w=None
+1196.8  6672.3 1299.2  6774.7  ( 102 x  102) fill=#0e4d08 stroke=None w=None
+1224.0  6699.9 1271.9  6747.1  (  48 x   47) fill=#0e4d08 stroke=None w=None
+1243.0  6652.6 1251.6  6662.0  (   9 x    9) fill=#0e4d08 stroke=None w=None
+1252.3  6653.2 1260.8  6663.2  (   9 x   10) fill=#0e4d08 stroke=None w=None
+1260.5  6654.3 1271.4  6665.5  (  11 x   11) fill=#0e4d08 stroke=None w=None
+1269.5  6657.5 1279.9  6668.1  (  10 x   11) fill=#0e4d08 stroke=None w=None
+1277.0  6662.7 1288.6  6672.8  (  12 x   10) fill=#0e4d08 stroke=None w=None
+1284.9  6667.6 1296.0  6679.4  (  11 x   12) fill=#0e4d08 stroke=None w=None
+1291.5  6676.0 1302.4  6686.3  (  11 x   10) fill=#0e4d08 stroke=None w=None
+1297.8  6683.0 1309.3  6690.2  (  11 x    7) fill=#0e4d08 stroke=None w=None
+1302.3  6690.5 1314.1  6698.7  (  12 x    8) fill=#0e4d08 stroke=None w=None
+1305.9  6700.6 1316.9  6709.1  (  11 x    9) fill=#0e4d08 stroke=None w=None
+1308.2  6709.9 1318.3  6718.3  (  10 x    8) fill=#0e4d08 stroke=None w=None
+1302.5  6743.1 1315.1  6758.6  (  13 x   15) fill=#0e4d08 stroke=None w=None
+1298.1  6753.4 1309.3  6764.4  (  11 x   11) fill=#0e4d08 stroke=None w=None
+1293.0  6760.4 1303.1  6771.5  (  10 x   11) fill=#0e4d08 stroke=None w=None
+1287.6  6767.4 1297.3  6779.6  (  10 x   12) fill=#0e4d08 stroke=None w=None
+1278.7  6773.1 1288.9  6784.8  (  10 x   12) fill=#0e4d08 stroke=None w=None
+1270.2  6777.6 1280.7  6788.6  (  11 x   11) fill=#0e4d08 stroke=None w=None
+1261.9  6781.1 1271.9  6792.5  (  10 x   11) fill=#0e4d08 stroke=None w=None
+1243.6  6784.8 1253.0  6794.6  (   9 x   10) fill=#0e4d08 stroke=None w=None
+1234.3  6783.9 1244.2  6794.2  (  10 x   10) fill=#0e4d08 stroke=None w=None
+1226.7  6781.3 1235.0  6791.9  (   8 x   11) fill=#0e4d08 stroke=None w=None
+1215.1  6779.1 1226.1  6789.6  (  11 x   10) fill=#0e4d08 stroke=None w=None
+1207.7  6774.2 1218.5  6784.2  (  11 x   10) fill=#0e4d08 stroke=None w=None
+1182.9  6745.7 1193.9  6756.2  (  11 x   11) fill=#0e4d08 stroke=None w=None
+1179.6  6736.9 1190.3  6745.1  (  11 x    8) fill=#0e4d08 stroke=None w=None
+1177.0  6727.4 1188.1  6739.9  (  11 x   12) fill=#0e4d08 stroke=None w=None
+1177.4  6710.3 1187.4  6718.7  (  10 x    8) fill=#0e4d08 stroke=None w=None
+1179.1  6700.6 1189.8  6710.0  (  11 x    9) fill=#0e4d08 stroke=None w=None
+1182.2  6691.3 1193.3  6701.6  (  11 x   10) fill=#0e4d08 stroke=None w=None
+1187.3  6683.2 1197.3  6694.0  (  10 x   11) fill=#0e4d08 stroke=None w=None
+1190.3  6672.4 1203.8  6688.1  (  14 x   16) fill=#0e4d08 stroke=None w=None
+1200.5  6669.1 1210.8  6680.0  (  10 x   11) fill=#0e4d08 stroke=None w=None
+1206.1  6661.7 1218.2  6674.2  (  12 x   13) fill=#0e4d08 stroke=None w=None
+  40.0  6888.0 1400.0  6890.0  (1360 x    2) fill=#f4ecdd stroke=None w=None
+ 104.0  6937.0  157.9  6990.1  (  54 x   53) fill=#f4ecdd stroke=None w=None
+ 104.0  7013.9  272.4  7071.5  ( 168 x   58) fill=#d8dccb stroke=None w=None
+ 119.4  7107.6  134.6  7122.7  (  15 x   15) fill=#f4ecdd stroke=None w=None
+ 123.2  7111.4  130.8  7119.0  (   8 x    8) fill=#f4ecdd stroke=None w=None
+ 103.0  7091.2  151.0  7139.2  (  48 x   48) fill=#f4ecdd stroke=None w=None
+ 176.1  7108.2  190.1  7122.0  (  14 x   14) fill=#f4ecdd stroke=None w=None
+ 159.0  7091.2  207.0  7139.2  (  48 x   48) fill=#f4ecdd stroke=None w=None
+ 231.1  7109.5  246.9  7120.8  (  16 x   11) fill=#f4ecdd stroke=None w=None
+ 215.0  7091.2  263.0  7139.2  (  48 x   48) fill=#f4ecdd stroke=None w=None
+ 358.4  6940.8  397.2  6950.2  (  39 x    9) fill=#ffc43d stroke=None w=None
+ 358.4  6971.3  429.3  6982.2  (  71 x   11) fill=#f4ecdd stroke=None w=None
+ 358.4  7003.3  443.0  7017.5  (  85 x   14) fill=#f4ecdd stroke=None w=None
+ 358.4  7035.3  455.0  7049.5  (  97 x   14) fill=#f4ecdd stroke=None w=None
+ 358.4  7067.3  414.8  7078.2  (  56 x   11) fill=#f4ecdd stroke=None w=None
+ 358.4  7099.3  445.7  7113.7  (  87 x   14) fill=#f4ecdd stroke=None w=None
+ 612.8  6940.8  679.6  6950.2  (  67 x    9) fill=#ffc43d stroke=None w=None
+ 612.8  6971.3  674.3  6985.5  (  61 x   14) fill=#f4ecdd stroke=None w=None
+ 612.8  7003.3  693.2  7017.5  (  80 x   14) fill=#f4ecdd stroke=None w=None
+ 612.8  7035.3  740.7  7046.2  ( 128 x   11) fill=#f4ecdd stroke=None w=None
+ 612.8  7067.3  726.5  7081.7  ( 114 x   14) fill=#f4ecdd stroke=None w=None
+ 612.8  7099.6  690.3  7113.5  (  78 x   14) fill=#f4ecdd stroke=None w=None
+ 867.2  6941.0  902.4  6950.0  (  35 x    9) fill=#ffc43d stroke=None w=None
+ 867.2  6971.3  993.1  6985.7  ( 126 x   14) fill=#f4ecdd stroke=None w=None
+ 867.2  7003.3  987.4  7014.2  ( 120 x   11) fill=#f4ecdd stroke=None w=None
+ 867.2  7035.6  974.5  7049.5  ( 107 x   14) fill=#f4ecdd stroke=None w=None
+ 867.2  7067.3  983.4  7081.7  ( 116 x   14) fill=#f4ecdd stroke=None w=None
+ 867.2  7099.3  893.3  7110.2  (  26 x   11) fill=#f4ecdd stroke=None w=None
+1121.6  6940.8 1190.1  6950.2  (  68 x    9) fill=#ffc43d stroke=None w=None
+1121.6  6968.8 1288.8  6985.5  ( 167 x   17) fill=#f4ecdd stroke=None w=None
+1121.6  7001.1 1244.2  7017.2  ( 123 x   16) fill=#f4ecdd stroke=None w=None
+1121.6  7033.1 1293.7  7049.5  ( 172 x   16) fill=#f4ecdd stroke=None w=None
+1121.6  7067.3 1260.0  7081.5  ( 138 x   14) fill=#f4ecdd stroke=None w=None
+ 104.0  7217.0  305.0  7229.3  ( 201 x   12) fill=#c9d0ba stroke=None w=None
+ 530.0  7217.2  549.5  7226.3  (  19 x    9) fill=#f4ecdd stroke=None w=None
+ 519.0  7208.2  562.0  7235.2  (  43 x   27) fill=#f4ecdd stroke=None w=None
+ 577.0  7217.2  614.4  7229.2  (  37 x   12) fill=#f4ecdd stroke=None w=None
+ 566.0  7208.2  626.0  7235.2  (  60 x   27) fill=#f4ecdd stroke=None w=None
+ 641.0  7217.0  668.9  7226.3  (  28 x    9) fill=#f4ecdd stroke=None w=None
+ 630.0  7208.2  681.0  7235.2  (  51 x   27) fill=#f4ecdd stroke=None w=None
+ 696.0  7217.2  765.2  7226.3  (  69 x    9) fill=#f4ecdd stroke=None w=None
+ 685.0  7208.2  778.0  7235.2  (  93 x   27) fill=#f4ecdd stroke=None w=None
+ 793.0  7217.0  819.9  7226.3  (  27 x    9) fill=#f4ecdd stroke=None w=None
+ 782.0  7208.2  832.0  7235.2  (  50 x   27) fill=#f4ecdd stroke=None w=None
+1044.0  7217.1 1084.9  7229.2  (  41 x   12) fill=#c9d0ba stroke=None w=None
+1102.0  7217.2 1136.9  7226.3  (  35 x    9) fill=#c9d0ba stroke=None w=None
+1154.0  7217.0 1240.8  7229.3  (  87 x   12) fill=#c9d0ba stroke=None w=None
+1257.0  7217.0 1335.0  7229.2  (  78 x   12) fill=#c9d0ba stroke=None w=None
+ 104.0  7185.2 1336.0  7187.2  (1232 x    2) fill=#f4ecdd stroke=None w=None
+  96.0  7255.0 1087.1  7461.7  ( 991 x  207) fill=#f4ecdd stroke=None w=None
+1084.5  7413.7 1148.8  7463.0  (  64 x   49) fill=#ffc43d stroke=None w=None
+1264.6  7375.1 1285.7  7480.4  (  21 x  105) fill=#9dbe86 stroke=None w=None
+1284.3  7365.8 1313.5  7480.4  (  29 x  115) fill=#9dbe86 stroke=None w=None
+1284.3  7340.5 1288.0  7480.4  (   4 x  140) fill=#9dbe86 stroke=None w=None
+1260.2  7363.7 1270.6  7374.1  (  10 x   10) fill=#f4ecdd stroke=None w=None
+1253.3  7369.5 1263.7  7379.9  (  10 x   10) fill=#f4ecdd stroke=None w=None
+1267.1  7369.5 1277.5  7379.9  (  10 x   10) fill=#f4ecdd stroke=None w=None
+1256.7  7377.6 1267.1  7388.0  (  10 x   10) fill=#f4ecdd stroke=None w=None
+1264.8  7377.6 1275.2  7388.0  (  10 x   10) fill=#f4ecdd stroke=None w=None
+1308.1  7355.1 1317.3  7364.3  (   9 x    9) fill=#f4ecdd stroke=None w=None
+1301.7  7360.3 1311.0  7369.5  (   9 x    9) fill=#f4ecdd stroke=None w=None
+1314.4  7360.3 1323.7  7369.5  (   9 x    9) fill=#f4ecdd stroke=None w=None
+1304.6  7367.8 1313.8  7377.0  (   9 x    9) fill=#f4ecdd stroke=None w=None
+1312.1  7367.8 1321.3  7377.0  (   9 x    9) fill=#f4ecdd stroke=None w=None
+1281.5  7327.4 1293.1  7338.9  (  12 x   12) fill=#f4ecdd stroke=None w=None
+1274.0  7333.7 1285.6  7345.3  (  12 x   12) fill=#f4ecdd stroke=None w=None
+1289.0  7333.7 1300.6  7345.3  (  12 x   12) fill=#f4ecdd stroke=None w=None
+1277.5  7342.4 1289.0  7353.9  (  12 x   12) fill=#f4ecdd stroke=None w=None
+1286.2  7342.4 1297.7  7353.9  (  12 x   12) fill=#f4ecdd stroke=None w=None
+1261.9  7373.0 1268.8  7379.9  (   7 x    7) fill=#ffc43d stroke=None w=None
+1309.5  7363.4 1315.9  7369.8  (   6 x    6) fill=#ffc43d stroke=None w=None
+1283.3  7337.2 1291.3  7345.3  (   8 x    8) fill=#ffc43d stroke=None w=None
+  40.0  7502.0  187.7  7514.3  ( 148 x   12) fill=#4b5546 stroke=None w=None
+1322.0  7502.1 1398.4  7514.2  (  76 x   12) fill=#0e4d08 stroke=None w=None
+IMAGE   40.0   388.0 1400.0  1147.0 (1360 x  759)
+IMAGE   40.0  1415.0  680.0  1895.0 ( 640 x  480)
+IMAGE  760.0  1991.0 1400.0  2471.0 ( 640 x  480)
+IMAGE   40.0  2567.0  680.0  3047.0 ( 640 x  480)
+IMAGE  760.0  3143.0 1400.0  3623.0 ( 640 x  480)
+IMAGE   40.0  3719.0  680.0  4199.0 ( 640 x  480)
+IMAGE  760.0  4295.0 1400.0  4775.0 ( 640 x  480)

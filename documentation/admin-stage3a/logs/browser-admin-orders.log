@@ -1,0 +1,172 @@
+A. /admin/orders
+  PASS  GET /admin/orders → 200
+  PASS  title "Orders · BeeHills Admin"
+  PASS  noindex (admin layout)
+  PASS  h1 Orders
+  PASS  breadcrumb + visible Sample data tag
+B. business rules — Orders list
+  PASS  list has no /\bCOD\b/
+  PASS  list has no /cash on delivery/i
+  PASS  list has no /#BH-1085|#BH-1080|#BH-1079|Arun K\.|Divya P\.|Joseph M\./
+  PASS  list has no /\b186\b/
+  PASS  list has no /₹1,640|₹1,421/
+  PASS  list has no /arrived damaged/i
+  PASS  no "Pending" payment status (that example was a COD row)
+  PASS  7 sample rows: #BH-1086, #BH-1084, #BH-1083, #BH-1082, #BH-1081, #BH-1078, #BH-1077
+  PASS  Payment options = values in the sample rows
+  PASS  Payment status options = values in the sample rows
+  PASS  #BH-1083 status/total pending confirmation ([To confirm] / [To confirm])
+C. derived counts
+  PASS  tabs: All7 *, New2, Shipped2, Delivered1, Return requested0 (disabled), Returned0 (disabled), Cancelled1
+  PASS  "Showing 1–7 of 7 orders"
+D. local filtering (no network)
+  PASS  New → #BH-1086, #BH-1084
+  PASS  Showing 1–2 of 2 orders
+  PASS  Shipped → #BH-1082, #BH-1081 (#BH-1083 is pending confirmation, in All only)
+  PASS  Delivered → #BH-1077
+  PASS  Cancelled → #BH-1078
+  PASS  Returned (0) disabled: click ignored
+  PASS  All → 7
+  PASS  search "1083" → #BH-1083
+  PASS  search "#bh-1086" → #BH-1086
+  PASS  search "priya" → #BH-1086
+  PASS  search "Farhan" → #BH-1081
+  PASS  search "rahul.v@" → #BH-1083
+  PASS  search "98xxx" → #BH-1083
+  PASS  no match → empty message, Showing 0 of 0
+  PASS  Payment Card → #BH-1084
+  PASS  Payment RuPay card → #BH-1081
+  PASS  Payment UPI → 5 rows
+  PASS  UPI + Refunded → #BH-1078
+  PASS  UPI + Refunded + New → none
+  PASS  filters cleared → 7
+        requests during filtering: none
+  PASS  filtering fetched no data; only Next.js link prefetches of the sample detail page (0)
+  PASS  keyboard: Tab + Enter on New filters, focus ring visible
+E. disabled controls — list
+  PASS  33 disabled controls, each with a coming-soon tooltip
+  PASS  disabled: Export CSV
+  PASS  disabled: Create a manual order
+  PASS  disabled: Date
+  PASS  disabled: Type
+  PASS  disabled: Previous page
+  PASS  disabled: Page 2
+  PASS  disabled: Page 3
+  PASS  disabled: Next page
+  PASS  disabled: Open order #BH-1086
+  PASS  disabled: View gift note for order #BH-1081
+  PASS  disabled: View gift note for order #BH-1077
+  PASS  disabled: Track order #BH-1082
+  PASS  disabled: Download invoice for order #BH-1077
+  PASS  disabled: Add tracking number for order #BH-1083
+  PASS  disabled: Change status of order #BH-1083
+  PASS  only #BH-1083 links: /admin/orders/BH-1083, /admin/orders/BH-1083#gift-note, /admin/orders/BH-1083
+  PASS  Manual order is muted (oklab(0.367509 -0.0908144 0.0712195 / 0.45))
+F. navigation
+  PASS  Open → /admin/orders/BH-1083
+  PASS  detail h1
+  PASS  breadcrumb → /admin/orders
+  PASS  Back → detail
+  PASS  Forward → orders
+  PASS  order-number link → detail
+  PASS  View note → #gift-note in view (top 24)
+G. /admin/orders/BH-1083
+  PASS  title "Order #BH-1083 · BeeHills Admin"
+  PASS  shows "Orders"
+  PASS  shows "#BH-1083"
+  PASS  shows "Sample data"
+  PASS  shows "Paid · UPI"
+  PASS  shows "Placed 21 Nov 2026, 11:05 am · from website · contains a gift note"
+  PASS  shows "Placed"
+  PASS  shows "21 Nov, 11:05 am"
+  PASS  shows "Confirmed"
+  PASS  shows "21 Nov, 11:40 am"
+  PASS  shows "Packed"
+  PASS  shows "21 Nov, 4:15 pm"
+  PASS  shows "Shipped"
+  PASS  shows "Delivered"
+  PASS  shows "Mark as shipped"
+  PASS  shows "Notify customer by email"
+  PASS  shows "and WhatsApp"
+  PASS  shows "The Trio — gift set"
+  PASS  shows "BH-SET-TRIO"
+  PASS  shows "Hand-written note card"
+  PASS  shows "BH-NOTE"
+  PASS  shows "₹1,490"
+  PASS  shows "Shipping (Standard)"
+  PASS  shows "₹80"
+  PASS  shows "HIVE10"
+  PASS  shows "−₹149"
+  PASS  shows "GST included (12%)"
+  PASS  shows "₹152"
+  PASS  shows "Total paid"
+  PASS  shows "Gift note to hand-write"
+  PASS  shows "Recipient: Anjali V. · Ship directly to recipient · Hide prices on slip"
+  PASS  shows "Happy housewarming, Anju! May your new home always glow. — Rahul"
+  PASS  shows "Note written and placed in the tube"
+  PASS  shows "Shipment"
+  PASS  shows "[Courier partner]"
+  PASS  shows "Tracking"
+  PASS  shows "Label created"
+  PASS  shows "Picked up from workshop"
+  PASS  shows "Pickup booked for 22 Nov, 11:00 am"
+  PASS  shows "Out for delivery"
+  PASS  shows "Proof of delivery saved here"
+  PASS  shows "Copy tracking link"
+  PASS  shows "Send update on WhatsApp"
+  PASS  shows "Report delivery problem"
+  PASS  shows "Activity & internal notes"
+  PASS  shows "Marked as packed — gift note written"
+  PASS  shows "Payment captured via UPI"
+  PASS  shows "Discount code HIVE10 applied"
+  PASS  shows "Order placed on website"
+  PASS  shows "Customer"
+  PASS  shows "Rahul V."
+  PASS  shows "rahul.v@example.com"
+  PASS  shows "+91 98xxx xxx21"
+  PASS  shows "Registered · 4 orders · ₹4,980 spent"
+  PASS  shows "Ship to (gift recipient)"
+  PASS  shows "12, Palm Grove Road, Kadavanthra"
+  PASS  shows "Kochi, Kerala 682020"
+  PASS  shows "Billing address"
+  PASS  shows "Same as customer’s saved address"
+  PASS  shows "pay_xxxxxx81"
+  PASS  shows "Captured"
+  PASS  shows "Cancellation rule"
+  PASS  shows "[Cancellation policy wording — to be confirmed]"
+  PASS  shows "View policy →"
+  PASS  detail has no /Updates automatically/i
+  PASS  detail has no /last checked/i
+  PASS  detail has no /all items in stock/i
+  PASS  detail has no /Refund policy §5/
+  PASS  detail has no /Customers can cancel/i
+  PASS  detail has no /₹1,421|₹1,640/
+  PASS  detail has no /\bCOD\b|cash on delivery/i
+  PASS  header status pill: [To confirm]
+  PASS  Total paid: [Total to confirm]
+  PASS  Shipped step time pending confirmation
+  PASS  all 23 detail controls disabled
+  PASS  only link on the detail page is the breadcrumb
+H. unknown order IDs
+        BH-9999 → 200 {"h1":"Order not found","shell":true,"storefront":false,"robots":"noindex"}
+  PASS  BH-9999: admin "Order not found" + noindex, no storefront header/footer (HTTP 200)
+        BH-1086 → 200 {"h1":"Order not found","shell":true,"storefront":false,"robots":"noindex"}
+  PASS  BH-1086: admin "Order not found" + noindex, no storefront header/footer (HTTP 200)
+I. sidebar
+  PASS  /admin/orders: active = Orders
+  PASS  9 disabled items incl. Returns & refunds, Customers
+  PASS  "Coming soon" kept on headings: Sales, Catalogue, Engage, Workspace
+  PASS  Orders row uses the forest active state
+  PASS  /admin/orders/BH-1083: active = Orders
+  PASS  /admin: active = Dashboard
+J. dashboard unchanged
+  PASS  dashboard has no links to Orders (not connected in this stage)
+  PASS  dashboard still has its 15 disabled controls
+K. public website
+  PASS  /: storefront shell, no admin
+  PASS  /shop: storefront shell, no admin
+  PASS  /login: storefront shell, no admin
+L. console
+  PASS  no console errors (0)
+
+155 passed, 0 failed

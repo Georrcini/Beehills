@@ -1,0 +1,84 @@
+[safety]
+  PASS  server reads the disposable test database (marker product page renders)
+[register page]
+  PASS  title 'Create account · BeeHills'
+  PASS  noindex, like the sign-in page
+  PASS  h1 'Join the hive'
+  PASS  subtitle: approved wording, no unbuilt-feature promises (review correction)
+  PASS  one header, one Footer B
+  PASS  Footer B keeps the approved [Opening hours]
+  PASS  six labelled fields with correct types and autocomplete (mobile announced as optional)
+  PASS  PDF placeholders: you@example.com, +91, At least 8 characters
+  PASS  marketing: native input disabled (never submitted)
+  PASS  marketing checkbox: unchecked and disabled
+  PASS  marketing checkbox: visible 'Coming soon' + accessible name
+  PASS  clicking the marketing checkbox does nothing
+  PASS  Terms and Privacy policy: not links, 'Coming soon' shown (no legal text invented)
+  PASS  'Sign in' links to /login
+  PASS  photo slot: labelled placeholder; designer caption not rendered
+  PASS  panel: four truthful account statements (review correction)
+  PASS  panel: no unbuilt-feature claims
+  PASS  photo slot: visible 'Photo coming soon' tag (screen readers use the slot's label)
+  PASS  Tab order skips the disabled checkbox: register-lastName → register-email → register-phone → register-password → register-confirmPassword → Create account → Sign in
+[validation]
+  PASS  empty submit: five required fields flagged (mobile optional)
+  PASS  form message announced (role=alert)
+  PASS  focus moves to the first field to fix
+  PASS  each error is tied to its field (aria-describedby)
+  PASS  nothing sent to the server
+  PASS  invalid email, invalid mobile and mismatched passwords flagged
+  PASS  'Passwords don't match.'
+  PASS  Indian mobile message
+  PASS  typed names/email are kept
+  PASS  password fields are cleared
+  PASS  nothing sent to the server
+[successful registration]
+  PASS  button disabled while sending (or already done)
+  PASS  success view appears
+  PASS  triple click sent exactly one request (1)
+  PASS  request: joined name, email, normalised phone, no confirmation
+  PASS  'Check your email'
+  PASS  confirmation names the email address
+  PASS  explains: verify before signing in
+  PASS  focus moves to the confirmation heading
+  PASS  link back to sign in
+  PASS  not signed in automatically
+  PASS  password not in the URL, page or browser storage
+  PASS  verification token never reaches the browser page
+  PASS  password never in any request URL
+  PASS  database: name joined, phone +919876543210, unverified
+  PASS  one verification email recorded by the stand-in
+[sign in before verification]
+  PASS  unverified account cannot sign in (existing generic message)
+  PASS  no session cookie
+[email verification]
+  PASS  link → /login?verified=success
+  PASS  readable success notice
+  PASS  no raw JSON shown
+  PASS  database: email verified
+  PASS  same link again → readable 'invalid or expired' notice (role=alert)
+  PASS  plain-language failure text, no internals
+  PASS  made-up link → invalid notice
+  PASS  unknown ?verified= value shows nothing
+[sign in after verification]
+  PASS  verified account signs in (to the home page)
+  PASS  session cookie set
+[signed-in visitor opens /register]
+  PASS  redirected to the home page
+  PASS  the form is not shown
+[navigation]
+  PASS  Login: 'Create an account' is a real link (no 'Coming soon')
+  PASS  click → /register
+  PASS  'Sign in' → /login
+  PASS  the hidden register page keeps no password after navigating away
+  PASS  Login keeps its other three 'Coming soon' items: ["Forgot password?Forgot passwor","Keep me signed in","Sign in with a one-time email "]
+[duplicate and failure messages]
+  PASS  existing email (any case) → neutral message suggesting sign in (submitted with Enter)
+  PASS  one request
+  PASS  still one account
+  PASS  email service failure → 'try again' message
+  PASS  no account left behind
+[console]
+  PASS  no console errors or warnings
+
+71 passed, 0 failed

@@ -1,0 +1,321 @@
+[
+ {
+  "label": "title",
+  "text": "Join the",
+  "nth": 1,
+  "pdf": {
+   "x": 136.0,
+   "top": 282.2,
+   "bottom": 335.2,
+   "cy": 308.7
+  }
+ },
+ {
+  "label": "intro",
+  "text": "Create your account with your email",
+  "nth": 1,
+  "pdf": {
+   "x": 136.0,
+   "top": 361.2,
+   "bottom": 376.2,
+   "cy": 368.7
+  }
+ },
+ {
+  "label": "first name label",
+  "text": "First name",
+  "nth": 1,
+  "pdf": {
+   "x": 136.0,
+   "top": 402.7,
+   "bottom": 416.2,
+   "cy": 409.4
+  }
+ },
+ {
+  "label": "last name label",
+  "text": "Last name",
+  "nth": 1,
+  "pdf": {
+   "x": 398.0,
+   "top": 402.7,
+   "bottom": 416.2,
+   "cy": 409.4
+  }
+ },
+ {
+  "label": "email label",
+  "text": "Email",
+  "nth": 1,
+  "pdf": {
+   "x": 136.0,
+   "top": 504.7,
+   "bottom": 518.2,
+   "cy": 511.4
+  }
+ },
+ {
+  "label": "email placeholder box",
+  "selector": "#register-email",
+  "box": [
+   136.0,
+   530.0,
+   644.0,
+   584.0
+  ]
+ },
+ {
+  "label": "first name box",
+  "selector": "#register-firstName",
+  "box": [
+   136.0,
+   428.0,
+   382.0,
+   482.0
+  ]
+ },
+ {
+  "label": "last name box",
+  "selector": "#register-lastName",
+  "box": [
+   398.0,
+   428.0,
+   644.0,
+   482.0
+  ]
+ },
+ {
+  "label": "mobile label",
+  "text": "Mobile number (for delivery",
+  "nth": 1,
+  "pdf": {
+   "x": 136.0,
+   "top": 606.7,
+   "bottom": 620.2,
+   "cy": 613.4
+  }
+ },
+ {
+  "label": "mobile box",
+  "selector": "#register-phone",
+  "box": [
+   136.0,
+   632.0,
+   644.0,
+   686.0
+  ]
+ },
+ {
+  "label": "password label",
+  "text": "Password",
+  "nth": 1,
+  "pdf": {
+   "x": 136.0,
+   "top": 708.7,
+   "bottom": 722.2,
+   "cy": 715.4
+  }
+ },
+ {
+  "label": "password box",
+  "selector": "#register-password",
+  "box": [
+   136.0,
+   734.0,
+   644.0,
+   788.0
+  ]
+ },
+ {
+  "label": "marketing (+102)",
+  "text": "Email me about new batches",
+  "nth": 1,
+  "pdf": {
+   "x": 164.0,
+   "top": 811.2,
+   "bottom": 825.2,
+   "cy": 818.2
+  }
+ },
+ {
+  "label": "submit box (+102)",
+  "selector": "form button[type=submit]",
+  "box": [
+   136.0,
+   851.0,
+   644.0,
+   908.0
+  ]
+ },
+ {
+  "label": "legal (+102)",
+  "text": "By creating an account you agree",
+  "nth": 1,
+  "pdf": {
+   "x": 136.0,
+   "top": 930.7,
+   "bottom": 943.2,
+   "cy": 936.9
+  }
+ },
+ {
+  "label": "sign in line (+102)",
+  "text": "Already have an account?",
+  "nth": 1,
+  "pdf": {
+   "x": 279.5,
+   "top": 970.7,
+   "bottom": 985.2,
+   "cy": 977.9
+  }
+ },
+ {
+  "label": "form card",
+  "selector": "section[aria-labelledby=register-title]",
+  "box": [
+   40.0,
+   130.0,
+   740.0,
+   1069.0
+  ]
+ },
+ {
+  "label": "panel",
+  "selector": "aside",
+  "box": [
+   764.0,
+   130.0,
+   1400.0,
+   1069.0
+  ]
+ },
+ {
+  "label": "panel eyebrow",
+  "text": "WITH AN ACCOUNT",
+  "nth": 1,
+  "pdf": {
+   "x": 828.0,
+   "top": 195.0,
+   "bottom": 207.0,
+   "cy": 201.0
+  }
+ },
+ {
+  "label": "panel title",
+  "text": "Your candles,",
+  "nth": 1,
+  "pdf": {
+   "x": 828.0,
+   "top": 240.0,
+   "bottom": 288.0,
+   "cy": 264.0
+  }
+ },
+ {
+  "label": "benefit 1",
+  "text": "Your cart comes with you",
+  "nth": 1,
+  "pdf": {
+   "x": 876.0,
+   "top": 336.0,
+   "bottom": 352.0,
+   "cy": 344.0
+  }
+ },
+ {
+  "label": "benefit 1 text",
+  "text": "Items added before you sign in",
+  "nth": 1,
+  "pdf": {
+   "x": 876.0,
+   "top": 360.0,
+   "bottom": 374.0,
+   "cy": 367.0
+  }
+ },
+ {
+  "label": "benefit 2",
+  "text": "Email confirmed first",
+  "nth": 1,
+  "pdf": {
+   "x": 876.0,
+   "top": 415.0,
+   "bottom": 431.0,
+   "cy": 423.0
+  }
+ },
+ {
+  "label": "benefit 3",
+  "text": "Password kept private",
+  "nth": 1,
+  "pdf": {
+   "x": 876.0,
+   "top": 494.0,
+   "bottom": 510.0,
+   "cy": 502.0
+  }
+ },
+ {
+  "label": "benefit 4",
+  "text": "Your details, your choice",
+  "nth": 1,
+  "pdf": {
+   "x": 876.0,
+   "top": 573.0,
+   "bottom": 589.0,
+   "cy": 581.0
+  }
+ },
+ {
+  "label": "benefit 4 text",
+  "text": "Adding a mobile number",
+  "nth": 1,
+  "pdf": {
+   "x": 876.0,
+   "top": 597.0,
+   "bottom": 611.0,
+   "cy": 604.0
+  }
+ },
+ {
+  "label": "benefit 1 icon",
+  "selector": "aside li span",
+  "box": [
+   828.0,
+   335.0,
+   862.0,
+   369.0
+  ]
+ },
+ {
+  "label": "photo",
+  "selector": "aside [data-slot=image-placeholder]",
+  "box": [
+   828.0,
+   651.0,
+   1336.0,
+   951.0
+  ]
+ },
+ {
+  "label": "footer newsletter (+102)",
+  "text": "Join the hive",
+  "nth": 1,
+  "pdf": {
+   "x": 104.0,
+   "top": 1262.2,
+   "bottom": 1275.2,
+   "cy": 1268.7
+  }
+ },
+ {
+  "label": "placeholder tag",
+  "selector": "aside [data-slot=placeholder-tag]",
+  "box": [
+   842.0,
+   665.0,
+   1021.0,
+   695.0
+  ]
+ }
+]

@@ -1,0 +1,90 @@
+A. /admin dashboard
+  PASS  GET /admin → 200
+  PASS  dashboard rendered; Stage 1 placeholder gone
+  PASS  title "Dashboard · BeeHills Admin"
+  PASS  robots noindex kept (Stage 1 layout)
+  PASS  greeting h1 with [Admin name] placeholder
+  PASS  visible "Sample data" tag
+  PASS  section order: dashboard-priorities → Key figures (sample data) → dashboard-pipeline → dashboard-dispatch → dashboard-revenue → dashboard-best-sellers
+B. business rules
+  PASS  page has no /\bCOD\b/
+  PASS  page has no /cash on delivery/i
+  PASS  page has no /waitlist/i
+  PASS  page has no /\bwaiting\b/i
+  PASS  page has no /restock/i
+  PASS  page has no /remittance/i
+  PASS  page has no /refused at door/i
+  PASS  page has no /reconcile/i
+  PASS  page has no /how customers paid/i
+  PASS  page has no /54%|28%|18%/
+  PASS  page has no /Arun K\.|Lakshmi N\.|#1085|#1082/
+  PASS  "2 products out of stock" kept as a manual availability alert
+  PASS  Today's dispatch full width (x 280, w 1128)
+  PASS  Revenue (712.3) + Best sellers (395.7) share one row, as in the PDF (712.5 / 395.5)
+C. sample values from the PDF
+  PASS  shows "Saturday, 21 November"
+  PASS  shows "5 things need you today"
+  PASS  shows "Next courier pickup at 2:30 PM — pack before then."
+  PASS  shows "late dispatches"
+  PASS  shows "new orders to accept"
+  PASS  shows "returns to review"
+  PASS  shows "enquiries · 2 corporate"
+  PASS  shows "₹48.6k"
+  PASS  shows "64"
+  PASS  shows "₹1,142"
+  PASS  shows "fewer than last week"
+  PASS  shows "Order pipeline"
+  PASS  shows "To accept"
+  PASS  shows "3 late to dispatch"
+  PASS  shows "Ready for pickup"
+  PASS  shows "In transit"
+  PASS  shows "150"
+  PASS  shows "Today’s dispatch"
+  PASS  shows "Courier pickup"
+  PASS  shows "11:00 AM"
+  PASS  shows "2:30 PM · next"
+  PASS  shows "5:00 PM"
+  PASS  shows "Priya R."
+  PASS  shows "Meera S."
+  PASS  shows "Rahul V."
+  PASS  shows "Late · processing"
+  PASS  shows "₹48,600"
+  PASS  shows "12% vs previous 7 days"
+  PASS  shows "Previous days"
+  PASS  shows "Best sellers"
+  PASS  shows "The Duo gift set"
+  PASS  shows "2.5 × 6 in pillar"
+  PASS  14 revenue bars, only today's is honey
+D. disabled, muted controls
+  PASS  15 disabled controls, each with a coming-soon tooltip and accessible name
+        Notifications | Process 12 orders | View 3 late dispatches | 30 days | Quarter | Open New orders | Open Confirmed orders | Open Packed orders | Open Shipped orders | Open Delivered orders | Accept — order #1086 | Mark packed — order #1084 | Print label — order #1083 | View all orders awaiting dispatch | Open Reports
+  PASS  search input disabled
+  PASS  no links from the dashboard to unbuilt pages
+  PASS  "Process 12 orders" is muted, not full forest (oklab(0.367509 -0.0908144 0.0712195 / 0.4))
+  PASS  clicking disabled controls does not navigate
+E. dispatch filters (sample rows, in the browser)
+  PASS  pills: All3 *, New1, Late1, Packed1, Shipped0 (disabled)
+  PASS  All: #1086, #1084, #1083
+  PASS  New → #1086 only, pill pressed
+  PASS  Late → #1084 only
+  PASS  Packed → #1083 only
+  PASS  Shipped (0 rows) is disabled: clicking does nothing
+  PASS  All → 3 rows again
+  PASS  filtering made no network requests
+  PASS  Tab moves to the next filter pill
+  PASS  Space on the focused pill filters
+  PASS  visible focus ring on filter pills
+F. Stage 1 sidebar unchanged
+  PASS  Dashboard still the active item
+  PASS  10 disabled sidebar items
+  PASS  sidebar 248px
+G. screenshots
+H. public website
+  PASS  /: storefront shell, no admin
+  PASS  /shop: storefront shell, no admin
+  PASS  /cart: storefront shell, no admin
+  PASS  /login: storefront shell, no admin
+I. console
+  PASS  no console errors (0)
+
+78 passed, 0 failed

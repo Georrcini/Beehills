@@ -1,0 +1,181 @@
+# 06 Gifting.pdf — y, x, font size, text (page 1 of 1)
+   10   531  12.5  Launch offer: free shipping across India above [₹ AMOUNT]  ✦
+   62    40  14.0  Shop
+   62   104  14.0  Our Process
+   62   217  14.0  Story
+   62   283  14.0  Gifting
+   62  1320  13.5  Cart
+   63  1366  12.0  0
+  131    40  13.0  Home  /  Gifting
+  268    40  13.0  Gifting
+  295    40  78.0  Gifts that carry
+  370    40  84.0  the hills.
+  491    40  16.0  Handcrafted beeswax candles from the Western Ghats,
+  517    40  16.0  packed by hand in our forest-green tubes with a hand-written
+  543    40  16.0  note. For weddings, festivals, new homes and teams.
+  603    64  14.0  Shop gift sets  →
+  604   240  14.0  Corporate & bulk orders
+  696   746  11.5  Photo: candle in its forest-green gift tube with lid
+  851    40  52.0  Gift sets
+  909  1115  13.0  Set contents and prices to confirm with Beehills
+  984    68  11.5  Most gifted
+  984   528  11.5  Festive
+  984   988  11.5  Grand gift
+ 1326    66  11.5  Photo: closed gift tube
+ 1326   526  11.5  Photo: open tube with pillar
+ 1326   986  11.5  Photo: all five pillars in a box
+ 1388    68  28.0  The Duo
+ 1388   528  28.0  The Trio
+ 1388   988  28.0  The Collection
+ 1400   378  16.0  [₹ PRICE]
+ 1400   838  16.0  [₹ PRICE]
+ 1400  1298  16.0  [₹ PRICE]
+ 1438    68  14.5  Two pillars: 2 × 3 and 2 × 6 in, in one forest-green gift
+ 1438   528  14.5  Three pillars: 2 × 3, 2 × 4 and 2 × 6 in, with a hand-written
+ 1438   988  14.5  All five launch sizes, from 2 × 3 to 2.5 × 6 in, boxed
+ 1460    68  14.5  tube.
+ 1460   528  14.5  note.
+ 1460   988  14.5  together.
+ 1515   158  14.0  Add to cart
+ 1515   618  14.0  Add to cart
+ 1515  1078  14.0  Add to cart
+ 1516   358  13.5  Add a note
+ 1516   818  13.5  Add a note
+ 1516  1278  13.5  Add a note
+ 1695    40  44.0  For every occasion
+ 1819    69  30.0  01
+ 1819   413  30.0  02
+ 1819   757  30.0  03
+ 1819  1101  30.0  04
+ 1871    69  22.0  Weddings & return gifts
+ 1871   413  22.0  Festivals
+ 1871   757  22.0  Housewarming
+ 1871  1101  22.0  Corporate gifting
+ 1914    69  14.0  Handcrafted favours your guests will
+ 1914   413  14.0  Diwali, Christmas and every evening worth
+ 1914   757  14.0  A natural glow for a new home.
+ 1914  1101  14.0  Bulk sets with notes for clients and
+ 1933    69  14.0  actually use.
+ 1933   413  14.0  lighting.
+ 1933  1101  14.0  teams.
+ 2173   112  54.0  Packed by hand,
+ 2230   112  59.0  with your words.
+ 2304   756  11.5  A NOTE FOR YOU
+ 2329   161  16.0  Choose your set
+ 2336   125  14.0  1
+ 2339   756  32.0  “[Your message, written by hand on our
+ 2353   161  14.0  Pick a gift set or any pillar size.
+ 2381   756  32.0  card.]”
+ 2400   163  16.0  Add a note
+ 2407   125  14.0  2
+ 2424   163  14.0  We write your message by hand on our card.
+ 2444   756  13.0  — [From]
+ 2471   163  16.0  Packed by hand
+ 2478   125  14.0  3
+ 2495   163  14.0  In our forest-green tube, ready to give.
+ 2542   163  16.0  Delivered across India
+ 2549   125  14.0  4
+ 2566   163  14.0  To you, or straight to them.
+ 2785    40  13.0  Corporate & bulk
+ 2816    40  52.0  Gifting for teams,
+ 2873    40  57.0  weddings and events
+ 2922   756  13.5  Your name
+ 2922  1064  13.5  Company
+ 2964    40  15.5  Tell us the occasion, quantity and date. We’ll come back with set
+ 2974   756  12.0  Full name
+ 2974  1064  12.0  Company or event
+ 2990    40  15.5  options, a hand-written note plan and a delivery timeline.
+ 3018   756  13.5  Email
+ 3018  1064  13.5  Phone / WhatsApp
+ 3070   756  12.0  you@company.com
+ 3070  1064  12.0  +91
+ 3114   756  13.5  Quantity
+ 3114  1064  13.5  Occasion
+ 3164  1350  14.0  ▾
+ 3166   756  12.0  e.g. 50
+ 3166  1064  12.0  Corporate gifting
+ 3210   756  13.5  Message
+ 3252   773  15.0  Delivery date, city, branding or note ideas
+ 3392   998  15.0  Send enquiry  →
+ 3436    66  11.5  Photo: stack of green gift tubes with ribbons
+ 3665   104  13.0  Join the hive
+ 3689   104  46.0  First word of every new
+ 3714  1243  12.5  H
+ 3715  1252  12.5  A
+ 3716  1225  12.5  ·
+ 3716  1261  12.5  N
+ 3719  1269  12.5  D
+ 3724  1204  12.5  X
+ 3724  1277  12.5  C
+ 3730  1196  12.5  A
+ 3730  1285  12.5  R
+ 3735  1188  12.5  W
+ 3737  1292  12.5  A
+ 3744   104  51.0  batch.
+ 3745  1183  12.5  S
+ 3746  1298  12.5  F
+ 3754  1179  12.5  E
+ 3754  1302  12.5  T
+ 3764  1176  12.5  E
+ 3764  1306  12.5  E
+ 3774  1174  12.5  B
+ 3774  1308  12.5  D
+ 3791  1174  12.5  W
+ 3795  1308  12.5  ·
+ 3802  1176  12.5  A
+ 3808  1301  12.5  W
+ 3810  1179  12.5  R
+ 3818  1298  12.5  E
+ 3824  1188  12.5  ·
+ 3825  1292  12.5  S
+ 3832  1285  12.5  T
+ 3838  1204  12.5  S
+ 3838  1278  12.5  E
+ 3843  1214  12.5  T
+ 3843  1270  12.5  R
+ 3846   127  15.0  Enter your email
+ 3846   520  14.5  Subscribe  →
+ 3846  1223  12.5  A
+ 3846  1261  12.5  N
+ 3849  1233  12.5  H
+ 3850  1243  12.5  G
+ 3896   104  12.5  Harvest notes and early access. No noise, unsubscribe anytime.
+ 4003   358  12.0  SHOP
+ 4003   613  12.0  BEEHILLS
+ 4003   867  12.0  HELP
+ 4003  1122  12.0  CONTACT
+ 4032   358  14.5  All candles
+ 4032   613  14.5  Our story
+ 4032   867  14.5  Shipping & delivery
+ 4032  1122  14.5  WhatsApp [+91 NUMBER]
+ 4064   358  14.5  2-inch pillars
+ 4064   613  14.5  Our process
+ 4064   867  14.5  Returns & refunds
+ 4064  1122  14.5  [hello@beehills.in]
+ 4075   104  14.0  Beeswax candles from the
+ 4096   358  14.5  2.5-inch pillars
+ 4096   613  14.5  The Western Ghats
+ 4096   867  14.5  Track your order
+ 4096  1122  14.5  [Business address], [City]
+ 4097   104  14.0  Western Ghats. Own your
+ 4119   104  14.0  atmosphere.
+ 4128   358  14.5  Gift sets
+ 4128   613  14.5  Corporate gifting
+ 4128   867  14.5  Burn & care guide
+ 4128  1122  14.5  Mon–Sat, 10am–6pm
+ 4160   358  14.5  Coming soon
+ 4160   613  14.5  My account
+ 4160   867  14.5  FAQ
+ 4269    96 254.0  BeeHills.
+ 4279   104  12.5  © 2026 Beehills. All rights reserved.
+ 4279   530  12.0  UPI
+ 4279   577  12.0  RuPay
+ 4279   641  12.0  VISA
+ 4279   696  12.0  Mastercard
+ 4279   793  12.0  COD
+ 4279  1044  12.5  Privacy
+ 4279  1102  12.5  Terms
+ 4279  1154  12.5  Shipping policy
+ 4279  1257  12.5  Refund policy
+ 4564    40  12.5  Designed by Jerfin Design
+ 4564  1322  12.5  Back to top ↑

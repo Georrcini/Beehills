@@ -1,0 +1,3 @@
+npx tsc --noEmit → exit 0
+npx eslint app components lib schemas tests/auth tests/auth-pg → exit 0 (0 errors, 0 warnings)
+npx next build → exit 0 (see build.log; no errors, no 'Email verification error' prerender message)

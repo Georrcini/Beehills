@@ -1,0 +1,48 @@
+[/]
+  PASS  one Footer B
+  PASS  contact column shows "[Opening hours]" (WhatsApp [+91 NUMBER] | [hello@beehills.in] | [Business address], [City] | [Opening hours])
+  PASS  no unconfirmed hours anywhere in the footer
+  info  address column [x,y-in-footer,w,h] 1122,439,214,123 · hours line 1122,541,22 · 14.5px Manrope rgb(244, 236, 221) · footer height 1021
+[/shop]
+  PASS  one Footer B
+  PASS  contact column shows "[Opening hours]" (WhatsApp [+91 NUMBER] | [hello@beehills.in] | [Business address], [City] | [Opening hours])
+  PASS  no unconfirmed hours anywhere in the footer
+  info  address column [x,y-in-footer,w,h] 1122,439,214,123 · hours line 1122,541,22 · 14.5px Manrope rgb(244, 236, 221) · footer height 1021
+[/process]
+  PASS  one Footer B
+  PASS  contact column shows "[Opening hours]" (WhatsApp [+91 NUMBER] | [hello@beehills.in] | [Business address], [City] | [Opening hours])
+  PASS  no unconfirmed hours anywhere in the footer
+  info  address column [x,y-in-footer,w,h] 1122,439,214,123 · hours line 1122,541,22 · 14.5px Manrope rgb(244, 236, 221) · footer height 1021
+[/story]
+  PASS  one Footer B
+  PASS  contact column shows "[Opening hours]" (WhatsApp [+91 NUMBER] | [hello@beehills.in] | [Business address], [City] | [Opening hours])
+  PASS  no unconfirmed hours anywhere in the footer
+  info  address column [x,y-in-footer,w,h] 1122,439,214,123 · hours line 1122,541,22 · 14.5px Manrope rgb(244, 236, 221) · footer height 1021
+[/help]
+  PASS  one Footer B
+  PASS  contact column shows "[Opening hours]" (WhatsApp [+91 NUMBER] | [hello@beehills.in] | [Business address], [City] | [Opening hours])
+  PASS  no unconfirmed hours anywhere in the footer
+  info  address column [x,y-in-footer,w,h] 1122,439,214,123 · hours line 1122,541,22 · 14.5px Manrope rgb(244, 236, 221) · footer height 1021
+[/contact]
+  PASS  one Footer B
+  PASS  contact column shows "[Opening hours]" (WhatsApp [+91 NUMBER] | [hello@beehills.in] | [Business address], [City] | [Opening hours])
+  PASS  no unconfirmed hours anywhere in the footer
+  PASS  Contact workshop card also shows "[Opening hours]"
+  info  address column [x,y-in-footer,w,h] 1122,439,214,123 · hours line 1122,541,22 · 14.5px Manrope rgb(244, 236, 221) · footer height 1021
+[/gifting]
+  PASS  one Footer B
+  PASS  contact column shows "[Opening hours]" (WhatsApp [+91 NUMBER] | [hello@beehills.in] | [Business address], [City] | [Opening hours])
+  PASS  no unconfirmed hours anywhere in the footer
+  info  address column [x,y-in-footer,w,h] 1122,439,214,123 · hours line 1122,541,22 · 14.5px Manrope rgb(244, 236, 221) · footer height 1021
+[/cart]
+  PASS  one Footer B
+  PASS  contact column shows "[Opening hours]" (WhatsApp [+91 NUMBER] | [hello@beehills.in] | [Business address], [City] | [Opening hours])
+  PASS  no unconfirmed hours anywhere in the footer
+  info  address column [x,y-in-footer,w,h] 1122,439,214,123 · hours line 1122,541,22 · 14.5px Manrope rgb(244, 236, 221) · footer height 1021
+[consistency]
+  PASS  same footer addr on all 8 pages (1122,439,214,123)
+  PASS  same footer hours on all 8 pages (1122,541,22)
+  PASS  same footer font on all 8 pages (14.5px Manrope rgb(244, 236, 221))
+  PASS  same footer footerH on all 8 pages (1021)
+
+29 passed, 0 failed

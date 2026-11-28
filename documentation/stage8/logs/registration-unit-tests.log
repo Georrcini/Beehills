@@ -1,0 +1,10 @@
+  PASS  normalizeIndianMobile accepts 10-digit 6–9 numbers with +91 / 0091 / 91 / 0 prefixes
+  PASS  normalizeIndianMobile rejects landlines, short/long numbers, other countries and letters
+  PASS  server schema: phone optional, blank → undefined, valid → normalised, invalid → error
+  PASS  server schema keeps the existing rules (name 2–100, email, password 8–128) and drops unknown fields
+  PASS  form: valid input → payload with joined name, no confirmation, phone only when given
+  PASS  form: empty submit → one message for every required field
+  PASS  form: mismatched passwords flagged even while other fields are invalid
+  PASS  form: short password, invalid phone and over-long names are rejected
+
+8 passed, 0 failed

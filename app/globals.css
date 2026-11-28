@@ -1,26 +1,195 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * BeeHills design tokens — values extracted from the Figma PDF references
+ * (design/reference). Use these utilities (bg-forest, text-ink-muted,
+ * border-hairline, rounded-card, …) instead of raw hex values.
+ */
+@theme {
+  /* Surfaces */
+  --color-cream: #f4ecdd;
+  --color-surface: #fbf7ef;
+  --color-placeholder: #d9cdb4;
+  --color-placeholder-2: #e2d6bf;
+  --color-hairline: #cdbf9f;
+  --color-hairline-strong: #b9a987; /* diagram connector lines */
+
+  /* Greens */
+  --color-forest: #0e4d08;
+  --color-forest-deep: #0a3a06;
+  --color-forest-700: #1f5d19;
+  --color-forest-600: #2e6a26;
+  --color-forest-500: #3b7a31;
+  --color-meadow: #9dbe86;
+
+  /* Yellows */
+  --color-honey: #ffc43d;
+  --color-gold: #e3b448;
+  --color-star: #b8860b; /* rating stars */
+  --color-wick: #5b4a2a; /* size-guide candle wicks */
+
+  /* Text on cream */
+  --color-ink: #142012;
+  --color-ink-muted: #4b5546;
+  --color-ink-placeholder: #8a8f80;
+  --color-ink-faint: #6a6f5e; /* fine print / disclaimers */
+
+  /* Text on forest */
+  --color-on-forest: #f4ecdd;
+  --color-on-forest-muted: #c9d0ba;
+  --color-on-forest-subtle: #d8dccb;
+
+  /* Radii */
+  --radius-panel: 28px;
+  --radius-card: 24px;
+  --radius-inner: 16px;
+  --radius-badge: 6px;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-manrope);
+  --font-heading: var(--font-young-serif);
+  --font-serif: var(--font-young-serif);
+  --font-accent: var(--font-instrument-serif);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* shadcn semantic tokens, mapped onto the BeeHills palette. */
+:root {
+  --background: #f4ecdd; /* cream */
+  --foreground: #142012; /* ink */
+  --card: #fbf7ef; /* surface */
+  --card-foreground: #142012;
+  --popover: #fbf7ef;
+  --popover-foreground: #142012;
+  --primary: #0e4d08; /* forest */
+  --primary-foreground: #f4ecdd;
+  --secondary: #ffc43d; /* honey */
+  --secondary-foreground: #0e4d08;
+  --muted: #e2d6bf;
+  --muted-foreground: #4b5546; /* ink-muted */
+  --accent: #e2d6bf;
+  --accent-foreground: #142012;
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: #cdbf9f; /* hairline */
+  --input: #cdbf9f;
+  --ring: #0e4d08;
+  --chart-1: oklch(0.87 0 0);
+  --chart-2: oklch(0.556 0 0);
+  --chart-3: oklch(0.439 0 0);
+  --chart-4: oklch(0.371 0 0);
+  --chart-5: oklch(0.269 0 0);
+  --radius: 0.625rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.556 0 0);
+  --chart-1: oklch(0.87 0 0);
+  --chart-2: oklch(0.556 0 0);
+  --chart-3: oklch(0.439 0 0);
+  --chart-4: oklch(0.371 0 0);
+  --chart-5: oklch(0.269 0 0);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.556 0 0);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Desktop storefront container: 1440 canvas, 40px gutters, 1360 content. */
+@utility container-site {
+  width: 100%;
+  max-width: 1440px;
+  margin-inline: auto;
+  padding-inline: 40px;
+}
+
+/* Small uppercase labels (footer column titles, card eyebrows). */
+@utility text-eyebrow {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  line-height: normal;
+  text-transform: uppercase;
 }

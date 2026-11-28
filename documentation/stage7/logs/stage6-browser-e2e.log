@@ -1,0 +1,71 @@
+[safety]
+  PASS  server reads the disposable test database (marker product page renders)
+[login page]
+  PASS  server-rendered form cannot be submitted natively before hydration (no credentials in a URL)
+  PASS  heading 'Welcome back'
+  PASS  four visible 'Coming soon' tags (forgot password, keep me signed in, one-time code, create account)
+  PASS  mouse: forgot password, keep me signed in, one-time code and create account do nothing
+  PASS  keyboard: email → password → Sign in, disabled controls skipped (login-password → Sign in → All candles)
+  PASS  one-time code button and checkbox are disabled
+[sign-in failures]
+  PASS  wrong password → generic message (That email and password don't match an account. Please try again.)
+  PASS  unverified@example.test: same generic message, no session
+  PASS  s@example.test: same generic message, no session
+  PASS  nobody@example.test: same generic message, no session
+  PASS  empty form → 'Enter your email address and password.'
+[guest adds items]
+  PASS  guest cookie: HTTP-only, SameSite=Lax, path / (true,Lax)
+  PASS  guest token not readable from JavaScript
+  PASS  page HTML contains neither the guest token nor its hash
+  PASS  guest: header badge 4 = cart heading "Your cart (4)"
+  PASS  guest cart: 3 + 1 = 4
+[sign in with a guest cart, no account cart yet]
+  PASS  returns to the callback page (/shop)
+  PASS  session cookie set; guest cookie cleared after the merge
+  PASS  two requests: sign-in, then merge (2 POSTs)
+  PASS  header count right after login = 4 (4)
+  PASS  account cart in the database: {"v_low":1,"v_ok":3}
+  PASS  guest cart deleted after the committed merge
+  PASS  after login: header badge 4 = cart heading "Your cart (4)"
+  PASS  no merge notice when nothing was adjusted
+[signed-in /login and sign out]
+  PASS  /login shows 'Signed in as …' with Sign out
+  PASS  Sign out ends the session
+  PASS  after sign out: header badge 0 = cart heading "Your cart"
+  PASS  signed out: header 0, empty cart (the cart stays with the account)
+[sign in when items must be adjusted / are unavailable]
+  PASS  sent to /cart?merge=updated
+  PASS  approved notice shown
+  PASS  2 × 6 capped at stock 3, unavailable line kept ({"v_low":3,"v_nobal":1,"v_ok":3})
+  PASS  unavailable item visible with its 'No longer available' state
+  PASS  header 6 = heading (6): unavailable line not counted
+[logout, guest cart, login as another user]
+  PASS  user_2 gets only this browser's new guest line ({"v_ok":1})
+  PASS  user_1's cart unchanged
+  PASS  user_2: header badge 1 = cart heading "Your cart (1)"
+  PASS  user_2 header/heading 1
+[recovery: login interrupted — the merge request is lost on the network]
+  PASS  merge action identified from the first login
+  PASS  the login form's merge request was dropped (simulated network failure)
+  PASS  the sign-in itself still completed
+  PASS  header recovery sent one more merge request on the next page (2 merge requests incl. the dropped one)
+  PASS  guest cookie cleared by the recovery merge
+  PASS  recovered merge: user_2 cart {"v_ok":3}
+  PASS  after recovery: header badge 3 = cart heading "Your cart (3)"
+  PASS  header/heading 3 after recovery
+  PASS  no further merge requests once nothing is pending
+[two tabs recover at the same time]
+  PASS  both tabs asked once (2 merge requests)
+  PASS  merged exactly once: {"v_low":2,"v_ok":3}
+  PASS  guest cart gone
+[failed merge: no request loop]
+  PASS  one attempt (1)
+  PASS  nothing merged, guest cart and cookie kept
+  PASS  reloading does not retry within the back-off window (0 requests)
+[stock untouched]
+  PASS  no stock reserved or deducted during the whole run
+
+54 passed, 0 failed
+console errors/warnings: 
+  warning: Image with src "/images/products/pillar-2x3-green-tube-stone.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https:/

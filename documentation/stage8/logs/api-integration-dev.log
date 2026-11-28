@@ -1,0 +1,15 @@
+  PASS  400 with field errors for missing / invalid fields; nothing stored
+  PASS  invalid mobile numbers are rejected with a phone error (400)
+  PASS  201: unverified user + hashed password + hashed one-time token; email via the stand-in
+  PASS  phone formats normalise to +91XXXXXXXXXX; blank or missing phone stores null
+  PASS  extra fields cannot set verification, status or id
+  PASS  duplicate email (any case) → 409 with a neutral message; still one account, no second email
+  PASS  parallel duplicate submissions create exactly one account
+  PASS  email send failure → 500, user and token rolled back
+  PASS  valid link → 303 to /login?verified=success; user verified, token consumed
+  PASS  re-using the same link → /login?verified=invalid (one-time use)
+  PASS  tampered, wrong-email, short and missing links → invalid; nothing changes
+  PASS  expired link → invalid; user stays unverified
+  PASS  two simultaneous clicks on one link → exactly one success
+
+13 passed, 0 failed

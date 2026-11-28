@@ -1,0 +1,30 @@
+breadcrumb | Home
+eyebrow | Contact | 2
+title line 1 | love to
+title accent | hear from you.
+description | Questions about a candle, an order
+card eyebrow 1 | WHATSAPP
+card value 1 | [+91 NUMBER]
+card body 1 | Fastest for orders
+card value 2 | [hello@beehills.in]
+whatsapp card | @ul[aria-label="Ways to reach us"] li > * | 40,408,368,559
+form title | Send us a message
+label name | Name
+label phone | Phone (optional)
+label order | Order number (if any)
+label message | Message
+name input | @#contact-name | 95,770,471,824
+order input | @#contact-order | 95,962,861,1016
+message input | @#contact-message | 95,1058,861,1200
+form card | @section[aria-labelledby=message-title] | 40,623,916,1327
+submit | @[role=form] > span > button | 96,1217,287,1271
+workshop card | @section[aria-labelledby=workshop-title] | 940,623,1400,1327
+workshop eyebrow | OUR WORKSHOP
+workshop title | Handcrafted in the Western
+workshop address | [Business address]
+workshop hours | Mon–Sat, 10am–6pm IST => [Opening hours]
+cta title | Looking for a quick answer?
+cta text | Ingredients, sizes, burn care
+cta button | Visit help
+cta band | @section[aria-label="Looking for a quick answer?"] > div | 40,1447,1400,1627
+footer newsletter | Join the hive

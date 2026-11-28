@@ -1,0 +1,123 @@
+## Stage 1-5 regression after Stage 7 (2026-11-21), normal dev server (read-only flows). Raw output.
+## The 4 Stage 4 FAILs are the superseded checks that set the input from JavaScript; their real-keyboard replacements PASS under '## Stage 4 keyboard quantity' (same as the approved Stage 5 and 6 baselines).
+## Stage 4 product page
+[design scenario]
+  PASS  4 thumbnails rendered
+  PASS  first thumbnail active by default
+  PASS  thumbnail 2 click → main image changes (pillar-2x6-tall-lit.jpg)
+  PASS  active thumbnail follows the click (aria-pressed)
+  PASS  thumbnails have accessible labels
+  PASS  variant chips from data in order
+  PASS  selecting 2 × 6 checks it (only it)
+  PASS  2 × 6 (stock 3): five + clicks stop at 3 (value 3)
+  PASS  + disabled at the stock cap
+  PASS  − stops at 1 and is disabled at the minimum
+  PASS  2 × 3 (stock 12): capped at the 10-per-line maximum (value 10)
+  FAIL  typing 0 → clamped to 1
+  FAIL  typing 99 → clamped to 10
+  FAIL  typing −4 → clamped to 1
+  FAIL  changing size resets quantity to 1
+  PASS  preview Add to cart shows the preview notice
+  PASS  no server request sent from the preview
+  PASS  Buy it now disabled + labelled coming soon (true|Buy it now (coming soon))
+  PASS  Size guide opens a dialog
+  PASS  dialog shows the Shop size table (5 rows)
+  PASS  Escape closes the dialog
+  PASS  accordion: How it's made open by default
+  PASS  Write a review disabled + coming soon
+  PASS  every image has alt text
+  PASS  no broken images
+[stock-issues scenario]
+  PASS  2.5 × 3 (stock 0) and 2.5 × 6 (no inventory record) disabled
+  PASS  disabled sizes announce '(unavailable)'
+[no-images scenario]
+  PASS  no images → labelled placeholder, no reference photo substituted
+[non-candle scenario]
+  PASS  non-candle: candle-only badge, card, panels, burn/how-made, size guide, tube line hidden
+  PASS  non-candle: Shipping & returns, 'Option' label, shipping line kept
+
+console errors/warnings: 
+  warning: Image with src "/images/products/pillar-2x3-green-tube-stone.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app
+
+## Stage 4 keyboard quantity
+  PASS  typing "0" then Tab → 1 (typed box shows "0", after Tab "1")
+  PASS  typing "99" then Tab → 10 (typed box shows "99", after Tab "10")
+  PASS  typing "-4" then Tab → 1 (typed box shows "-4", after Tab "1")
+  PASS  typing "7" then Tab → 7 (typed box shows "7", after Tab "7")
+  PASS  typing "abc" → stays a valid quantity (typed box shows "", after Tab "7")
+  PASS  switching to 2 × 6 resets quantity to 1 (shows "1")
+  PASS  2 × 6 (stock 3): typing 9 → 3 (after Tab "3")
+  PASS  switching size after a typed value resets to 1 (shows "1")
+  PASS  typing 50 then clicking Add to cart → box clamps to 10 (shows "10")
+
+## Stages 1-4 navigation
+/                                status-title="BeeHills — Pure beeswax candles from the"  nav: Shop | Our Process | Story | Gifting
+/shop                            status-title="Shop all candles · BeeHills"  nav: Shop[ACTIVE] | Our Process | Story | Gifting
+/cart                            status-title="Your cart · BeeHills"  nav: Shop | Our Process | Story | Gifting
+/shop/no-such-product-xyz        status-title="BeeHills — Pure beeswax candles from the"  nav: Shop[ACTIVE] | Our Process | Story | Gifting
+client nav / → /shop   nav: Shop[ACTIVE] | Our Process | Story | Gifting
+errors: none
+
+## Stage 5 cart (preview scenarios + real /cart)
+[design scenario]
+  PASS  title 'Your cart (3)'
+  PASS  lines show product name + selected size only (no invented descriptions)
+  PASS  line names link to their product pages
+  PASS  summary 'Subtotal (3 items)'
+  PASS  price placeholders kept ([₹ PRICE] / [₹ TOTAL]); shipping 'Calculated at checkout'
+  PASS  gift-note card omitted
+  PASS  line 1 (stock 12): + stops at 10, + disabled (value 10)
+  PASS  preview: quantity change shows the preview notice
+  PASS  line 1: − stops at 1, − disabled
+  PASS  line 2 (stock 3): + stops at 3 (value 3)
+  PASS  typing 50 → 10
+  PASS  typing 0 → 1
+  PASS  typing 9 on a stock-3 line → 3
+  PASS  preview: Remove shows the preview notice and sends nothing
+  PASS  no server requests sent from the preview (POSTs: 0)
+  PASS  coupon field, Apply and Checkout disabled + 'coming soon' (true|Discount code · Coming soon|Discount code (coming soon)|true|Apply (coming soon)|true|Checkout securely (coming soon))
+  PASS  checkout shows a visible 'Coming soon' tag (arrow removed)
+  PASS  checkout muted honey, Apply muted hairline/grey, not-allowed cursor (oklab(0.851795 0.0176084 0.155906 / 0.45)|not-allowed|rgb(205, 191, 159)|rgb(138, 143, 128)|not-allowed)
+  PASS  mouse: clicking Checkout / Apply / the coupon field does nothing (no navigation, no request, no text entered)
+  PASS  keyboard: Tab never focuses the coupon field, Apply or Checkout (outside)
+  PASS  keyboard: Checkout securelyComing soon cannot take focus; Enter / Space send nothing
+  PASS  keyboard: Apply cannot take focus; Enter / Space send nothing
+  PASS  keyboard: coupon field cannot take focus; Enter / Space send nothing
+  PASS  '← Continue shopping' links to /shop
+  PASS  'Complete the glow' section
+  PASS  4 compact cards, no quick-add buttons
+  PASS  every image has alt text
+  PASS  no broken images
+  PASS  header badge = heading count = 3 available units, with screen-reader text (3|Cart3, 3 items)
+[stock-issues scenario]
+  PASS  line states: ok, limited, inactive size, no inventory record, available 0
+  PASS  count = available units only: 2 + 3 (limited line counts 3 of 5) = 5
+  PASS  subtotal counts the same 5 units
+  PASS  header badge = 5 (heading and subtotal also 5; unavailable lines not counted)
+  PASS  messages: 'Only 3 available', 'No longer available', 'Currently out of stock'
+  PASS  unavailable / out-of-stock lines: stepper disabled
+  PASS  unavailable / out-of-stock lines: Remove still enabled
+  PASS  unavailable lines show no price
+  PASS  limited line keeps its stored 5 (no write on view), + disabled
+  PASS  limited line: − brings it straight to the available 3 (value 3)
+[empty scenario]
+  PASS  title 'Your cart' without a count
+  PASS  empty card shown, order summary hidden
+  PASS  'Continue shopping' button → /shop
+  PASS  title-row link hidden when empty (the button replaces it)
+  PASS  'Complete the glow' still shown when products exist
+  PASS  header badge = 0 for the empty scenario
+  PASS  back on the design scenario: badge 3
+  PASS  client-side navigation to the real /cart: preview count released, badge back to the real 0
+[real /cart route — no cookie, no session]
+  PASS  visitor with no cart sees the empty state
+  PASS  header badge 0 and heading without a count — consistent (guest with no cart)
+  PASS  no suggestions (no ACTIVE products in the database) — section hidden
+  PASS  viewing the cart does not create a guest cookie (cookies: none)
+  PASS  viewing the cart sends no server actions
+
+52 passed, 0 failed
+console errors/warnings: 
+  warning: Image with src "/images/products/pillar-green-tube-linen.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Re

@@ -1,0 +1,42 @@
+breadcrumb | Home
+eyebrow | Gifting | 3,2
+title line 1 | Gifts that carry
+title accent | the hills.
+hero text | Handcrafted beeswax candles from the Western Ghats,
+hero primary | Shop gift sets
+hero secondary | Corporate & bulk orders
+hero photo | @main [data-slot=image-placeholder] | 720,172,1400,732
+sets title | Gift | 5,4
+set card 1 | @#gift-sets li | 40,962,480,1576
+set badge 1 | Most gifted
+set name 1 | The Duo
+set price 1 | [₹ PRICE]
+set body 1 | Two pillars: 2 × 3 and 2 × 6 in, in one forest-green gift
+set add 1 | Add to cart
+occasions title | For every
+occasion number 1 | 01
+occasion title 1 | Weddings & return gifts
+occasion body 1 | Handcrafted favours your guests will
+occasion card 1 | @section[aria-labelledby=occasions-title] li | 40,1790,368,1980
+packed panel | @section[aria-labelledby=packed-title] > div | 40,2100,1400,2664
+packed title | Packed by hand, | 1
+packed accent | with your words.
+packed step 1 | Choose your set
+packed step 1 body | Pick a gift set or any pillar size.
+packed step 4 | Delivered across India
+note eyebrow | A NOTE FOR YOU
+note message | Your message, written by hand
+note from | — [From]
+note card | @section[aria-labelledby=packed-title] figure | 720,2267,1328,2497
+corporate eyebrow | Corporate & bulk | 2
+corporate title | Gifting for teams,
+corporate accent | weddings and events
+corporate text | Tell us the occasion, quantity and date.
+corporate photo | @#corporate [data-slot=image-placeholder] | 40,3032,640,3472
+corporate form card | @#corporate > div:nth-child(2) | 712,2878,1400,3472
+label your name | Your name
+label quantity | Quantity
+label message | Message
+enquiry message | @#enquiry-message | 755,3235,1357,3357
+enquiry submit | @[role=form] > span > button | 756,3374,1356,3428
+footer newsletter | Join the hive

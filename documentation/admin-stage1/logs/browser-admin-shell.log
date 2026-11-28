@@ -1,0 +1,53 @@
+A. /admin shell
+  PASS  GET /admin → 200
+  PASS  admin shell rendered
+  PASS  title "Dashboard · BeeHills Admin"
+  PASS  robots meta "noindex, nofollow"
+  PASS  no storefront header / footer / announcement bar
+  PASS  sidebar width 248px (PDF 248)
+  PASS  sidebar full viewport height, sticky (1000, sticky)
+  PASS  sidebar divider 1px oklab(0.807959 0.00230193 0.0460141 / 0.5)
+  PASS  main content area x=248 w=1192
+  PASS  placeholder heading
+  PASS  placeholder identifies itself as the Stage 1 placeholder
+B. sidebar content
+  PASS  nav labels/order: Dashboard | Reports | Orders | Returns & refunds | Customers | Products | Gifting & bookings | Inbox | Marketing | Website content | Settings
+  PASS  group headings: SALES, CATALOGUE, ENGAGE, WORKSPACE
+  PASS  badges: [null,null,"12","3","612","2 out","4","5",null,null,null]
+  PASS  sidebar shows "BeeHills"
+  PASS  sidebar shows "Beehills Store"
+  PASS  sidebar shows "Shopify · Live · Taking"
+  PASS  sidebar shows "[Admin name]"
+  PASS  sidebar shows "Owner"
+  PASS  sidebar shows "AD"
+  PASS  BrandMark (cream mark on forest circle) loaded
+C. Dashboard active state
+  PASS  Dashboard aria-current="page"
+  PASS  Dashboard background rgb(14, 77, 8) (forest #0e4d08; PDF #0e4d07)
+  PASS  Dashboard bold, row 40px (700, 40)
+  PASS  exactly one active item
+D. unfinished destinations disabled + Coming soon
+  PASS  10 disabled items: Reports, Orders, Returns & refunds, Customers, Products, Gifting & bookings, Inbox, Marketing, Website content, Settings
+  PASS  no disabled item has an href
+  PASS  disabled items cannot take focus (focus() refused)
+  PASS  each: role=link aria-disabled, tooltip + screen-reader "coming soon", not-allowed cursor
+  PASS  5 visible "Coming soon" tags: row:Reports, heading:Sales, heading:Catalogue, heading:Engage, heading:Workspace
+  PASS  after clicking all 10 disabled items, still on /admin
+  PASS  collapse + sign-out disabled with coming-soon labels: Collapse sidebar (coming soon) / Sign out (coming soon)
+E. keyboard
+  PASS  only keyboard stop on the page: ["Dashboard"]
+  PASS  Tab from the page start lands on Dashboard
+  PASS  visible focus ring on Dashboard: rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0
+  PASS  Enter on Dashboard stays on /admin (client navigation)
+F. screenshots
+G. public website
+  PASS  /: storefront header + footer, no admin shell
+  PASS  /shop: storefront header + footer, no admin shell
+  PASS  /login: storefront header + footer, no admin shell
+  PASS  /register: storefront header + footer, no admin shell
+  PASS  /gifting: storefront header + footer, no admin shell
+  PASS  /admin/orders not created (GET → 404); nav never links there
+H. console
+  PASS  no console errors (0)
+
+43 passed, 0 failed

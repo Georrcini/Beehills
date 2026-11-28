@@ -1,0 +1,68 @@
+A. Registration form (resend not shown)
+  PASS  registration form is shown
+  PASS  no resend action on the registration form
+  PASS  no Resend button anywhere before success
+B. Success screen (unchanged parts + new action, nothing sent on load)
+  PASS  registration success state after 201
+  PASS  heading: Check your email
+  PASS  existing message shows the registered email
+  PASS  existing detail text unchanged
+  PASS  existing Go to sign in link unchanged
+  PASS  Resend verification email button shown, with its accessible name
+  PASS  semantic <button type=button>
+  PASS  focus still moves to the success heading (unchanged)
+  PASS  no resend request on load
+C. Loading state, one request despite repeated clicks
+  PASS  button text: Sending…
+  PASS  button disabled while sending
+  PASS  loading spinner shown
+  PASS  loading announced in role=status
+  PASS  focus stays on the button while it is disabled
+  PASS  success message after the generic 200
+  PASS  exactly one POST despite repeated clicks and Enter
+  PASS  POST with a JSON body
+  PASS  body is exactly { email } with the registered address
+  PASS  success message is inside role=status
+  PASS  wording says the request was received; no delivery claim
+  PASS  button restored after completion
+  PASS  original success message still visible
+D. Repeated interaction (sequential requests allowed, no cooldown)
+  PASS  a second, later click sends a second request and confirms again
+E. Errors and retry
+  PASS  network failure → error message
+  PASS  network failure: neutral text in role=alert (no server message shown)
+  PASS  network failure: no success message
+  PASS  network failure: retry works and clears the error
+  PASS  network failure: two requests in total (error + retry)
+  PASS  HTTP 500 → error message
+  PASS  HTTP 500: neutral text in role=alert (no server message shown)
+  PASS  HTTP 500: no success message
+  PASS  HTTP 500: retry works and clears the error
+  PASS  HTTP 500: two requests in total (error + retry)
+  PASS  HTTP 400 → error message
+  PASS  HTTP 400: neutral text in role=alert (no server message shown)
+  PASS  HTTP 400: no success message
+  PASS  HTTP 400: retry works and clears the error
+  PASS  HTTP 400: two requests in total (error + retry)
+  PASS  HTTP 429 → error message
+  PASS  HTTP 429: neutral text in role=alert (no server message shown)
+  PASS  HTTP 429: no success message
+  PASS  HTTP 429: retry works and clears the error
+  PASS  HTTP 429: two requests in total (error + retry)
+  PASS  HTTP 200 without success:true → error message
+  PASS  HTTP 200 without success:true: neutral text in role=alert (no server message shown)
+  PASS  HTTP 200 without success:true: no success message
+  PASS  HTTP 200 without success:true: retry works and clears the error
+  PASS  HTTP 200 without success:true: two requests in total (error + retry)
+F. Keyboard and focus ring
+  PASS  Tab from Go to sign in reaches the Resend button
+  PASS  visible focus ring on the Resend button
+  PASS  Enter sends one request
+G. Sign-in navigation
+  PASS  Go to sign in navigates to /login
+  PASS  client-side navigation (same document)
+H. Console
+  PASS  no console output contains the email address
+  PASS  no console errors or exceptions
+
+58 passed, 0 failed

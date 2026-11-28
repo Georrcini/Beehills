@@ -1,0 +1,31 @@
+
+> main@0.1.0 lint
+> eslint
+
+
+G:\Freelance\BeeHills\beehills\main\documentation\stage10\step5\browser-tests\cdp-verify-email.mjs
+  20:31  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+
+G:\Freelance\BeeHills\beehills\main\documentation\stage10\step6\browser-tests\cdp-register-resend.mjs
+  19:31  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+
+G:\Freelance\BeeHills\beehills\main\documentation\stage5\browser-tests\cdp-cart.mjs
+  10:31  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+
+G:\Freelance\BeeHills\beehills\main\documentation\stage6\browser-tests\cdp-auth-merge.mjs
+  22:31  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+
+G:\Freelance\BeeHills\beehills\main\documentation\stage7\browser-tests\cdp-stage7.mjs
+  11:31  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+
+G:\Freelance\BeeHills\beehills\main\documentation\stage7\browser-tests\footer-hours.mjs
+  16:26  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+
+G:\Freelance\BeeHills\beehills\main\documentation\stage8\browser-tests\cdp-auth-merge-stage8.mjs
+  27:31  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+
+G:\Freelance\BeeHills\beehills\main\documentation\stage8\browser-tests\cdp-register.mjs
+  24:31  warning  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+
+✖ 8 problems (0 errors, 8 warnings)
+

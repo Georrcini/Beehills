@@ -1,0 +1,33 @@
+# 09 Create account.pdf — text anchors ("label | text [| p,d]") and element boxes.
+# Rows below "Confirm password" are expected to sit 102px lower than the PDF:
+# that field is an approved addition (label 15 + 11 + input 54 + 22 gap = 102).
+title | Join the
+intro | Create an account to track => Create your account with your email
+first name label | First name
+last name label | Last name
+email label | Email
+email placeholder box | @#register-email | 136,530,644,584
+first name box | @#register-firstName | 136,428,382,482
+last name box | @#register-lastName | 398,428,644,482
+mobile label | Mobile number (for delivery
+mobile box | @#register-phone | 136,632,644,686
+password label | Password
+password box | @#register-password | 136,734,644,788
+marketing (+102) | Email me about new batches
+submit box (+102) | @form button[type=submit] | 136,851,644,908
+legal (+102) | By creating an account you agree
+sign in line (+102) | Already have an account?
+form card | @section[aria-labelledby=register-title] | 40,130,740,1069
+panel | @aside | 764,130,1400,1069
+panel eyebrow | WITH AN ACCOUNT
+panel title | Your candles,
+benefit 1 | Track every order => Your cart comes with you
+benefit 1 text | From our workshop to your door. => Items added before you sign in
+benefit 2 | Save addresses => Email confirmed first
+benefit 3 | Faster checkout => Password kept private
+benefit 4 | First word on new batches => Your details, your choice
+benefit 4 text | Jar and multi => Adding a mobile number
+benefit 1 icon | @aside li span | 828,335,862,369
+photo | @aside [data-slot=image-placeholder] | 828,651,1336,951
+footer newsletter (+102) | Join the hive | 2,1
+placeholder tag | @aside [data-slot=placeholder-tag] | 842,665,1021,695

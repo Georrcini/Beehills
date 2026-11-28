@@ -1,0 +1,58 @@
+# Stage 4 regression re-run after Stage 5 corrections (2026-11-20). Raw output, unfiltered.
+# Lines 13-16 FAIL are the superseded Stage 4 checks that set the input value from JavaScript;
+# their real-keyboard replacements (typing "0"/"99"/"-4" then Tab, switching size resets to 1) PASS below.
+[design scenario]
+  PASS  4 thumbnails rendered
+  PASS  first thumbnail active by default
+  PASS  thumbnail 2 click → main image changes (pillar-2x6-tall-lit.jpg)
+  PASS  active thumbnail follows the click (aria-pressed)
+  PASS  thumbnails have accessible labels
+  PASS  variant chips from data in order
+  PASS  selecting 2 × 6 checks it (only it)
+  PASS  2 × 6 (stock 3): five + clicks stop at 3 (value 3)
+  PASS  + disabled at the stock cap
+  PASS  − stops at 1 and is disabled at the minimum
+  PASS  2 × 3 (stock 12): capped at the 10-per-line maximum (value 10)
+  FAIL  typing 0 → clamped to 1
+  FAIL  typing 99 → clamped to 10
+  FAIL  typing −4 → clamped to 1
+  FAIL  changing size resets quantity to 1
+  PASS  preview Add to cart shows the preview notice
+  PASS  no server request sent from the preview
+  PASS  Buy it now disabled + labelled coming soon (true|Buy it now (coming soon))
+  PASS  Size guide opens a dialog
+  PASS  dialog shows the Shop size table (5 rows)
+  PASS  Escape closes the dialog
+  PASS  accordion: How it's made open by default
+  PASS  Write a review disabled + coming soon
+  PASS  every image has alt text
+  PASS  no broken images
+[stock-issues scenario]
+  PASS  2.5 × 3 (stock 0) and 2.5 × 6 (no inventory record) disabled
+  PASS  disabled sizes announce '(unavailable)'
+[no-images scenario]
+  PASS  no images → labelled placeholder, no reference photo substituted
+[non-candle scenario]
+  PASS  non-candle: candle-only badge, card, panels, burn/how-made, size guide, tube line hidden
+  PASS  non-candle: Shipping & returns, 'Option' label, shipping line kept
+
+console errors/warnings: 
+  warning: Image with src "/images/products/pillar-2x3-green-tube-stone.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app
+  warning: Image with src "/images/products/pillar-2x3-green-tube-stone.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app
+  PASS  typing "0" then Tab → 1 (typed box shows "0", after Tab "1")
+  PASS  typing "99" then Tab → 10 (typed box shows "99", after Tab "10")
+  PASS  typing "-4" then Tab → 1 (typed box shows "-4", after Tab "1")
+  PASS  typing "7" then Tab → 7 (typed box shows "7", after Tab "7")
+  PASS  typing "abc" → stays a valid quantity (typed box shows "", after Tab "7")
+  PASS  switching to 2 × 6 resets quantity to 1 (shows "1")
+  PASS  2 × 6 (stock 3): typing 9 → 3 (after Tab "3")
+  PASS  switching size after a typed value resets to 1 (shows "1")
+  PASS  typing 50 then clicking Add to cart → box clamps to 10 (shows "10")
+/                                status-title="BeeHills — Pure beeswax candles from the"  nav: Shop | Our Process | Story | Gifting
+/shop                            status-title="Shop all candles · BeeHills"  nav: Shop[ACTIVE] | Our Process | Story | Gifting
+/cart                            status-title="Your cart · BeeHills"  nav: Shop | Our Process | Story | Gifting
+/shop/no-such-product-xyz        status-title="BeeHills — Pure beeswax candles from the"  nav: Shop[ACTIVE] | Our Process | Story | Gifting
+client nav / → /shop   nav: Shop[ACTIVE] | Our Process | Story | Gifting
+errors: none

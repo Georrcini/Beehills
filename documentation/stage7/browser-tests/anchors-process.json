@@ -1,0 +1,404 @@
+[
+ {
+  "label": "breadcrumb",
+  "text": "Home",
+  "nth": 1,
+  "pdf": {
+   "x": 40.0,
+   "top": 131.0,
+   "bottom": 144.0,
+   "cy": 137.5
+  }
+ },
+ {
+  "label": "eyebrow",
+  "text": "Our process",
+  "nth": 1,
+  "pdf": {
+   "x": 40.0,
+   "top": 182.0,
+   "bottom": 195.0,
+   "cy": 188.5
+  }
+ },
+ {
+  "label": "title line 1",
+  "text": "From the Western Ghats",
+  "nth": 1,
+  "pdf": {
+   "x": 40.0,
+   "top": 194.0,
+   "bottom": 274.0,
+   "cy": 234.0
+  }
+ },
+ {
+  "label": "title accent",
+  "text": "to your home",
+  "nth": 1,
+  "pdf": {
+   "x": 40.0,
+   "top": 274.0,
+   "bottom": 362.0,
+   "cy": 318.0
+  }
+ },
+ {
+  "label": "description",
+  "text": "Every Beehills candle is made",
+  "nth": 1,
+  "pdf": {
+   "x": 1022.0,
+   "top": 307.5,
+   "bottom": 323.0,
+   "cy": 315.2
+  }
+ },
+ {
+  "label": "stat 4 value",
+  "text": "100%",
+  "nth": 1,
+  "pdf": {
+   "x": 1103.0,
+   "top": 1130.0,
+   "bottom": 1194.0,
+   "cy": 1162.0
+  }
+ },
+ {
+  "label": "stat 1 label",
+  "text": "region",
+  "nth": 1,
+  "pdf": {
+   "x": 68.0,
+   "top": 1224.0,
+   "bottom": 1239.0,
+   "cy": 1231.5
+  }
+ },
+ {
+  "label": "stat 2 body",
+  "text": "Raw beeswax, cold-pressed coconut oil,",
+  "nth": 1,
+  "pdf": {
+   "x": 413.0,
+   "top": 1251.0,
+   "bottom": 1265.0,
+   "cy": 1258.0
+  }
+ },
+ {
+  "label": "step 01 number",
+  "text": "Step 01",
+  "nth": 1,
+  "pdf": {
+   "x": 760.0,
+   "top": 1518.0,
+   "bottom": 1550.0,
+   "cy": 1534.0
+  }
+ },
+ {
+  "label": "step 01 title",
+  "text": "Sourced directly from local",
+  "nth": 1,
+  "pdf": {
+   "x": 760.0,
+   "top": 1573.0,
+   "bottom": 1617.0,
+   "cy": 1595.0
+  }
+ },
+ {
+  "label": "step 01 body",
+  "text": "Beehills sources raw beeswax directly",
+  "nth": 1,
+  "pdf": {
+   "x": 760.0,
+   "top": 1695.0,
+   "bottom": 1711.0,
+   "cy": 1703.0
+  }
+ },
+ {
+  "label": "step 01 tag",
+  "text": "Raw beeswax",
+  "nth": 2,
+  "pdf": {
+   "x": 775.0,
+   "top": 1770.0,
+   "bottom": 1782.0,
+   "cy": 1776.0
+  }
+ },
+ {
+  "label": "step 02 number",
+  "text": "Step 02",
+  "nth": 1,
+  "pdf": {
+   "x": 40.0,
+   "top": 2094.0,
+   "bottom": 2126.0,
+   "cy": 2110.0
+  }
+ },
+ {
+  "label": "step 02 title",
+  "text": "Melted and filtered through",
+  "nth": 1,
+  "pdf": {
+   "x": 40.0,
+   "top": 2149.0,
+   "bottom": 2193.0,
+   "cy": 2171.0
+  }
+ },
+ {
+  "label": "step 02 tag",
+  "text": "Filtered several times",
+  "nth": 1,
+  "pdf": {
+   "x": 55.0,
+   "top": 2346.0,
+   "bottom": 2358.0,
+   "cy": 2352.0
+  }
+ },
+ {
+  "label": "step 03 number",
+  "text": "Step 03",
+  "nth": 1,
+  "pdf": {
+   "x": 760.0,
+   "top": 2670.0,
+   "bottom": 2702.0,
+   "cy": 2686.0
+  }
+ },
+ {
+  "label": "step 04 number",
+  "text": "Step 04",
+  "nth": 1,
+  "pdf": {
+   "x": 40.0,
+   "top": 3246.0,
+   "bottom": 3278.0,
+   "cy": 3262.0
+  }
+ },
+ {
+  "label": "step 05 number",
+  "text": "Step 05",
+  "nth": 1,
+  "pdf": {
+   "x": 760.0,
+   "top": 3822.0,
+   "bottom": 3854.0,
+   "cy": 3838.0
+  }
+ },
+ {
+  "label": "step 06 number",
+  "text": "Step 06",
+  "nth": 1,
+  "pdf": {
+   "x": 40.0,
+   "top": 4398.0,
+   "bottom": 4430.0,
+   "cy": 4414.0
+  }
+ },
+ {
+  "label": "step 06 tag",
+  "text": "Ships nationwide",
+  "nth": 1,
+  "pdf": {
+   "x": 55.0,
+   "top": 4650.0,
+   "bottom": 4662.0,
+   "cy": 4656.0
+  }
+ },
+ {
+  "label": "ingredients title",
+  "text": "Three",
+  "nth": 1,
+  "pdf": {
+   "x": 40.0,
+   "top": 4894.0,
+   "bottom": 4951.0,
+   "cy": 4922.5
+  }
+ },
+ {
+  "label": "ingredients note",
+  "text": "That is the whole recipe.",
+  "nth": 1,
+  "pdf": {
+   "x": 1226.0,
+   "top": 4948.5,
+   "bottom": 4964.0,
+   "cy": 4956.2
+  }
+ },
+ {
+  "label": "ingredient 1 name",
+  "text": "Raw beeswax",
+  "nth": 3,
+  "pdf": {
+   "x": 68.0,
+   "top": 5346.0,
+   "bottom": 5372.0,
+   "cy": 5359.0
+  }
+ },
+ {
+  "label": "ingredient 1 body",
+  "text": "From local beekeepers in the Western Ghats, melted and",
+  "nth": 1,
+  "pdf": {
+   "x": 68.0,
+   "top": 5392.5,
+   "bottom": 5407.0,
+   "cy": 5399.8
+  }
+ },
+ {
+  "label": "leave-out title",
+  "text": "What we leave out",
+  "nth": 1,
+  "pdf": {
+   "x": 112.0,
+   "top": 5660.0,
+   "bottom": 5724.0,
+   "cy": 5692.0
+  }
+ },
+ {
+  "label": "leave-out accent",
+  "text": "matters as much.",
+  "nth": 1,
+  "pdf": {
+   "x": 112.0,
+   "top": 5724.0,
+   "bottom": 5794.0,
+   "cy": 5759.0
+  }
+ },
+ {
+  "label": "leave-out card 1",
+  "text": "No fragrance",
+  "nth": 1,
+  "pdf": {
+   "x": 141.0,
+   "top": 5922.0,
+   "bottom": 5950.0,
+   "cy": 5936.0
+  }
+ },
+ {
+  "label": "leave-out card 1 body",
+  "text": "Only the natural character of beeswax.",
+  "nth": 1,
+  "pdf": {
+   "x": 141.0,
+   "top": 5973.5,
+   "bottom": 5988.0,
+   "cy": 5980.8
+  }
+ },
+ {
+  "label": "closing title",
+  "text": "See it, then",
+  "nth": 1,
+  "pdf": {
+   "x": 476.5,
+   "top": 6252.0,
+   "bottom": 6314.0,
+   "cy": 6283.0
+  }
+ },
+ {
+  "label": "closing primary",
+  "text": "Shop candles",
+  "nth": 1,
+  "pdf": {
+   "x": 584.0,
+   "top": 6373.0,
+   "bottom": 6387.0,
+   "cy": 6380.0
+  }
+ },
+ {
+  "label": "closing secondary",
+  "text": "Read our story",
+  "nth": 1,
+  "pdf": {
+   "x": 757.0,
+   "top": 6374.0,
+   "bottom": 6388.0,
+   "cy": 6381.0
+  }
+ },
+ {
+  "label": "footer newsletter",
+  "text": "Join the hive",
+  "nth": 1,
+  "pdf": {
+   "x": 104.0,
+   "top": 6600.0,
+   "bottom": 6613.0,
+   "cy": 6606.5
+  }
+ },
+ {
+  "label": "hero photo",
+  "selector": "[data-anchor=process-hero] > div",
+  "box": [
+   40.0,
+   409.0,
+   1400.0,
+   1027.0
+  ]
+ },
+ {
+  "label": "stat card 1",
+  "selector": "ul[aria-label=\"Beehills in numbers\"] > li",
+  "box": [
+   40.0,
+   1099.0,
+   365.0,
+   1298.0
+  ]
+ },
+ {
+  "label": "step 01 photo",
+  "selector": "ol[aria-label=\"How a Beehills candle is made\"] > li > div",
+  "box": [
+   40.0,
+   1415.0,
+   680.0,
+   1895.0
+  ]
+ },
+ {
+  "label": "ingredient card 1",
+  "selector": "section[aria-labelledby=ingredients-title] ul > li",
+  "box": [
+   40.0,
+   5009.0,
+   480.0,
+   5462.0
+  ]
+ },
+ {
+  "label": "leave-out panel",
+  "selector": "section[aria-labelledby=leave-out-title] > div",
+  "box": [
+   40.0,
+   5582.0,
+   1400.0,
+   6109.0
+  ]
+ }
+]
